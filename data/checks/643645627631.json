@@ -1,7 +1,7 @@
 {
  "ar": "كمار",
  "en": "KMAR",
- "at": "2026-12-29T04:36:46.231Z",
+ "at": "2026-12-29T04:38:09.873Z",
  "domains": [
   {
    "d": "kmar.com",
@@ -43,19 +43,19 @@
   "dead": 0
  },
  "stores": {
-  "status": "red",
+  "status": "amber",
   "found": [
    {
     "name": "خمارك",
-    "what": "متجر على سلة",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
     "url": "https://salla.sa/kmar",
-    "same": true
+    "same": false
    },
    {
     "name": "خمار | متجر إلكتروني",
-    "what": "متجر على زد",
+    "what": "اسم مختلف ماخذ الرابط على زد",
     "url": "https://kmar.zid.store/",
-    "same": true
+    "same": false
    }
   ],
   "sources": [
