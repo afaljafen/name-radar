@@ -1,0 +1,68 @@
+{
+ "ar": "شذا",
+ "en": "SHATHA",
+ "at": "2026-12-29T04:55:53.222Z",
+ "domains": [
+  {
+   "d": "shatha.com",
+   "s": "taken"
+  },
+  {
+   "d": "shatha.sa",
+   "s": "taken"
+  },
+  {
+   "d": "shatha.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "shatha.store",
+   "s": "taken"
+  },
+  {
+   "d": "shatha.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "shathamug.com",
+   "s": "free"
+  },
+  {
+   "d": "shathacup.com",
+   "s": "free"
+  },
+  {
+   "d": "shathasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 10,
+  "dead": 3
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Shatha",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/shatha",
+    "same": true
+   },
+   {
+    "name": "شذى | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://shatha.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
