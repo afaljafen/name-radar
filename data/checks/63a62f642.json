@@ -1,0 +1,80 @@
+{
+ "ar": "غدق",
+ "en": "GHADAQ",
+ "at": "2026-12-29T14:57:49.665Z",
+ "domains": [
+  {
+   "d": "ghadaq.com",
+   "s": "taken"
+  },
+  {
+   "d": "ghadaq.sa",
+   "s": "free"
+  },
+  {
+   "d": "ghadaq.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "ghadaq.store",
+   "s": "taken"
+  },
+  {
+   "d": "ghadaq.shop",
+   "s": "free"
+  },
+  {
+   "d": "ghadaqmug.com",
+   "s": "free"
+  },
+  {
+   "d": "ghadaqcup.com",
+   "s": "free"
+  },
+  {
+   "d": "ghadaqsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 2,
+  "dead": 3
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "غدق | Ghadaq",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%BA%D8%AF%D9%82-ghadaq/id6785027272?uo=4",
+    "same": true
+   },
+   {
+    "name": "Ghadaq - غدق",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/ghadaq-%D8%BA%D8%AF%D9%82/id6746170701?uo=4",
+    "same": true
+   },
+   {
+    "name": "غَدق",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/ghadaq",
+    "same": false
+   },
+   {
+    "name": "غَدق | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://ghadaq.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
