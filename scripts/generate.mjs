@@ -25,10 +25,25 @@ const THEMES = [
 // توحيد الكتابة حتى لا يعود "الشنة" أو "شنه" كاسم جديد
 export const norm = s => String(s)
   .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
-  .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
-  .replace(/\s+/g, '').replace(/^ال(?=.{2,})/, '');
+  .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ا').replace(/ة/g, 'ه')
+  .replace(/\s+/g, '').replace(/^ال(?=.{2,})/, '').replace(/(?<=.{2})ه$/, ''); // نفحة ونفح اسم واحد
 
-const PATH_OK = /^[MmLlHhVvCcSsQqTtAaZz0-9\s,.+\-eE]+$/;
+// أوامر مطلقة فقط بدون A، لأن الأقواس كانت تطلع أشكالًا ناقصة
+const PATH_OK = /^[MLHVCSQZ0-9\s,.\-]+$/;
+const ROLES = ['ink', 'dark', 'light', 'cut', 'line'];
+function box(shapes) {
+  const xs = [], ys = [];
+  for (const { role, d } of shapes) {
+    if (role === 'cut') continue;
+    for (const [, c, rest] of d.matchAll(/([MLHVCSQ])([^MLHVCSQZ]*)/g)) {
+      const n = (rest.match(/-?\d*\.?\d+/g) ?? []).map(Number);
+      n.forEach((v, i) => (c === 'H' ? xs : c === 'V' ? ys : i % 2 ? ys : xs).push(v));
+    }
+  }
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  // يملأ أغلب المربع، ولا يطلع برا
+  return x0 >= -2 && y0 >= -2 && x1 <= 102 && y1 <= 102 && x1 - x0 >= 45 && y1 - y0 >= 45;
+}
 export function clean(raw, seen) {
   const ar = String(raw?.ar ?? '').replace(/[\u064B-\u065F\u0640]/g, '').trim();
   const en = String(raw?.en ?? '').trim().toUpperCase();
@@ -36,14 +51,14 @@ export function clean(raw, seen) {
   if (!/^[A-Z]{2,10}$/.test(en)) return null;
   if (seen.has(norm(ar))) return null;
   const shapes = (Array.isArray(raw.shapes) ? raw.shapes : [])
-    .filter(s => ['ink', 'cut', 'line'].includes(s?.role) && typeof s.d === 'string'
-      && /^\s*M/i.test(s.d) && s.d.length <= 900 && PATH_OK.test(s.d))
-    .slice(0, 8).map(s => ({ role: s.role, d: s.d.trim() }));
-  if (shapes.length < 2 || !shapes.some(s => s.role !== 'cut')) return null;
+    .filter(s => ROLES.includes(s?.role) && typeof s.d === 'string'
+      && /^\s*M/i.test(s.d) && s.d.length <= 1200 && PATH_OK.test(s.d))
+    .slice(0, 14).map(s => ({ role: s.role, d: s.d.trim() }));
+  if (shapes.length < 3 || !shapes.some(s => s.role === 'ink') || !box(shapes)) return null;
   const text = (v, n) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
   return {
     ar, en, theme: text(raw.theme, 30), meaning: text(raw.meaning, 180),
-    why: text(raw.why, 180), risk: text(raw.risk, 160), slogan: text(raw.slogan, 60), shapes
+    why: text(raw.why, 180), risk: text(raw.risk, 160), slogan: text(raw.slogan, 60), art: text(raw.art, 400), shapes
   };
 }
 
@@ -54,17 +69,17 @@ const schema = {
     properties: {
       ar: { type: 'STRING' }, en: { type: 'STRING' },
       theme: { type: 'STRING', enum: THEMES.map(t => t[0]) },
-      meaning: { type: 'STRING' }, why: { type: 'STRING' }, risk: { type: 'STRING' }, slogan: { type: 'STRING' },
+      meaning: { type: 'STRING' }, why: { type: 'STRING' }, risk: { type: 'STRING' }, slogan: { type: 'STRING' }, art: { type: 'STRING' },
       shapes: {
         type: 'ARRAY',
         items: {
           type: 'OBJECT',
-          properties: { role: { type: 'STRING', enum: ['ink', 'cut', 'line'] }, d: { type: 'STRING' } },
+          properties: { role: { type: 'STRING', enum: ROLES }, d: { type: 'STRING' } },
           required: ['role', 'd']
         }
       }
     },
-    required: ['ar', 'en', 'theme', 'meaning', 'why', 'risk', 'slogan', 'shapes']
+    required: ['ar', 'en', 'theme', 'meaning', 'why', 'risk', 'slogan', 'art', 'shapes']
   }
 };
 
@@ -80,10 +95,14 @@ ${THEMES.map(t => `- ${t[0]}: ${t[1]}`).join('\n')}
 - en: كتابة لاتينية بسيطة بحروف كبيرة فقط.
 - meaning: المعنى في جملة. why: لماذا يناسب مق القهوة. risk: أهم عيب بصراحة. slogan: عبارة قصيرة باللهجة السعودية.
 
-الرمز shapes: رمز مسطح بسيط يعبر عن معنى الاسم، داخل مربع 100×100 مع هامش 8 من كل جهة.
-- من شكلين إلى 6 أشكال، كل شكل مسار SVG في d (أوامر M L H V C S Q A Z فقط).
-- role: "ink" تعبئة كاملة، "cut" تفريغ فوق التعبئة، "line" خط سميك بدون تعبئة.
-- ابدأ بالأشكال الكبيرة ثم التفريغ. متوازن وواضح بحجم صغير، ويصلح للحفر بلون واحد. لا تكتب حروفًا داخل الرمز، ولا تقلد شعارًا معروفًا.
+art: وصف بالإنجليزية من 25 إلى 45 كلمة لمشهد الرمز كشعار برونزي بارز فاخر: ما الشيء المرسوم، زاويته، وتفصيلة تراثية سعودية واحدة. لا تذكر نصوصًا أو أسماء علامات.
+
+الرمز shapes: شعار برونزي بارز كأنه ختم معدني فاخر، يعبر عن معنى الاسم بشيء ملموس يُعرف فورًا (دلة، فنجان، قربة، جمرة، رف نجدي، بئر، هيل...)، لا خطوطًا مجردة. الداشبورد يلون الأدوار بتدرج برونزي ولمعة.
+- مربع 100×100، والرمز في الوسط ويملأ من 10 إلى 90 تقريبًا في الاتجاهين.
+- من 4 إلى 12 شكلًا، كل شكل مسار SVG في d بأوامر مطلقة كبيرة فقط: M L H V C S Q Z. ممنوع A. ارسم الدائرة بأربعة منحنيات C.
+- role: "ink" جسم برونزي أساسي، "dark" جانب الظل، "light" لمعة رفيعة على جهة الضوء (أعلى اليسار)، "cut" تفريغ، "line" خط سميك مثل المقبض أو البخار.
+- الترتيب: الجسم، ثم الظل فوقه داخل حدوده، ثم التفريغ والزخرفة، ثم اللمعة أخيرًا.
+- متناظر أو متزن، منحنيات ناعمة، وزخرفة نجدية بسيطة مثل المثلثات إذا ناسبت. واضح بحجم صغير. لا حروف، ولا تقليد لشعار معروف.
 
 أسماء مرفوضة أو مستخدمة، لا تكررها ولا تكرر مشتقاتها القريبة:
 ${avoid.join('، ')}`;

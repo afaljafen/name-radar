@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Kufam:wght@500;700&family=Lalezar&family=Reem+Kufi:wght@600&display=swap">
 <style>
-:root{--ink:#1B1714;--clay:#9C4F2E;--gyp:#F4EFE6;--page:#fff;--soft:#f1f0ef;--line:#dddad7;--muted:#66605b;--logo:"Kufam";--fg:var(--gyp);--bg:var(--clay)}
+:root{--ink:#1B1714;--clay:#9C4F2E;--gyp:#F4EFE6;--page:#fff;--soft:#f1f0ef;--line:#dddad7;--muted:#66605b;--logo:"Kufam";--fg:#C98A4B;--bg:#1B1714;--metal:linear-gradient(160deg,#F3D3A0 0%,#C98A4B 32%,#8A5226 58%,#D9A066 82%,#7A451F 100%)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.7 Alexandria,sans-serif}
 main,header{max-width:1180px;margin:auto;padding:0 16px}
@@ -28,6 +28,18 @@ article{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:
 .logo{background:var(--bg);color:var(--fg);padding:26px 16px 22px;text-align:center}
 .logo svg{width:104px;height:104px;display:block;margin:0 auto 8px}
 .logo .ar{font:700 50px/1.35 var(--logo),Kufam,sans-serif}
+.metal .logo .ar,.metal .logo .en{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;margin-inline:auto}
+.metal .logo svg{filter:drop-shadow(0 2px 1px rgba(0,0,0,.45))}
+.new{background:var(--clay);color:#fff;border-color:var(--clay);min-height:48px;padding:0 20px;font-size:16px}
+.new:hover{background:#7f3f24}.new:disabled{opacity:.6;cursor:default}
+.go{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px}
+#msg{font-size:14px;color:var(--muted)}
+dialog{border:0;border-radius:16px;padding:22px;max-width:min(440px,calc(100vw - 32px));color:var(--ink);line-height:1.7}
+dialog::backdrop{background:rgba(27,23,20,.6)}
+dialog h2{margin:0 0 6px;font-size:20px}dialog ol{padding-inline-start:20px;margin:8px 0 14px}
+dialog input{width:100%;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;direction:ltr}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.link{border:0;background:none;text-decoration:underline;color:var(--muted);padding:0 4px}
 .logo .en{font:500 18px/1.3 Kufam,sans-serif;letter-spacing:.06em}
 .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .body p{margin:0}
@@ -35,7 +47,7 @@ article{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:
 .risk{color:var(--muted)}
 .meta{font-size:13px;color:var(--muted);margin-top:auto!important;padding-top:6px}
 .acts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.acts a{grid-column:span 3}
+.acts a,.acts .wide{grid-column:span 3}
 .empty{padding:40px 0;color:var(--muted)}
 #more{margin:0 auto 40px;display:flex}
 [hidden]{display:none!important}
@@ -45,23 +57,42 @@ article{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:
 <header>
 <h1>رادار الأسماء</h1>
 <p id="status" role="status">يحمّل الأسماء</p>
+<div class="go"><button class="new" id="now">ولّد خمسة الآن</button><span id="msg" role="status"></span><button class="link" id="forget" hidden>انسَ الرمز</button></div>
 <div class="bar" id="tabs" role="group" aria-label="تصفية"></div>
 <div class="looks">
 <label>الخط <select id="font"><option value="Kufam">كوفام</option><option value="Reem Kufi">ريم كوفي</option><option value="Lalezar">لاله زار</option><option value="Alexandria">الإسكندرية</option></select></label>
-<label>اللون <select id="color"><option value="clay">طين</option><option value="ink">فحم</option><option value="gyp">جص</option></select></label>
+<label>اللون <select id="color"><option value="bronze">برونز على فحم</option><option value="bronzeg">برونز على جص</option><option value="clay">طين</option><option value="ink">فحم</option><option value="gyp">جص</option></select></label>
 </div>
 </header>
 <main>
 <div id="list"></div>
 <button id="more" hidden>اعرض أكثر</button>
 </main>
+<dialog id="ask" aria-labelledby="askT">
+<h2 id="askT">تفعيل زر التوليد</h2>
+<p>الزر يحتاج رمز من GitHub مرة وحدة. ينحفظ في هذا المتصفح فقط.</p>
+<ol>
+<li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">صفحة الرموز</a>.</li>
+<li>Repository access: اختر Only select repositories ثم name-radar فقط.</li>
+<li>Permissions: أضف Actions واجعلها Read and write.</li>
+<li>أنشئ الرمز والصقه هنا.</li>
+</ol>
+<label for="tok">الرمز</label><input id="tok" type="password" autocomplete="off" spellcheck="false">
+<p id="tokErr" class="risk" role="alert"></p>
+<div class="row"><button class="new" id="tokSave">احفظ وولّد</button><a class="b" target="_blank" rel="noopener" href="https://github.com/afaljafen/name-radar/actions/workflows/names.yml">شغّله من GitHub بدون رمز</a><button id="tokNo">إلغاء</button></div>
+</dialog>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="bz" gradientUnits="userSpaceOnUse" x1="15" y1="5" x2="85" y2="95"><stop offset="0" stop-color="#F3D3A0"/><stop offset=".3" stop-color="#C98A4B"/><stop offset=".55" stop-color="#8A5226"/><stop offset=".8" stop-color="#D9A066"/><stop offset="1" stop-color="#7A451F"/></linearGradient>
+<linearGradient id="bzd" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="80" y2="95"><stop offset="0" stop-color="#8A5226"/><stop offset="1" stop-color="#4E2A12"/></linearGradient>
+<linearGradient id="bzl" gradientUnits="userSpaceOnUse" x1="20" y1="5" x2="70" y2="90"><stop offset="0" stop-color="#FFF1D6"/><stop offset="1" stop-color="#EBBE83"/></linearGradient>
+</defs></svg>
 <script>
 const OWNER='afaljafen',REPO='name-radar',PAGE=30;
 const $=s=>document.querySelector(s);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 let items=[],votes=store.get('votes',{}),tab='new',shown=PAGE;
 const TABS=[['new','ما قررت فيها'],['like','عجبتني'],['taken','محجوزة'],['no','ما تناسب'],['all','الكل']];
-const LOOK={clay:['var(--clay)','var(--gyp)'],ink:['var(--ink)','var(--gyp)'],gyp:['var(--gyp)','var(--clay)']};
+const LOOK={bronze:['#1B1714','#C98A4B',1],bronzeg:['var(--gyp)','#8A5226',1],clay:['var(--clay)','var(--gyp)'],ink:['var(--ink)','var(--gyp)'],gyp:['var(--gyp)','var(--clay)']};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const PATH_OK=/^[MmLlHhVvCcSsQqTtAaZz0-9\s,.+\-eE]+$/;
 
@@ -71,8 +102,11 @@ function mark(shapes){
   for(const {role,d} of shapes||[]){
     if(!PATH_OK.test(d))continue;
     const p=document.createElementNS(ns,'path');p.setAttribute('d',d);
-    if(role==='line'){p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','6');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round')}
-    else p.setAttribute('fill',role==='cut'?'var(--bg)':'currentColor');
+    const M=document.body.classList.contains('metal');
+    if(role==='line'){p.setAttribute('fill','none');p.setAttribute('stroke',M?'url(#bz)':'currentColor');p.setAttribute('stroke-width','6');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round')}
+    else if(role==='cut')p.setAttribute('fill','var(--bg)');
+    else if(M){p.setAttribute('fill',role==='dark'?'url(#bzd)':role==='light'?'url(#bzl)':'url(#bz)');if(role==='ink'){p.setAttribute('stroke','url(#bzl)');p.setAttribute('stroke-width','.7')}}
+    else{p.setAttribute('fill','currentColor');if(role!=='ink'){p.setAttribute('fill','var(--bg)');p.setAttribute('opacity',role==='dark'?'.28':'.5')}}
     s.append(p);
   }
   return s;
@@ -91,8 +125,17 @@ function card(i){
     x.onclick=()=>{if(votes[i.ar]===k)delete votes[i.ar];else votes[i.ar]=k;store.set('votes',votes);draw()};acts.append(x);
   }
   const s=el('a','b','افحصه في سجل العلامات');s.href=saip(i.ar);s.target='_blank';s.rel='noopener';acts.append(s);
+  const g=el('button','wide','انسخ وصف الشعار لجيميني');g.onclick=async()=>{try{await navigator.clipboard.writeText(brief(i));g.textContent='تم النسخ، الصقه في جيميني'}catch{g.textContent='تعذر النسخ'}setTimeout(()=>g.textContent='انسخ وصف الشعار لجيميني',3000)};acts.append(g);
   b.append(acts);a.append(l,b);return a;
 }
+const brief=i=>`Design a premium logo for a Saudi thermal coffee mug brand.
+Arabic name, spelled exactly: ${i.ar}
+English name, spelled exactly: ${i.en}
+Meaning: ${i.meaning}
+Symbol: ${i.art||'one simple, instantly recognisable object that expresses the meaning, with a subtle Najdi triangle detail'}
+Style: polished antique bronze emblem in low relief, warm metallic gradient, soft highlight from the upper left, fine bevelled edges, elegant and minimal, on a plain matte charcoal background (#1B1714).
+Layout: symbol centred on top, the Arabic name large below it in a clean geometric Kufic style, the English name small in spaced capitals underneath. Perfectly centred, square 1:1, generous margins.
+Rules: only these two names as text, connected Arabic letters written right to left with correct dots, no extra text, no mockup, no watermark, no imitation of existing logos.`;
 const inTab=(i,t)=>t==='all'||(t==='new'?!votes[i.ar]:votes[i.ar]===t);
 function draw(){
   const T=$('#tabs');T.replaceChildren(...TABS.map(([k,t])=>{const b=el('button','',t+' '+items.filter(i=>inTab(i,k)).length);b.setAttribute('aria-pressed',tab===k);b.onclick=()=>{tab=k;shown=PAGE;draw()};return b}));
@@ -103,9 +146,9 @@ function draw(){
 $('#more').onclick=()=>{shown+=PAGE;draw()};
 function look(){
   const f=$('#font').value,c=$('#color').value,r=document.documentElement.style;
-  r.setProperty('--logo','"'+f+'"');r.setProperty('--bg',LOOK[c][0]);r.setProperty('--fg',LOOK[c][1]);store.set('look',[f,c]);
+  r.setProperty('--logo','"'+f+'"');r.setProperty('--bg',LOOK[c][0]);r.setProperty('--fg',LOOK[c][1]);document.body.classList.toggle('metal',!!LOOK[c][2]);store.set('look2',[f,c]);draw();
 }
-const saved=store.get('look',null);if(saved){$('#font').value=saved[0];$('#color').value=saved[1]}
+const saved=store.get('look2',null);if(saved){$('#font').value=saved[0];$('#color').value=saved[1]}
 $('#font').onchange=$('#color').onchange=look;look();
 
 // النسخة الخام أحدث من نسخة Pages، لأن حفظ الأتمتة ما يعيد نشر الصفحة
@@ -116,7 +159,48 @@ async function load(){
   }
   if(!items.length)$('#status').textContent='تعذر تحميل الأسماء. حدّث الصفحة بعد شوي.';
 }
-load();setInterval(load,10*60*1000);
+load();setInterval(()=>{if(!busy)load()},10*60*1000);
+
+// زر التوليد: يشغل نفس الأتمتة فورًا، والجدول كل ساعة يبقى كما هو
+let busy=false;
+const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
+const token=()=>store.get('gh',null);
+const say=t=>$('#msg').textContent=t;
+const gh=(path,o={})=>fetch(API+path,{cache:'no-store',...o,headers:{Authorization:'Bearer '+token(),Accept:o.raw?'application/vnd.github.raw+json':'application/vnd.github+json'}});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+$('#forget').hidden=!token();
+$('#forget').onclick=()=>{try{localStorage.removeItem('gh')}catch{}$('#forget').hidden=true;say('انحذف الرمز من هذا المتصفح')};
+$('#now').onclick=()=>token()?run():$('#ask').showModal();
+$('#tokNo').onclick=()=>$('#ask').close();
+$('#tokSave').onclick=()=>{
+  const t=$('#tok').value.trim();
+  if(!/^(github_pat_|ghp_)\w{20,}$/.test(t)){$('#tokErr').textContent='الرمز لازم يبدأ بـ github_pat_';return}
+  $('#tokErr').textContent='';store.set('gh',t);$('#tok').value='';$('#ask').close();$('#forget').hidden=false;run();
+};
+async function run(){
+  if(busy)return;busy=true;$('#now').disabled=true;say('يرسل الطلب');
+  try{
+    const since=Date.now()-60000;
+    const r=await gh('/actions/workflows/names.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
+    if(r.status===401||r.status===403||r.status===404){try{localStorage.removeItem('gh')}catch{}$('#forget').hidden=true;throw new Error('الرمز منتهي أو صلاحيته ناقصة. اضغط الزر وحط رمز جديد')}
+    if(!r.ok)throw new Error('GitHub رفض الطلب، جرّب بعد شوي');
+    let done=null;
+    for(let n=0;n<110&&!done;n++){
+      say('جيميني يفكر ويرسم، غالبًا من دقيقة إلى عشر');await sleep(8000);
+      const q=await gh('/actions/runs?event=workflow_dispatch&per_page=1');if(!q.ok)continue;
+      const w=(await q.json()).workflow_runs?.[0];
+      if(w&&Date.parse(w.created_at)>since&&w.status==='completed')done=w;
+    }
+    if(!done)throw new Error('طوّل أكثر من المعتاد. حدّث الصفحة بعد شوي');
+    if(done.conclusion!=='success')throw new Error('ما ضبطت هالمرة، جرّب مرة ثانية');
+    const before=new Set(items.map(i=>i.ar)),f=await gh('/contents/data/names.json?ref=main',{raw:1});
+    if(!f.ok)throw new Error('جهزت، حدّث الصفحة عشان تشوفها');
+    const j=await f.json();items=j.items;const add=items.filter(i=>!before.has(i.ar)).length;
+    if(add){tab='new';shown=PAGE;$('#status').textContent='خمسة أسماء جديدة كل ساعة. آخر تحديث '+when(j.updated)}
+    draw();say(add?'نزلت أسماء جديدة: '+add:'جيميني مزحوم الحين، جرّب بعد دقايق');
+  }catch(e){say(e instanceof TypeError?'فيه مشكلة في الاتصال، جرّب مرة ثانية':e.message)}
+  busy=false;$('#now').disabled=false;
+}
 </script>
 </body>
 </html>
