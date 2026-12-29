@@ -1,0 +1,74 @@
+{
+ "ar": "ركوة",
+ "en": "RAKWAH",
+ "at": "2026-12-29T14:59:23.197Z",
+ "domains": [
+  {
+   "d": "rakwah.com",
+   "s": "taken"
+  },
+  {
+   "d": "rakwah.sa",
+   "s": "free"
+  },
+  {
+   "d": "rakwah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "rakwah.store",
+   "s": "free"
+  },
+  {
+   "d": "rakwah.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "rakwahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "rakwahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "rakwahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 6,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "ركوة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B1%D9%83%D9%88%D8%A9/id1660636889?uo=4",
+    "same": true
+   },
+   {
+    "name": "ركوة",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/rakwah",
+    "same": true
+   },
+   {
+    "name": "COSH | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://rakwah.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
