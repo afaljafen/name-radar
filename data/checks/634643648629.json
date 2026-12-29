@@ -1,0 +1,55 @@
+{
+ "ar": "شكوة",
+ "en": "SHAKWA",
+ "at": "2026-12-29T18:11:48.504Z",
+ "domains": [
+  {
+   "d": "shakwa.com",
+   "s": "taken"
+  },
+  {
+   "d": "shakwa.sa",
+   "s": "free"
+  },
+  {
+   "d": "shakwa.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "shakwa.store",
+   "s": "free"
+  },
+  {
+   "d": "shakwa.shop",
+   "s": "free"
+  },
+  {
+   "d": "shakwamug.com",
+   "s": "free"
+  },
+  {
+   "d": "shakwacup.com",
+   "s": "free"
+  },
+  {
+   "d": "shakwasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
