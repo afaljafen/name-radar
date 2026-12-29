@@ -1,0 +1,86 @@
+{
+ "ar": "رف",
+ "en": "RAFF",
+ "at": "2026-12-29T18:11:13.723Z",
+ "domains": [
+  {
+   "d": "raff.com",
+   "s": "taken"
+  },
+  {
+   "d": "raff.sa",
+   "s": "free"
+  },
+  {
+   "d": "raff.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "raff.store",
+   "s": "free"
+  },
+  {
+   "d": "raff.shop",
+   "s": "free"
+  },
+  {
+   "d": "raffmug.com",
+   "s": "free"
+  },
+  {
+   "d": "raffcup.com",
+   "s": "free"
+  },
+  {
+   "d": "raffsa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 3,
+  "near": 9,
+  "dead": 3
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "RAFF",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/raff/id6760615338?uo=4",
+    "same": true
+   },
+   {
+    "name": "Raff - Çöpe Atma, Paylaş!",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/raff-%C3%A7%C3%B6pe-atma-payla%C5%9F/id6791944987?uo=4",
+    "same": true
+   },
+   {
+    "name": "رف — متجرك وطلبات واتساب في مكان واحد",
+    "what": "raffsa.com",
+    "url": "https://www.raffsa.com/",
+    "same": true
+   },
+   {
+    "name": "رف كتب",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/raff",
+    "same": true
+   },
+   {
+    "name": "Hussain Essa | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://raff.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
