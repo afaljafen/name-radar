@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-29T09:23:28.383Z",
+ "updated": "2026-12-29T10:06:40.694Z",
  "items": [
+  {
+   "ar": "صبيب",
+   "en": "SABEEB",
+   "theme": "شرب",
+   "meaning": "الصبيب هو السائل المسكوب وانسياب القهوة الصافية عند الصب من المصب.",
+   "why": "يصف لحظة انسياب القهوة الساخنة والذكية داخل المق اليومي بسلاسة وأناقة.",
+   "risk": "كلمة قديمة قد تحتاج لترسيخ الوعي بمعناها الفصيح والجمالي.",
+   "slogan": "مع كل صبيب.. كيف يطيب",
+   "art": "An elegant circular bronze seal showing the stylized spout of a classic Saudi Dallah pouring a stream of coffee, accented with engraved geometric Bedouin lines in deep relief.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 20 L 45 45 C 45 55, 35 60, 25 50 L 15 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 30 30 L 45 45 C 45 55, 35 60, 35 60 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 43 47 C 48 60, 52 75, 55 90 L 60 90 C 57 75, 53 60, 47 47 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 42 C 43 45, 45 43, 42 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 22 23 L 32 33 C 30 38, 25 35, 20 28 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T10:06:40.694Z"
+  },
+  {
+   "ar": "لذة",
+   "en": "LAZZAH",
+   "theme": "ذوق",
+   "meaning": "اللذة هي قمة المذاق الفاخر والشعور بالاستمتاع بنكهة القهوة والمزاج.",
+   "why": "اسم يعبر مباشرة عن تجربة التذوق الرائعة والاستمتاع بالنكهة الساخنة طوال اليوم.",
+   "risk": "اسم مباشر جداً وقد يتطلب حماية علامة تجارية في فئات متعددة.",
+   "slogan": "احفظ اللذة.. لآخر رشفة",
+   "art": "A striking embossed bronze emblem displaying a whole cardamom pod with engraved longitudinal ridges, framed inside a sculpted Saudi heritage shield with bevelled edges.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 75 35, 75 65, 50 85 C 25 65, 25 35, 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 75 35, 75 65, 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 20 C 48 40, 48 60, 50 80 C 52 60, 52 40, 50 20 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 35 30 C 28 45, 28 55, 35 70 C 31 55, 31 45, 35 30 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T10:06:40.694Z"
+  },
+  {
+   "ar": "سقاء",
+   "en": "SIQAA",
+   "theme": "حفظ الماء",
+   "meaning": "السقاء هو الوعاء الجلدي الأصيل المخصص لحفظ المشروبات باردة وطازجة.",
+   "why": "اسم قوي وقصير يعبر عن المتانة وحفظ برودة السوائل وحرارتها طوال اليوم.",
+   "risk": "اسم فصيح قديم قد يبدو رسمياً للغاية إن لم يُقدّم بهوية بصرية حديثة.",
+   "slogan": "سقاء يحفظ كيفك.. طازج ودافئ",
+   "art": "A solid bronze medallion featuring a sculpted vintage flask container embellished with geometric Najdi triangular cutouts and polished metallic highlights.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 35 15 L 65 15 L 65 25 L 75 40 L 75 80 C 75 88, 25 88, 25 80 L 25 40 L 35 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 65 15 L 65 25 L 75 40 L 75 80 C 75 88, 50 88, 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 45 L 60 60 H 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 42 L 36 28 L 36 18 L 38 18 L 38 27 L 30 43 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T10:06:40.694Z"
+  },
+  {
+   "ar": "غدق",
+   "en": "GHADAQ",
+   "theme": "شرب",
+   "meaning": "الماء الغزير الكثير والقطر الكبار من المطر.",
+   "why": "يعبر عن الارتواء الكامل والوفرة التي يقدمها المق بحجمه المثالي.",
+   "risk": "قد يرتبط في الأذهان بالمطر أكثر من أوعية الشرب.",
+   "slogan": "يرويك ويجمل يومك",
+   "art": "A luxurious bronze seal featuring a stylized rain cloud dropping a heavy, perfectly symmetrical droplet. The design uses sharp Najdi triangular patterns on the cloud's edge, highlighting a blend of traditional desert weather and modern minimalist aesthetics.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C20 10 20 40 20 60 C20 80 35 90 50 90 C65 90 80 80 80 60 C80 40 80 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 90 C65 90 80 80 80 60 C80 45 75 25 60 15 V85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M35 50 C35 40 40 30 45 25 C42 35 42 45 45 55 C40 50 35 55 35 50 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T10:06:40.694Z"
+  },
   {
    "ar": "نغبة",
    "en": "NAGHBAH",
