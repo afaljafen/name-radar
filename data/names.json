@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-29T12:07:14.659Z",
+ "updated": "2026-12-29T13:16:18.790Z",
  "items": [
+  {
+   "ar": "سواغ",
+   "en": "SAWAGH",
+   "theme": "شرب",
+   "meaning": "سهولة انسياب المشروب وهنائه وطيبه في الحلق عند الشرب.",
+   "why": "يعبر عن تجربة شرب القهوة السلسة والممتعة من المق دون أي حرارة تضايق الشفتين.",
+   "risk": "قد يتطلب التعريف بمعناه اللغوي لمن لا يعرف جذر السوغ والانسياب.",
+   "slogan": "سواغ القند.. على أول رشفة",
+   "art": "Embossed bronze emblem centered featuring a sleek Saudi coffee cup with an elegant flowing steam curve, shown from a front angle. Detailed with geometric Najdi triangular engravings along the metallic rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M25,30 C25,20 75,20 75,30 L70,80 C70,85 30,85 30,80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M55,22 C68,22 75,26 75,30 L70,80 C68,84 55,84 55,80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,30 C30,24 70,24 70,30 C70,36 30,36 30,30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M28,35 C27,45 32,75 34,78 C33,75 29,45 30,35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M45,18 C45,10 55,12 55,5"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T13:16:18.790Z"
+  },
+  {
+   "ar": "عرف",
+   "en": "ARF",
+   "theme": "ذوق",
+   "meaning": "الرائحة الفواحة الطيبة الذكية التي تتضوع من البن والهيل.",
+   "why": "يرتبط مباشرة بأول لحظة لفتح المق وفواح عبير القهوة السعودية الطازجة.",
+   "risk": "قصر الكلمة للغاية قد يجعلها تتشابه مع كلمات أخرى بدون تشكيل.",
+   "slogan": "عرف الهيل.. يسبق الرشفة",
+   "art": "Embossed bronze emblem showcasing an aromatic roasted coffee bean angled diagonally, surrounded by rising scent vapors. Features traditional Saudi pattern cutouts carved into the central seam for a luxurious metallic finish.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,20 C75,20 85,45 85,60 C85,80 65,88 50,88 C35,88 15,80 15,60 C15,45 25,20 50,20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,20 C68,20 85,45 85,60 C85,80 65,88 50,88 L50,20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50,25 C40,40 60,60 50,83 C52,83 62,60 42,40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M22,40 C28,26 42,22 50,22 C40,24 28,30 24,42 Z"
+    },
+    {
+     "role": "line",
+     "d": "M40,15 C35,10 40,5 45,2"
+    },
+    {
+     "role": "line",
+     "d": "M60,15 C55,10 60,5 65,2"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T13:16:18.790Z"
+  },
+  {
+   "ar": "مزادة",
+   "en": "MAZADAH",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي تراثي محكم ومصنوع لحفظ الماء والسوائل في السفر والترحال.",
+   "why": "رمز أصيل لحفظ السوائل والحرارة من التراث البدوي السعودي واستمرار لجودة الحفظ.",
+   "risk": "اسم قديم يميل للطابع التراثي وقد لا ينطق بسلاسة لدى فئة الشباب.",
+   "slogan": "مزادتك معك.. وين ما طرقت",
+   "art": "Embossed bronze emblem portraying an authentic Bedouin leather water vessel from a three-quarters perspective. Styled with intricate Saudi desert stitch work and geometric triangle motifs engraved on the polished bronze body.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,15 C65,15 80,30 80,55 C80,80 65,88 50,88 C35,88 20,80 20,55 C20,30 35,15 50,15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,15 C65,15 80,30 80,55 C80,80 65,88 50,88 L50,88 L50,15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40,45 L50,35 L60,45 L50,55 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M42,15 L58,15 L55,22 L45,22 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25,40 C22,50 25,70 35,80 C27,70 24,50 28,40 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T13:16:18.790Z"
+  },
+  {
+   "ar": "ظليل",
+   "en": "DHALEEL",
+   "theme": "حرارة وبرودة",
+   "meaning": "المكان المظلل الوارف البارد الذي يقي من حرارة الشمس والعراء.",
+   "why": "يعكس البرودة العالية والانتعاش للمشروبات الباردة داخل المق في الصيف.",
+   "risk": "يوحي بالبرودة أكثر من الحرارة مما يجعله يركز على المشروبات الباردة.",
+   "slogan": "ظلّك البارد.. وين ما تسافر",
+   "art": "Embossed bronze emblem featuring a stylized Saudi palm leaf canopy sheltering a sleek thermal mug below, seen from a front elevation. Crafted with fine leaf veining and etched Najdi geometric accents.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,15 C20,25 15,55 15,65 C35,55 45,45 50,35 C55,45 65,55 85,65 C85,55 80,25 50,15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,15 C55,45 65,55 85,65 C85,55 80,25 50,15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40,50 L60,50 L56,85 L44,85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45,18 C28,26 22,48 20,58 C26,48 35,32 46,24 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T13:16:18.790Z"
+  },
+  {
+   "ar": "نمير",
+   "en": "NAMIR",
+   "theme": "ذوق",
+   "meaning": "الماء أو الشراب النمير هو الشراب العذب الصافي الناجع في الري.",
+   "why": "يعكس جودة القهوة وصفاء طعمها في وعاء يحافظ على خصائصها الأصلية.",
+   "risk": "قد يختلط المعنى عند البعض بكلمة 'نمر' الحيوان إذا لم تُقرأ بعناية.",
+   "slogan": "يصفي لك الكيف",
+   "art": "A sophisticated bronze relief depicting a single, crystalline liquid drop. The drop captures a reflection of a traditional desert horizon, showcasing clean lines and a polished metallic finish that suggests purity and clarity.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 25 55 25 85 50 85 C 75 85 75 55 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 65 55 65 85 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 65 L 60 65 L 50 75 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 42 50 C 42 45 45 42 50 42 L 50 47 C 47 47 47 50 47 50 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T13:16:18.790Z"
+  },
   {
    "ar": "لغبة",
    "en": "LAGHBA",
