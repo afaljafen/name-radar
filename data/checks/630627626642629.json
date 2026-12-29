@@ -1,0 +1,62 @@
+{
+ "ar": "ذائقة",
+ "en": "DHAIQAH",
+ "at": "2026-12-29T18:10:46.763Z",
+ "domains": [
+  {
+   "d": "dhaiqah.com",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqah.sa",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqah.store",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqah.shop",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "dhaiqahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 1,
+  "dead": 2
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "ذائقة الموت - أيمن العتوم",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B0%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%A3%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%AA%D9%88%D9%85/id1212788627?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
