@@ -1,7 +1,7 @@
 {
  "ar": "وهجة",
  "en": "WAHJA",
- "at": "2026-12-29T04:34:23.967Z",
+ "at": "2026-12-29T04:36:52.077Z",
  "domains": [
   {
    "d": "wahja.com",
@@ -21,7 +21,7 @@
   },
   {
    "d": "wahja.shop",
-   "s": "taken"
+   "s": "unknown"
   },
   {
    "d": "wahjamug.com",
@@ -43,6 +43,20 @@
   "dead": 0
  },
  "stores": {
-  "status": "unknown"
+  "status": "amber",
+  "found": [
+   {
+    "name": "WAHJA Mine of Technology",
+    "what": "wahja.com",
+    "url": "https://wahja.com/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
  }
 }
