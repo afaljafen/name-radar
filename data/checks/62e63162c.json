@@ -1,0 +1,62 @@
+{
+ "ar": "خرج",
+ "en": "KHURJ",
+ "at": "2026-12-29T18:10:58.453Z",
+ "domains": [
+  {
+   "d": "khurj.com",
+   "s": "taken"
+  },
+  {
+   "d": "khurj.sa",
+   "s": "free"
+  },
+  {
+   "d": "khurj.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "khurj.store",
+   "s": "free"
+  },
+  {
+   "d": "khurj.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "khurjmug.com",
+   "s": "free"
+  },
+  {
+   "d": "khurjcup.com",
+   "s": "free"
+  },
+  {
+   "d": "khurjsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 4,
+  "dead": 5
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "حراج الخرج",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AD%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%AE%D8%B1%D8%AC/id1274629677?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
