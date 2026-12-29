@@ -1,0 +1,80 @@
+{
+ "ar": "روية",
+ "en": "RAWYAH",
+ "at": "2026-12-29T04:49:35.449Z",
+ "domains": [
+  {
+   "d": "rawyah.com",
+   "s": "taken"
+  },
+  {
+   "d": "rawyah.sa",
+   "s": "free"
+  },
+  {
+   "d": "rawyah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "rawyah.store",
+   "s": "free"
+  },
+  {
+   "d": "rawyah.shop",
+   "s": "free"
+  },
+  {
+   "d": "rawyahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "rawyahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "rawyahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 4,
+  "near": 1,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "روية",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B1%D9%88%D9%8A%D8%A9/id6846794540?uo=4",
+    "same": true
+   },
+   {
+    "name": "Rawyah | Coming Soon",
+    "what": "rawyah.com",
+    "url": "https://rawyah.com/",
+    "same": false
+   },
+   {
+    "name": "Rawyah.ksa",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/rawyah",
+    "same": true
+   },
+   {
+    "name": "اسعد بمن يقرب | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://rawyah.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
