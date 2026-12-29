@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-29T05:00:40.106Z",
+ "updated": "2026-12-29T06:13:00.654Z",
  "items": [
+  {
+   "ar": "جرعة",
+   "en": "JURAH",
+   "theme": "شرب",
+   "meaning": "المقدار المزدرد في المرة الواحدة من الشراب برفق.",
+   "why": "يعبر عن حجم المق المثالي الذي يمنحك الجرعة اليومية المعبأة بالنشاط والرواق.",
+   "risk": "قد يراها البعض كلمة عامية مكررة رغم أصالتها الفصيحة.",
+   "slogan": "جرعة واحدة تعدل مزاجك طوال اليوم.",
+   "art": "A 3D embossed bronze emblem featuring a traditional Saudi finjan cup with subtle Najdi triangular engravings, viewed from a slightly elevated front angle, showcasing warm metallic reflections.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 35 C 20 55 25 75 50 75 C 75 75 80 55 75 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 35 C 65 35 75 50 75 65 C 65 73 50 75 50 75 C 75 75 75 35 75 35 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 50 L 50 40 L 65 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 38 C 26 50 30 65 42 70 C 32 65 28 52 28 38 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 42 28 C 40 22 46 18 44 12 M 50 28 C 48 20 54 16 52 10 M 58 28 C 56 22 62 18 60 12"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T06:13:00.654Z"
+  },
+  {
+   "ar": "قربة",
+   "en": "QIRBAH",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء الجلد التراثي القديم لحفظ السوائل باردة ومنعشة.",
+   "why": "يربط التكنولوجيا الحديثة بالاستيل الفولاذي بإرث حفظ البرودة عند البادية.",
+   "risk": "قد يرتبط في أذهان البعض بالماضي التقليدي القديم جدًا.",
+   "slogan": "برودة الصحراء... بحفظٍ عصري.",
+   "art": "A luxury bronze emblem depicting a traditional leather water vessel known as Qirbah, shown from a three-quarter angle with intricate Saudi bedouin rope knotting details.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 15 L 60 15 L 60 30 L 75 30 C 80 45 80 65 80 75 C 60 85 40 85 20 75 C 20 65 20 45 25 30 L 40 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 60 15 L 60 30 L 75 30 C 80 45 80 65 80 75 C 60 85 50 85 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 25 L 60 25 M 35 55 L 65 55"
+    },
+    {
+     "role": "light",
+     "d": "M 28 35 C 24 50 24 65 35 73 C 26 65 26 50 30 35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 18 C 25 10 15 25 20 40"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T06:13:00.654Z"
+  },
+  {
+   "ar": "مبراد",
+   "en": "MABRAD",
+   "theme": "تراث القهوة",
+   "meaning": "إناء خشبي تراثي لتبريد حبوب البن المحموسة قبل طحنها.",
+   "why": "اسم مدغم وأصيل ينتمي مباشرة لطقوس إعداد القهوة السعودية التراثية.",
+   "risk": "يوحي بالبرودة وقد يغفل عن ميزة حفظ الحرارة أيضاً.",
+   "slogan": "من المحماس للمبراد... كيفك يكتمل.",
+   "art": "A raised bronze metallic shield portraying a Mabrad wooden cooling tray with roasted coffee beans, viewed at an isometric angle, decorated with traditional Saudi geometric carvings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 15 40 L 50 20 L 85 40 L 50 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 85 40 L 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 35 L 50 30 L 55 35 L 50 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 17 40 L 50 22 L 48 25 L 20 42 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 15 40 L 50 80"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T06:13:00.654Z"
+  },
+  {
+   "ar": "قند",
+   "en": "QAND",
+   "theme": "ذوق",
+   "meaning": "ما يُصلح طعم القهوة ويعدل المزاج مثل الهيل",
+   "why": "يرتبط في الذهن السعودي بعبارة تقند الراس للقهوة الممتازة",
+   "risk": "كلمة قديمة قد لا يعرف جيل الشباب معناها اللغوي الدقيق",
+   "slogan": "يقند راسك ويعدل مزاجك",
+   "art": "A stylized cardamom pod depicted as a luxury jewel, viewed from a top-down angle, with fine vertical ridges and a polished bronze surface reflecting a soft, warm glow.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 15 C70 15 85 35 85 50 C85 65 70 85 50 85 C30 85 15 65 15 50 C15 35 30 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 15 C60 15 75 35 75 50 C75 65 60 85 50 85 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50 15 V85 M32 25 Q50 50 32 75 M68 25 Q50 50 68 75"
+    },
+    {
+     "role": "light",
+     "d": "M25 40 C30 30 40 25 50 25"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T06:13:00.654Z"
+  },
+  {
+   "ar": "عكة",
+   "en": "AKKA",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي صغير مزخرف لحفظ السمن أو العسل",
+   "why": "توحي بالحفظ والمتانة والارتباط بالرحلات والهدايا التراثية",
+   "risk": "لفظها قد يبدو ثقيلاً قليلاً بسبب تشديد الكاف",
+   "slogan": "ذخرك معك وين ما تروح",
+   "art": "A traditional leather pouch rendered in bronze, showing the tied neck at the top and the rounded body, with stitched texture details and a leather-like strap handle.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M40 10 H60 L65 25 C85 30 85 85 50 85 C15 85 15 30 35 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 25 C75 30 75 85 50 85 V25 Z"
+    },
+    {
+     "role": "line",
+     "d": "M40 20 H60 M45 15 H55"
+    },
+    {
+     "role": "light",
+     "d": "M30 40 C35 35 45 35 50 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T06:13:00.654Z"
+  },
   {
    "ar": "بنة",
    "en": "BANNAH",
