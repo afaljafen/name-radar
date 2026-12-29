@@ -1,0 +1,92 @@
+{
+ "ar": "رواء",
+ "en": "RAWAA",
+ "at": "2026-12-29T19:58:19.912Z",
+ "domains": [
+  {
+   "d": "rawaa.com",
+   "s": "taken"
+  },
+  {
+   "d": "rawaa.sa",
+   "s": "taken"
+  },
+  {
+   "d": "rawaa.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "rawaa.store",
+   "s": "taken"
+  },
+  {
+   "d": "rawaa.shop",
+   "s": "taken"
+  },
+  {
+   "d": "rawaamug.com",
+   "s": "free"
+  },
+  {
+   "d": "rawaacup.com",
+   "s": "free"
+  },
+  {
+   "d": "rawaasa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 8,
+  "near": 5,
+  "dead": 2
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "رواء",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B1%D9%88%D8%A7%D8%A1/id6475009521?uo=4",
+    "same": true
+   },
+   {
+    "name": "Ruwaa Beauty | رواء بيوتي",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/ruwaa-beauty-%D8%B1%D9%88%D8%A7%D8%A1-%D8%A8%D9%8A%D9%88%D8%AA%D9%8A/id6744442621?uo=4",
+    "same": true
+   },
+   {
+    "name": "رواء | Rewaa",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B1%D9%88%D8%A7%D8%A1-rewaa/id6502792487?uo=4",
+    "same": true
+   },
+   {
+    "name": "Rawaa Tales",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/rawaa-tales/id6745838844?uo=4",
+    "same": true
+   },
+   {
+    "name": "Rawaa",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/rawaa/id6744686700?uo=4",
+    "same": true
+   },
+   {
+    "name": "Rawaa روعة لملابس الأطفال",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/rawaa-%D8%B1%D9%88%D8%B9%D8%A9-%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84/id6466747084?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
