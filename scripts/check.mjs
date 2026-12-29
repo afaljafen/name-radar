@@ -117,7 +117,7 @@ async function stores(doms) {
     for (const [mk, at] of [[x => `https://salla.sa/${x}`, 'سلة'], [x => `https://${x}.zid.store`, 'زد']]) {
       const fake = await title(mk('zqxnostore' + n)).catch(() => null); // لو رابط وهمي يفتح، فالنتيجة ما تعني شي
       const p = await title(mk(n)).catch(() => null);
-      if (p?.t && p.t !== fake?.t) add({ name: p.t.slice(0, 50), what: 'متجر على ' + at, url: p.url, same: true });
+      if (p?.t && p.t !== fake?.t) add({ name: p.t.slice(0, 50), what: (hasName(p.t) ? 'متجر على ' : 'اسم مختلف ماخذ الرابط على ') + at, url: p.url, same: hasName(p.t) });
     }
   });
   let google = false;
