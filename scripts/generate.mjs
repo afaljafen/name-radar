@@ -2,12 +2,13 @@
 // المفتاح يُقرأ من GEMINI_API_KEY فقط (GitHub Secrets). لا تكتبه هنا.
 import { readFile, writeFile } from 'node:fs/promises';
 
-const COUNT = 5;
+let COUNT = 5; // يصير 10 إذا فاتت ساعة بسبب زحمة جيميني
 const KEEP = 600; // عدد البطاقات المحفوظة في الداشبورد. الأسماء القديمة تبقى في seen.json لمنع التكرار
 const BASE = process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta';
-const MODELS = (process.env.GEMINI_MODELS || 'gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite')
+const MODELS = (process.env.GEMINI_MODELS || 'gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview')
   .split(',').map(s => s.trim()).filter(Boolean);
 const KEY = process.env.GEMINI_API_KEY;
+const WAIT = Number(process.env.RETRY_MS || 45000);
 
 const dir = new URL('../data/', import.meta.url);
 const read = async f => JSON.parse(await readFile(new URL(f, dir), 'utf8'));
@@ -38,7 +39,7 @@ export function clean(raw, seen) {
     .filter(s => ['ink', 'cut', 'line'].includes(s?.role) && typeof s.d === 'string'
       && /^\s*M/i.test(s.d) && s.d.length <= 900 && PATH_OK.test(s.d))
     .slice(0, 8).map(s => ({ role: s.role, d: s.d.trim() }));
-  if (!shapes.some(s => s.role !== 'cut')) return null;
+  if (shapes.length < 2 || !shapes.some(s => s.role !== 'cut')) return null;
   const text = (v, n) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
   return {
     ar, en, theme: text(raw.theme, 30), meaning: text(raw.meaning, 180),
@@ -74,34 +75,59 @@ ${THEMES.map(t => `- ${t[0]}: ${t[1]}`).join('\n')}
 شروط الاسم:
 - كلمة واحدة بدون "ال"، من 3 إلى 6 حروف، خفيفة على اللسان مثل وزن "رشفة".
 - كلمة حقيقية من الفصحى أو اللهجات السعودية. لا تخترع كلمة ولا معنى. إذا لم تكن متأكدًا من المعنى فلا تقترحها.
-- ليست اسم علامة معروفة، ولا اسم شخص، ولا لفظًا دينيًا، ولا لها معنى محرج.
+- ليست اسم علامة معروفة، ولا اسم شخص، ولا لفظًا دينيًا، ولا لها معنى محرج أو مرتبط بالسكر. راجع إملاءها حرفًا حرفًا.
 - en: كتابة لاتينية بسيطة بحروف كبيرة فقط.
 - meaning: المعنى في جملة. why: لماذا يناسب مق القهوة. risk: أهم عيب بصراحة. slogan: عبارة قصيرة باللهجة السعودية.
 
 الرمز shapes: رمز مسطح بسيط يعبر عن معنى الاسم، داخل مربع 100×100 مع هامش 8 من كل جهة.
-- من شكل إلى 6 أشكال، كل شكل مسار SVG في d (أوامر M L H V C S Q A Z فقط).
+- من شكلين إلى 6 أشكال، كل شكل مسار SVG في d (أوامر M L H V C S Q A Z فقط).
 - role: "ink" تعبئة كاملة، "cut" تفريغ فوق التعبئة، "line" خط سميك بدون تعبئة.
 - ابدأ بالأشكال الكبيرة ثم التفريغ. متوازن وواضح بحجم صغير، ويصلح للحفر بلون واحد. لا تكتب حروفًا داخل الرمز، ولا تقلد شعارًا معروفًا.
 
 أسماء مرفوضة أو مستخدمة، لا تكررها ولا تكرر مشتقاتها القريبة:
 ${avoid.join('، ')}`;
 
-async function ask(model, n, avoid) {
+async function call(model, text, responseSchema) {
   const r = await fetch(`${BASE}/models/${model}:generateContent`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY },
     body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt(n, avoid) }] }],
-      generationConfig: { responseMimeType: 'application/json', responseSchema: schema }
+      contents: [{ role: 'user', parts: [{ text }] }],
+      generationConfig: { responseMimeType: 'application/json', responseSchema }
     }),
     signal: AbortSignal.timeout(180000)
   });
-  if (!r.ok) throw new Error(`${model}: HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
+  if (!r.ok) {
+    const e = new Error(`${model}: HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
+    e.busy = r.status >= 500;
+    throw e;
+  }
   const j = await r.json();
-  const text = (j.candidates?.[0]?.content?.parts ?? []).filter(p => !p.thought).map(p => p.text ?? '').join('');
-  const out = JSON.parse(text);
+  const reply = (j.candidates?.[0]?.content?.parts ?? []).filter(p => !p.thought).map(p => p.text ?? '').join('');
+  const out = JSON.parse(reply);
   if (!Array.isArray(out)) throw new Error(`${model}: الرد ليس قائمة`);
   return out;
+}
+
+// مراجعة ثانية مستقلة: تستبعد الغلط الإملائي والمعنى المخترع أو المحرج
+const reviewSchema = {
+  type: 'ARRAY',
+  items: {
+    type: 'OBJECT',
+    properties: { ar: { type: 'STRING' }, ok: { type: 'BOOLEAN' }, reason: { type: 'STRING' } },
+    required: ['ar', 'ok', 'reason']
+  }
+};
+async function review(model, items) {
+  const text = `راجع هذه الأسماء المقترحة لعلامة مق قهوة سعودية بصرامة. ok تكون true فقط إذا تحققت كل الشروط:
+1) كلمة عربية حقيقية مكتوبة إملائيًا صح. 2) المعنى المذكور صحيح فعلًا. 3) الكتابة اللاتينية تطابق النطق. 4) لا معنى محرجًا أو مرتبطًا بالسكر أو المرض أو الدين. 5) سهلة النطق وتصلح اسم علامة.
+إذا شككت فاجعلها false. أعد ar كما هي.
+${JSON.stringify(items.map(({ ar, en, meaning }) => ({ ar, en, meaning })))}`;
+  const ok = new Set();
+  for (const v of await call(model, text, reviewSchema)) {
+    if (v?.ok === true) ok.add(norm(v.ar)); else console.log(`استبعد ${v?.ar}: ${v?.reason}`);
+  }
+  return items.filter(i => ok.has(norm(i.ar)));
 }
 
 async function main() {
@@ -113,30 +139,44 @@ async function main() {
   const seen = new Set([...seenList, ...blocked, ...names.items.map(i => i.ar)].map(norm));
   const fresh = [];
   const errors = [];
-  let used = '';
-  // محاولتان لكل نموذج، ونتوقف أول ما نكمل خمسة
-  for (const model of MODELS) {
-    for (let t = 0; t < 2 && fresh.length < COUNT; t++) {
+  const gap = Date.now() - Date.parse(names.updated);
+  if (gap > 95 * 60 * 1000) COUNT = 10;
+  // ثلاث جولات على النماذج. الزحمة (5xx) ننتظر بعدها ونعيد
+  for (let round = 0; round < 3 && fresh.length < COUNT; round++) {
+    let busy = false;
+    for (const model of MODELS) {
+      if (fresh.length >= COUNT) break;
       try {
         const avoid = [...blocked, ...seenList.slice(-300), ...fresh.map(f => f.ar)];
-        for (const raw of await ask(model, COUNT - fresh.length + 2, avoid)) {
-          const item = clean(raw, seen);
-          if (!item || fresh.length >= COUNT) continue;
+        const local = new Set(seen);
+        const cand = [];
+        for (const raw of await call(model, prompt(COUNT - fresh.length + 3, avoid), schema)) {
+          const item = clean(raw, local);
+          if (item) { local.add(norm(item.ar)); cand.push(item); }
+        }
+        for (const item of cand.length ? await review(model, cand) : []) {
+          if (fresh.length >= COUNT) break;
           seen.add(norm(item.ar));
-          fresh.push(item);
-          used = model;
+          fresh.push({ ...item, model });
         }
       } catch (e) {
+        busy ||= !!e.busy;
         errors.push(e.message);
         console.log(`::warning::${e.message.replace(/\s+/g, ' ')}`);
-        break;
       }
     }
-    if (fresh.length >= COUNT) break;
+    if (fresh.length < COUNT && round < 2) {
+      if (!busy && fresh.length) break;
+      await new Promise(r => setTimeout(r, WAIT * (round + 1)));
+    }
+  }
+  if (!fresh.length && errors.some(e => /HTTP (429|5\d\d)/.test(e))) {
+    console.log('::warning::جيميني مزحوم أو وصلنا الحد. نعوضها الساعة الجاية.');
+    return;
   }
   if (!fresh.length) throw new Error('لم يتولد أي اسم. ' + errors.join(' | '));
   const at = new Date().toISOString();
-  names.items = [...fresh.map(f => ({ ...f, at, model: used })), ...names.items].slice(0, KEEP);
+  names.items = [...fresh.map(f => ({ ...f, at })), ...names.items].slice(0, KEEP);
   names.updated = at;
   await save('names.json', names);
   await save('seen.json', [...seenList, ...fresh.map(f => f.ar)]);
