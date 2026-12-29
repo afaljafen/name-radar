@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-29T14:25:59.150Z",
+ "updated": "2026-12-29T15:07:29.861Z",
  "items": [
+  {
+   "ar": "مهل",
+   "en": "MAHL",
+   "theme": "شرب",
+   "meaning": "الشرب ببطء وتؤدة دون استعجال.",
+   "why": "يناسب فلسفة الاستمتاع بالقهوة الساخنة رشفة برشفة.",
+   "risk": "قد يُفهم خطأ بمعنى البطء في العمل.",
+   "slogan": "تقهو على مَهلك.",
+   "art": "A bold bronze emblem depicting a thick-walled vessel from an isometric angle, showcasing solid volume and clean curved edges, with a single heavy handle that reflects a high-polished metallic sheen on its upper surface.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 20 H 70 V 70 C 70 85 30 85 30 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 H 70 V 70 C 70 80 50 80 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 70 35 H 85 V 55 H 70"
+    },
+    {
+     "role": "light",
+     "d": "M 35 25 H 45 V 30 H 35 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T15:07:29.861Z"
+  },
+  {
+   "ar": "شكوة",
+   "en": "SHAKWA",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي صغير يستخدم لحفظ اللبن أو الماء.",
+   "why": "ربط تراثي أصيل بين أوعية الحفظ القديمة والمق الحديث.",
+   "risk": "كلمة قديمة قد لا تعرفها الأجيال الجديدة.",
+   "slogan": "تراث يحفظ كيفك.",
+   "art": "A detailed bronze relief of a traditional leather skin vessel, tapered at the top with carved rope textures around the neck, highlighting the craftsmanship of ancient Saudi pastoral life in a polished metallic finish.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 35 10 25 30 25 60 C 25 85 75 85 75 60 C 75 30 65 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 40 10 35 30 35 60 C 35 75 50 75 50 10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 20 H 60 M 42 25 H 58"
+    },
+    {
+     "role": "light",
+     "d": "M 35 40 C 35 40 38 45 35 50 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T15:07:29.861Z"
+  },
+  {
+   "ar": "سبرة",
+   "en": "SABRA",
+   "theme": "حرارة وبرودة",
+   "meaning": "شدة البرد في أول الصباح.",
+   "why": "يبرز وظيفة المق الأساسية في مواجهة برد الشتاء والصباحات.",
+   "risk": "قد تُخلط في الكتابة مع كلمة (صبرة) بالصاد.",
+   "slogan": "دفوة في عز السَبْرَة.",
+   "art": "A geometric bronze icon representing a frost crystal combined with a desert star shape, showcasing sharp edges and multi-faceted surfaces that catch light, symbolizing the resilience against extreme cold mornings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 60 40 L 90 50 L 60 60 L 50 90 L 40 60 L 10 50 L 40 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 50 90 L 40 60 L 10 50 L 40 40 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 45 H 55 V 55 H 45 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 15 L 55 35 L 50 35 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T15:07:29.861Z"
+  },
+  {
+   "ar": "وشل",
+   "en": "WASHAL",
+   "theme": "شرب",
+   "meaning": "الماء القليل الذي يقطر من الجبل أو صخر.",
+   "why": "يوحي بالصفاء والندرة والقيمة العالية للسائل داخله.",
+   "risk": "قد يوحي بقلة الكمية بالرغم من سعة المق.",
+   "slogan": "صفي كيفك.",
+   "art": "A minimalist bronze badge depicting a single perfect droplet hitting a flat surface, creating a series of concentric circular ridges that radiate outwards, embodying the purity and focus of a single coffee brew.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 50 10 30 50 30 70 C 30 85 70 85 70 70 C 70 50 50 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 50 10 40 50 40 70 C 40 80 50 80 V 10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 85 H 80 M 30 92 H 70"
+    },
+    {
+     "role": "light",
+     "d": "M 45 25 C 45 25 48 30 45 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T15:07:29.861Z"
+  },
   {
    "ar": "فيء",
    "en": "FAY",
