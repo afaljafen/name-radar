@@ -1,6 +1,276 @@
 {
- "updated": "2026-12-29T10:06:40.694Z",
+ "updated": "2026-12-29T12:07:14.659Z",
  "items": [
+  {
+   "ar": "لغبة",
+   "en": "LAGHBA",
+   "theme": "شرب",
+   "meaning": "الجرعة الواحدة من الماء أو الشراب التي تملأ الفم.",
+   "why": "اسم يعبر عن الارتواء الكامل والرضا من أول رشفة في المق.",
+   "risk": "كلمة قديمة قد لا يعرفها جيل الشباب دون بحث.",
+   "slogan": "لغبة وحدة تنسيك العطش.",
+   "art": "A prestigious bronze seal featuring a deep coffee mug silhouette from a side angle, with three elegant vapor trails curling upwards like silk ribbons and a traditional dotted pattern on the rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 40 C 20 80 80 80 80 40 V 30 H 20 V 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 75 C 70 75 80 60 80 40 V 30 H 70 V 40 C 70 65 50 65 50 75 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 35 H 45 V 38 H 25 V 35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 25 C 40 10 50 10 50 25 M 60 25 C 60 10 70 10 70 25"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "طربة",
+   "en": "TARBA",
+   "theme": "ذوق",
+   "meaning": "النشوة والارتياح الذي يصيب النفس عند تذوق شيء جميل.",
+   "why": "القهوة السعودية هي طرب المزاج والاسم يوحي بالاستمتاع بالنكهة.",
+   "risk": "قد يخلط البعض بينها وبين الطرب الغنائي فقط.",
+   "slogan": "قهوتك هي طربة يومك.",
+   "art": "A luxurious bronze coffee bean centered within a radiant sunburst, viewed from above, with fine decorative incisions reflecting a high-end traditional Saudi jewelry style.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 20 C 75 20 85 40 85 50 C 85 75 65 80 50 80 C 35 80 15 75 15 50 C 15 40 25 20 50 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 80 C 65 80 85 75 85 50 C 85 45 80 40 75 40 C 60 60 50 80 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 30 C 45 40 55 60 65 70"
+    },
+    {
+     "role": "light",
+     "d": "M 40 25 C 35 35 30 45 30 55"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "وكاء",
+   "en": "WIKAA",
+   "theme": "حفظ الماء",
+   "meaning": "الرباط الذي يُشد به رأس القربة لحفظ ما فيها.",
+   "why": "يرمز لقوة عزل المق وحفظه التام للحرارة والبرودة كوعاء محكم.",
+   "risk": "النطق قد يكون ثقيلاً قليلاً على غير الناطقين بالعربية.",
+   "slogan": "موكّى ومحفوظ عن الهوا.",
+   "art": "A detailed bronze knot emblem representing a traditional leather rope tied around a vessel neck, showcasing the texture of braided strands and a heavy metallic luster.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 50 C 30 30 70 30 70 50 C 70 70 30 70 30 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 65 C 65 65 70 60 70 50 C 70 45 65 40 50 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 50 H 80 M 50 20 V 80"
+    },
+    {
+     "role": "light",
+     "d": "M 35 40 C 40 35 50 35 55 40"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "مركب",
+   "en": "MARKAB",
+   "theme": "تراث القهوة",
+   "meaning": "القاعدة المعدنية التي توضع عليها الدلال فوق النار.",
+   "why": "يرمز للاستقرار والأصالة، والقاعدة المتينة التي يحتاجها المق.",
+   "risk": "قد يتجه الذهن للسفن البحرية قبل أدوات القهوة.",
+   "slogan": "مركب عزّ لقهوة كيف.",
+   "art": "A majestic bronze tripod stand used for coffee pots, viewed from a low angle to emphasize strength, featuring traditional engraved triangular notches.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 80 L 50 30 L 70 80 M 20 80 H 80"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 L 70 80 H 60 L 50 45 L 50 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 30 60 H 70"
+    },
+    {
+     "role": "light",
+     "d": "M 48 35 L 35 70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "رفد",
+   "en": "RIFD",
+   "theme": "شرب",
+   "meaning": "القدح العظيم أو العطاء والإعانة.",
+   "why": "يعبر عن فخامة المق كهدية وعن كرم الضيافة في تقديم القهوة.",
+   "risk": "قد يظنه البعض مرتبطاً بالتبرعات فقط.",
+   "slogan": "رفيدك في كل حزة",
+   "art": "A prestigious bronze emblem of a large ceremonial drinking vessel, viewed from a front-tilted perspective. The design features traditional Sadu patterns engraved on the base, emphasizing a heritage of generosity and royal Arabian hospitality.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20,30 C20,20 80,20 80,30 L75,85 C75,90 25,90 25,85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,30 C50,20 80,20 80,30 L75,85 C75,90 50,90 50,85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,75 L40,75 L35,85 Z M50,75 L60,75 L55,85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25,35 C25,32 35,32 35,35 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "توق",
+   "en": "TAWQ",
+   "theme": "ذوق",
+   "meaning": "شدة النزوع والاشتياق للنكهة.",
+   "why": "يرمز للاشتياق لرشفة القهوة الأولى الصباحية وضبط المزاج.",
+   "risk": "قصر الكلمة قد يجعلها غير ملاحظة في اللوحات الكبيرة.",
+   "slogan": "توقك يضبط مزاجك",
+   "art": "A bronze circular seal depicting a stylized swirl of steam rising from an invisible source, forming a subtle heart shape. The steam lines are thick and polished, reflecting luxury and the intense aroma of freshly roasted beans.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,90 C20,90 10,60 40,40 C10,40 20,10 50,10 C80,10 90,40 60,40 C90,60 80,90 50,90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,90 C65,90 80,75 60,40 C75,30 75,15 50,10 V90 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45,20 C40,20 35,25 35,30"
+    },
+    {
+     "role": "line",
+     "d": "M50,10 V90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "مركى",
+   "en": "MIRKA",
+   "theme": "تراث القهوة",
+   "meaning": "وسادة يتكأ عليها عند شرب القهوة في المجالس.",
+   "why": "يرتبط في الذهن بالراحة والاستمتاع بالقهوة في جلسة هادئة.",
+   "risk": "اسم غرض وليس اسم وعاء، قد يشتت البعض.",
+   "slogan": "اركد وارتشف",
+   "art": "A solid bronze logo of a traditional rectangular Najdi cushion, shown in a 3D isometric view. The sides are adorned with iconic triangular desert patterns, representing the comfort and ritual of a Saudi coffee gathering.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M10,70 L30,40 H70 L90,70 V85 H10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M70,40 L90,70 V85 L70,55 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M20,75 L25,80 L30,75 Z M40,75 L45,80 L50,75 Z M60,75 L65,80 L70,75 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30,45 H65"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "عذب",
+   "en": "ADHB",
+   "theme": "شرب",
+   "meaning": "الماء الطيب الصافي الذي يسهل شربه.",
+   "why": "يعكس جودة القهوة وصفاء النكهة في وعاء نظيف ومعقم.",
+   "risk": "اسم صفة شائع وقد يكون مسجلاً في فئات المياه.",
+   "slogan": "قهوتك أعذب معه",
+   "art": "A bronze emblem featuring three elegant droplets of liquid falling into a ripple effect, viewed from directly above. Each droplet has a metallic sheen, symbolizing the purity and smooth taste of a perfect pour.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,10 C40,10 30,30 30,40 C30,50 40,60 50,60 C60,60 70,50 70,40 C70,30 60,10 50,10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,10 V60 C60,60 70,50 70,40 C70,30 60,10 50,10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M20,80 C20,70 80,70 80,80 C80,90 20,90 20,80 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45,25 C42,25 40,30 40,35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
+  {
+   "ar": "روشن",
+   "en": "ROSHAN",
+   "theme": "تراث القهوة",
+   "meaning": "النافذة الخشبية المزخرفة أو الرف المرتفع.",
+   "why": "يرمز لمكان وضع أدوات القهوة وللفخامة المعمارية الحجازية والنجدية.",
+   "risk": "قد يربطه البعض بالبناء والمقاولات فقط.",
+   "slogan": "إطلالة فنجالك",
+   "art": "A bronze emblem of a decorative wooden Roshan window frame, viewed from the front. It features intricate laser-cut lattice patterns and traditional Saudi motifs, evoking a sense of history and high-end artisanal design.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20,10 H80 V90 H20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,10 H80 V90 H50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,20 H45 V40 H30 Z M55,20 H70 V40 H55 Z M30,50 H70 V80 H30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25,15 H75"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T12:07:14.659Z"
+  },
   {
    "ar": "صبيب",
    "en": "SABEEB",
