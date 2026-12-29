@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-29T13:16:18.790Z",
+ "updated": "2026-12-29T14:25:59.150Z",
  "items": [
+  {
+   "ar": "فيء",
+   "en": "FAY",
+   "theme": "حرارة وبرودة",
+   "meaning": "الظل الممتد المريح البارد الذي يقي حرارة الشمس.",
+   "why": "يمثل قدرة المق الفائقة على حفظ البرودة والانتعاش في أيام الصيف اللاهبة.",
+   "risk": "قصر الكلمة الشديد ووجود الهمزة المتطرفة.",
+   "slogan": "فيء برودتك.. براد يبل الريق بالمقيل.",
+   "art": "A metallic bronze seal featuring a sun motif partially shaded by a palm frond curve, viewed straight-on, trimmed with geometric Saudi crenellation patterns around the border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 C 31 85 15 69 15 50 C 15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 L 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 64 25 75 36 75 50 C 75 64 64 75 50 75 C 60 65 60 35 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 23 35 C 29 25 38 19 50 18 C 39 22 31 30 27 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 75 Q 30 60 25 40"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T14:25:59.150Z"
+  },
+  {
+   "ar": "مزج",
+   "en": "MAZJ",
+   "theme": "ذوق",
+   "meaning": "تآلف عناصر النكهة واختلاط البن مع الهيل في توازن تام.",
+   "why": "يعبر عن حفظ المق للتوازنات الدقيقة لنكهات القهوة السعودية الأصيلة.",
+   "risk": "قد تبدو الكلمة كفعل أمر إذا لم تضبط بالشكل.",
+   "slogan": "مزج المكونات.. موزونة على هواك.",
+   "art": "A bronze circular crest showcasing an open cardamom pod overlapping a coffee bean, front view, enclosed with traditional Saudi triangular step carvings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 70 25 80 45 75 70 C 60 85 40 85 25 70 C 20 45 30 25 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 70 25 80 45 75 70 C 60 85 50 85 50 85 L 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 28 L 50 72 M 38 40 C 45 45 45 55 38 60 M 62 40 C 55 45 55 55 62 60"
+    },
+    {
+     "role": "light",
+     "d": "M 32 30 C 26 42 27 58 33 68 C 29 56 29 42 36 32 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 15 L 50 8"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T14:25:59.150Z"
+  },
+  {
+   "ar": "عباب",
+   "en": "ABAB",
+   "theme": "شرب",
+   "meaning": "ارتفاع موج الماء وتلاطمه والارتواء الفياض منه.",
+   "why": "يعبر عن تدفق القهوة بسلاسة وسعة المق التي تلبي الاحتياج اليومي.",
+   "risk": "تكرار حرف الباء قد يتطلب دقة في النطق والضبط.",
+   "slogan": "عباب قهوتك.. يروي روقانك طول اليوم.",
+   "art": "A metallic bronze badge with a stylized flowing drop incorporating dynamic liquid waves, angled three-quarters, framed with traditional Najdi geometric patterns.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 65 35 80 50 80 65 C 80 80 67 88 50 88 C 33 88 20 80 20 65 C 20 50 35 35 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 65 35 80 50 80 65 C 80 80 67 88 50 88 L 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 65 C 40 55 60 75 70 65 C 60 70 40 50 30 65 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 27 55 C 24 62 26 74 35 81 C 28 75 26 64 32 54 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 50 C 45 42 55 58 65 50"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T14:25:59.150Z"
+  },
+  {
+   "ar": "سجلة",
+   "en": "SAJLA",
+   "theme": "شرب",
+   "meaning": "الدلو المليئة بالماء التي تروي العطاش",
+   "why": "يناسب سعة المق وقدرته على الإرواء والارتواء طوال اليوم",
+   "risk": "قد يظنه البعض اسماً ثقيلاً في النطق لقوة حرف الجيم",
+   "slogan": "سجلة.. صبّة ترويك",
+   "art": "A robust bronze bucket tilted as if pouring, showcasing a hammered metal texture. A thick, curved handle arches over the top, while the bronze finish catches the light at the rim in a three-quarter perspective.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 40 H 75 L 65 85 H 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 40 H 75 L 65 85 H 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 25 40 C 25 10 75 10 75 40"
+    },
+    {
+     "role": "light",
+     "d": "M 30 42 H 70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-29T14:25:59.150Z"
+  },
   {
    "ar": "سواغ",
    "en": "SAWAGH",
