@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-29T17:08:48.645Z",
+ "updated": "2026-12-29T18:01:24.617Z",
  "items": [
+  {
+   "ar": "جرة",
+   "en": "JARRAH",
+   "theme": "حفظ الماء",
+   "meaning": "إناء الفخار التراثي الذي يحفظ المشروبات باردة ومنعشة.",
+   "why": "يعبر عن حفظ البرودة والحرارة بأسلوب تراثي مستوحى من أدوات التبريد الطبيعية.",
+   "risk": "الاسم قصير جداً وقد يلتبس مع منتجات فخارية أخرى.",
+   "slogan": "برودتك وحرارتك محفوظة في جرة.",
+   "art": "A sculpted bronze medallion showing an ancient clay amphora jar with twin curved handles, surrounded by subtle relief sunburst engravings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 15 L 60 15 L 65 25 L 75 55 C 75 78 25 78 25 55 L 35 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 59 15 L 64 25 L 74 55 C 74 77 50 77 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 42 18 L 58 18 L 56 22 L 44 22 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 36 26 L 27 54 C 27 68 36 74 42 75 C 33 72 30 60 38 27 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 33 30 C 18 30 18 50 29 50 M 67 30 C 82 30 82 50 71 50"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T18:01:24.617Z"
+  },
   {
    "ar": "نكهة",
    "en": "NAKHAH",
