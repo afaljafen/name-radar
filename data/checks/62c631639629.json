@@ -1,0 +1,92 @@
+{
+ "ar": "جرعة",
+ "en": "JURAH",
+ "at": "2026-12-29T14:58:37.120Z",
+ "domains": [
+  {
+   "d": "jurah.com",
+   "s": "taken"
+  },
+  {
+   "d": "jurah.sa",
+   "s": "free"
+  },
+  {
+   "d": "jurah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "jurah.store",
+   "s": "free"
+  },
+  {
+   "d": "jurah.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "jurahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "jurahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "jurahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 8,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Jurah — Medication Reminder",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/jurah-medication-reminder/id6818462319?uo=4",
+    "same": true
+   },
+   {
+    "name": "جرعة يابانية",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%B9%D8%A9-%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9/id6740724784?uo=4",
+    "same": true
+   },
+   {
+    "name": "جرعة آمنة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%B9%D8%A9-%D8%A2%D9%85%D9%86%D8%A9/id6758530334?uo=4",
+    "same": true
+   },
+   {
+    "name": "جرعة ومذاق - مختبر القهوة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%B9%D8%A9-%D9%88%D9%85%D8%B0%D8%A7%D9%82-%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9/id6819042118?uo=4",
+    "same": true
+   },
+   {
+    "name": "جرعة - Gor3a",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%B9%D8%A9-gor3a/id6832481541?uo=4",
+    "same": true
+   },
+   {
+    "name": "جرعة سعادة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%B9%D8%A9-%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9/id6818836385?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
