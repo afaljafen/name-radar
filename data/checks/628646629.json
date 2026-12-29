@@ -1,0 +1,80 @@
+{
+ "ar": "بنة",
+ "en": "BANNAH",
+ "at": "2026-12-29T14:59:45.422Z",
+ "domains": [
+  {
+   "d": "bannah.com",
+   "s": "taken"
+  },
+  {
+   "d": "bannah.sa",
+   "s": "free"
+  },
+  {
+   "d": "bannah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "bannah.store",
+   "s": "free"
+  },
+  {
+   "d": "bannah.shop",
+   "s": "free"
+  },
+  {
+   "d": "bannahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "bannahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "bannahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 4,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Bunah | بنة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/bunah-%D8%A8%D9%86%D8%A9/id6789643051?uo=4",
+    "same": true
+   },
+   {
+    "name": "Bindawood Grocery بن داود",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/bindawood-grocery-%D8%A8%D9%86-%D8%AF%D8%A7%D9%88%D8%AF/id1459017089?uo=4",
+    "same": true
+   },
+   {
+    "name": "بنة",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/bannah",
+    "same": true
+   },
+   {
+    "name": "بنّة | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://bannah.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
