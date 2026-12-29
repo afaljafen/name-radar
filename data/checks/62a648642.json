@@ -1,0 +1,92 @@
+{
+ "ar": "توق",
+ "en": "TAWQ",
+ "at": "2026-12-29T15:01:18.909Z",
+ "domains": [
+  {
+   "d": "tawq.com",
+   "s": "taken"
+  },
+  {
+   "d": "tawq.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "tawq.com.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "tawq.store",
+   "s": "taken"
+  },
+  {
+   "d": "tawq.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "tawqmug.com",
+   "s": "free"
+  },
+  {
+   "d": "tawqcup.com",
+   "s": "free"
+  },
+  {
+   "d": "tawqsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 3,
+  "near": 7,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "توق - دليل اناقتك | Touq",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AA%D9%88%D9%82-%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%86%D8%A7%D9%82%D8%AA%D9%83-touq/id1562611448?uo=4",
+    "same": true
+   },
+   {
+    "name": "Deep Talk for Couples – Tawq",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/deep-talk-for-couples-tawq/id1533820403?uo=4",
+    "same": true
+   },
+   {
+    "name": "tawq.com for sale | Spaceship.com",
+    "what": "tawq.com",
+    "url": "https://tawq.com/",
+    "same": false
+   },
+   {
+    "name": "متجر توق | هدايا رجالية ونسائية فاخرة",
+    "what": "tawq.store",
+    "url": "https://tawq.store/",
+    "same": true
+   },
+   {
+    "name": "كرامكو",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/tawq",
+    "same": false
+   },
+   {
+    "name": "Tawq | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://tawq.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
