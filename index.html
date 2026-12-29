@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رادار الأسماء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Kufam:wght@500;700&family=Lalezar&family=Reem+Kufi:wght@600&display=swap">
+<style>
+:root{--ink:#1B1714;--clay:#9C4F2E;--gyp:#F4EFE6;--page:#fff;--soft:#f1f0ef;--line:#dddad7;--muted:#66605b;--logo:"Kufam";--fg:var(--gyp);--bg:var(--clay)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.7 Alexandria,sans-serif}
+main,header{max-width:1180px;margin:auto;padding:0 16px}
+header{padding-top:28px}
+h1{font-size:30px;font-weight:800;margin:0;line-height:1.3}
+#status{color:var(--muted);margin:4px 0 18px;font-size:14px}
+button,a.b{font:600 14px/1 Alexandria,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--page);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,a.b:hover{background:var(--soft)}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.bar{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+.bar>*{flex:none}
+.looks{display:flex;flex-wrap:wrap;gap:10px 20px;padding-bottom:18px;font-size:14px;color:var(--muted)}
+.looks label{display:flex;gap:8px;align-items:center}
+select{font:600 14px Alexandria,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:#fff;color:var(--ink)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px;padding-bottom:28px}
+article{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.logo{background:var(--bg);color:var(--fg);padding:26px 16px 22px;text-align:center}
+.logo svg{width:104px;height:104px;display:block;margin:0 auto 8px}
+.logo .ar{font:700 50px/1.35 var(--logo),Kufam,sans-serif}
+.logo .en{font:500 18px/1.3 Kufam,sans-serif;letter-spacing:.06em}
+.body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body p{margin:0}
+.slogan{font-weight:600;font-size:18px}
+.risk{color:var(--muted)}
+.meta{font-size:13px;color:var(--muted);margin-top:auto!important;padding-top:6px}
+.acts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.acts a{grid-column:span 3}
+.empty{padding:40px 0;color:var(--muted)}
+#more{margin:0 auto 40px;display:flex}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<h1>رادار الأسماء</h1>
+<p id="status" role="status">يحمّل الأسماء</p>
+<div class="bar" id="tabs" role="group" aria-label="تصفية"></div>
+<div class="looks">
+<label>الخط <select id="font"><option value="Kufam">كوفام</option><option value="Reem Kufi">ريم كوفي</option><option value="Lalezar">لاله زار</option><option value="Alexandria">الإسكندرية</option></select></label>
+<label>اللون <select id="color"><option value="clay">طين</option><option value="ink">فحم</option><option value="gyp">جص</option></select></label>
+</div>
+</header>
+<main>
+<div id="list"></div>
+<button id="more" hidden>اعرض أكثر</button>
+</main>
+<script>
+const OWNER='afaljafen',REPO='name-radar',PAGE=30;
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let items=[],votes=store.get('votes',{}),tab='new',shown=PAGE;
+const TABS=[['new','ما قررت فيها'],['like','عجبتني'],['taken','محجوزة'],['no','ما تناسب'],['all','الكل']];
+const LOOK={clay:['var(--clay)','var(--gyp)'],ink:['var(--ink)','var(--gyp)'],gyp:['var(--gyp)','var(--clay)']};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const PATH_OK=/^[MmLlHhVvCcSsQqTtAaZz0-9\s,.+\-eE]+$/;
+
+function mark(shapes){
+  const ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg');
+  s.setAttribute('viewBox','0 0 100 100');s.setAttribute('aria-hidden','true');
+  for(const {role,d} of shapes||[]){
+    if(!PATH_OK.test(d))continue;
+    const p=document.createElementNS(ns,'path');p.setAttribute('d',d);
+    if(role==='line'){p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','6');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round')}
+    else p.setAttribute('fill',role==='cut'?'var(--bg)':'currentColor');
+    s.append(p);
+  }
+  return s;
+}
+const saip=n=>'https://ipsearch.saip.gov.sa/search?workstreamId=2&sort=mostRelevant&q='+encodeURIComponent('ftxt hasExactly "'+n+'"').replace(/%20/g,'+')+'&page=1';
+const when=t=>new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(new Date(t));
+
+function card(i){
+  const a=el('article'),l=el('div','logo'),b=el('div','body'),v=votes[i.ar];
+  l.append(mark(i.shapes),el('div','ar',i.ar),el('div','en',i.en));l.lastChild.dir='ltr';
+  b.append(el('p','slogan',i.slogan),el('p','',i.meaning),el('p','',i.why),el('p','risk','العيب: '+i.risk));
+  b.append(el('p','meta',(i.checked?'السجل: صفر نتائج يوم '+i.checked.split('-').reverse().map(Number).join('/'):'ما انفحص في السجل')+'، '+i.theme+'، '+when(i.at)));
+  const acts=el('div','acts');
+  for(const [k,t] of [['like','عجبني'],['no','ما يناسب'],['taken','محجوز']]){
+    const x=el('button','',t);x.setAttribute('aria-pressed',v===k);
+    x.onclick=()=>{if(votes[i.ar]===k)delete votes[i.ar];else votes[i.ar]=k;store.set('votes',votes);draw()};acts.append(x);
+  }
+  const s=el('a','b','افحصه في سجل العلامات');s.href=saip(i.ar);s.target='_blank';s.rel='noopener';acts.append(s);
+  b.append(acts);a.append(l,b);return a;
+}
+const inTab=(i,t)=>t==='all'||(t==='new'?!votes[i.ar]:votes[i.ar]===t);
+function draw(){
+  const T=$('#tabs');T.replaceChildren(...TABS.map(([k,t])=>{const b=el('button','',t+' '+items.filter(i=>inTab(i,k)).length);b.setAttribute('aria-pressed',tab===k);b.onclick=()=>{tab=k;shown=PAGE;draw()};return b}));
+  const L=items.filter(i=>inTab(i,tab));
+  $('#list').replaceChildren(...(L.length?L.slice(0,shown).map(card):[el('p','empty','ما فيه أسماء هنا.')]));
+  $('#more').hidden=L.length<=shown;
+}
+$('#more').onclick=()=>{shown+=PAGE;draw()};
+function look(){
+  const f=$('#font').value,c=$('#color').value,r=document.documentElement.style;
+  r.setProperty('--logo','"'+f+'"');r.setProperty('--bg',LOOK[c][0]);r.setProperty('--fg',LOOK[c][1]);store.set('look',[f,c]);
+}
+const saved=store.get('look',null);if(saved){$('#font').value=saved[0];$('#color').value=saved[1]}
+$('#font').onchange=$('#color').onchange=look;look();
+
+// النسخة الخام أحدث من نسخة Pages، لأن حفظ الأتمتة ما يعيد نشر الصفحة
+async function load(){
+  const raw=`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/data/names.json`;
+  for(const u of location.hostname.endsWith('github.io')?[raw,'data/names.json']:['data/names.json']){
+    try{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)continue;const j=await r.json();items=j.items;$('#status').textContent='خمسة أسماء جديدة كل ساعة. آخر تحديث '+when(j.updated);draw();return}catch{}
+  }
+  if(!items.length)$('#status').textContent='تعذر تحميل الأسماء. حدّث الصفحة بعد شوي.';
+}
+load();setInterval(load,10*60*1000);
+</script>
+</body>
+</html>
