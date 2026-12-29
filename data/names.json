@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-29T04:41:36.183Z",
+ "updated": "2026-12-29T05:00:40.106Z",
  "items": [
+  {
+   "ar": "بنة",
+   "en": "BANNAH",
+   "theme": "ذوق",
+   "meaning": "البَنّة هي الرائحة العطرية الزكية الفواحة للقهوة والهيل.",
+   "why": "تخاطب حاسة الشم والذوق الرائع لرواد القهوة الذين يعشقون عبق البن الفاخر.",
+   "risk": "قد يعتقد البعض أنها مشتقة من البنات بدلاً من عبق القهوة.",
+   "slogan": "عطر قهوتك يفوح.. ويعدل المزاج.",
+   "art": "An embossed antique bronze circular emblem depicting a single aromatic cardamom pod fused with a coffee bean, front view, detailed with carved herbal veins and an authentic touch of Najdi triangular ornament.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 25 35 25 65 50 85 C 75 65 75 35 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 50 85 C 75 65 75 35 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 45 40 55 60 50 75 L 52 75 C 57 60 47 40 52 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 35 35 C 32 50 38 65 45 72 L 43 70 C 36 63 30 50 33 35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 15 L 50 8"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T05:00:40.106Z"
+  },
+  {
+   "ar": "قبس",
+   "en": "QABAS",
+   "theme": "حرارة وبرودة",
+   "meaning": "القَبَس هو الشعلة أو الجمرة المأخوذة للدفء والنور.",
+   "why": "ترميز قوي ومباشر لحفظ الحرارة العالية والدفء داخل المق الستيل.",
+   "risk": "قد يترافق الاسم مع مؤسسات إعلامية أو تعليمية قائمة بنفس الاسم.",
+   "slogan": "حرارة جمرك.. تدوم معك وين ما تروح.",
+   "art": "A striking bronze coin emblem featuring a glowing ember flame set within a geometric Najdi diamond shield, front angle, carved with metallic layered ridges that reflect warmth and traditional desert hospitality.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 85 50 L 50 90 L 15 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 85 50 L 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 60 40 65 55 58 68 C 52 78 48 78 42 68 C 35 55 40 40 50 25 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 38 C 55 48 56 58 52 68 C 48 68 44 58 45 48 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 17 50 L 50 12 L 52 14 L 20 50 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T05:00:40.106Z"
+  },
+  {
+   "ar": "عبقة",
+   "en": "ABQAH",
+   "theme": "ذوق",
+   "meaning": "الفواح المستمر من أريج القهوة والهيل والنكهة الزكية.",
+   "why": "يعكس احتفاظ المق الحراري برائحة البن والهيل طازجة وعاطرة طوال اليوم.",
+   "risk": "اسم نادر نسبياً قد يحتاج للتوعية بمعناه في بداية الحملات التسويقية.",
+   "slogan": "تفوح بالهيل وتعدل الراس.",
+   "art": "A luxury bronze emblem depicting a stylized cardamom pod at a dynamic angle. Delicate Najdi line engravings run along its surface, surrounded by subtle heat waves to highlight aroma, rendered with rich metallic shadows and highlights.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 12 C75 30 75 70 50 88 C25 70 25 30 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 12 C75 30 75 70 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M48 22 L52 22 L51 78 L49 78 Z M38 45 L42 45 L40 55 Z M58 45 L62 45 L60 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M38 25 C30 40 30 60 38 75 C32 60 32 40 38 25 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T05:00:40.106Z"
+  },
+  {
+   "ar": "مهباج",
+   "en": "MIHBAJ",
+   "theme": "تراث القهوة",
+   "meaning": "النجر الخشبي التراثي المخصص لدق البن والهيل وإصدار ألحان الترحيب بالضيوف.",
+   "why": "يرتبط مباشرة بطقوس إعداد القهوة السعودية الأصيلة والكرم.",
+   "risk": "كلمة خشنة الحروف قليلاً وقد توحي بثقل الوزن.",
+   "slogan": "صوت الأصالة في كل رشفة.",
+   "art": "A heavy bronze seal depicting a traditional Saudi coffee mortar and pestle at a three-quarter view. The mortar body displays hand-carved Najdi geometric friezes, illuminated with polished metallic highlights and deep bronze shadows.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M25 28 L75 28 L65 78 C65 84 35 84 35 78 Z M45 10 L55 10 L55 28 L45 28 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 L55 10 L55 28 L50 28 Z M50 28 L75 28 L65 78 C65 84 50 84 50 78 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30 38 L70 38 L68 44 L32 44 Z M42 58 L50 48 L58 58 Z"
+    },
+    {
+     "role": "light",
+     "d": "M28 32 L34 32 L39 72 L33 72 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T05:00:40.106Z"
+  },
+  {
+   "ar": "ركوة",
+   "en": "RAKWAH",
+   "theme": "تراث القهوة",
+   "meaning": "الإناء التراثي الذي تُطهى فيه القهوة وتصب منه للمكرمين.",
+   "why": "اسم عريق وناعم يربط أدوات صب القهوة القديمة بالمق العصري.",
+   "risk": "تُستخدم الكلمة في بعض الثقافات العربية لإناء القهوة التركية مما قد يشتت الهية السعودية.",
+   "slogan": "أصل القهوة بين يديك.",
+   "art": "A premium bronze emblem illustrating a classic Saudi coffee vessel with a curved spout and handle. Etched Najdi geometric patterns adorn the lower belly, catching top light with refined metallic contrast and deep vintage shadows.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M40 18 L60 18 L55 35 C68 48 72 72 50 85 C28 72 32 48 45 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 18 L60 18 L55 35 C68 48 72 72 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 48 L58 58 L42 58 Z M50 70 L56 62 L44 62 Z"
+    },
+    {
+     "role": "line",
+     "d": "M30 40 C18 48 18 68 35 75"
+    },
+    {
+     "role": "light",
+     "d": "M42 38 C34 48 32 68 44 78 C36 68 38 48 44 38 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T05:00:40.106Z"
+  },
   {
    "ar": "جمة",
    "en": "JAMMAH",
