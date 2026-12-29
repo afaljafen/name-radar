@@ -1,0 +1,74 @@
+{
+ "ar": "شبة",
+ "en": "SHABBAH",
+ "at": "2026-12-29T15:01:45.363Z",
+ "domains": [
+  {
+   "d": "shabbah.com",
+   "s": "taken"
+  },
+  {
+   "d": "shabbah.sa",
+   "s": "taken"
+  },
+  {
+   "d": "shabbah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "shabbah.store",
+   "s": "taken"
+  },
+  {
+   "d": "shabbah.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "shabbahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "shabbahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "shabbahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 4,
+  "near": 17,
+  "dead": 3
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "شبّة: العاب جماعية اونلاين",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B4%D8%A8-%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%A8-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86/id6834880632?uo=4",
+    "same": true
+   },
+   {
+    "name": "متجر شبّة",
+    "what": "shabbah.store",
+    "url": "https://shabbah.store/",
+    "same": true
+   },
+   {
+    "name": "شبه",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/shabbah",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
