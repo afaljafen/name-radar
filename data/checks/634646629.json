@@ -1,0 +1,74 @@
+{
+ "ar": "شنة",
+ "en": "SHANNAH",
+ "at": "2026-12-29T04:36:49.545Z",
+ "domains": [
+  {
+   "d": "shannah.com",
+   "s": "taken"
+  },
+  {
+   "d": "shannah.sa",
+   "s": "free"
+  },
+  {
+   "d": "shannah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "shannah.store",
+   "s": "free"
+  },
+  {
+   "d": "shannah.shop",
+   "s": "free"
+  },
+  {
+   "d": "shannahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "shannahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "shannahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Shannah",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/shannah/id6792286565?uo=4",
+    "same": true
+   },
+   {
+    "name": "Shannah Partner",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/shannah-partner/id6792288604?uo=4",
+    "same": true
+   },
+   {
+    "name": "Shannah Rider",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/shannah-rider/id6792290009?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
