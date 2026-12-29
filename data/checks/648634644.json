@@ -1,0 +1,68 @@
+{
+ "ar": "وشل",
+ "en": "WASHAL",
+ "at": "2026-12-29T18:12:14.299Z",
+ "domains": [
+  {
+   "d": "washal.com",
+   "s": "taken"
+  },
+  {
+   "d": "washal.sa",
+   "s": "taken"
+  },
+  {
+   "d": "washal.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "washal.store",
+   "s": "free"
+  },
+  {
+   "d": "washal.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "washalmug.com",
+   "s": "free"
+  },
+  {
+   "d": "washalcup.com",
+   "s": "free"
+  },
+  {
+   "d": "washalsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "وشل",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/washal",
+    "same": true
+   },
+   {
+    "name": "Washl | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://washal.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
