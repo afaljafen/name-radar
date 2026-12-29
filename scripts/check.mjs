@@ -38,10 +38,12 @@ const whoisSa = domain => new Promise((ok, no) => {
 async function domains() {
   const n = en.toLowerCase();
   const list = [`${n}.com`, `${n}.sa`, `${n}.com.sa`, `${n}.store`, `${n}.shop`, `${n}mug.com`, `${n}cup.com`, `${n}sa.com`];
+  // نتأكد أن فحص .sa شغال بدومين معروف أنه محجوز
+  const saOk = await whoisSa('jarir.sa').then(x => x === 'taken', () => false);
   const out = [];
   for (const d of list) {
     let s = 'unknown';
-    try { s = d.endsWith('.sa') ? await whoisSa(d) : await rdap(d); } catch (e) { console.log(`::warning::${d}: ${e.message}`); }
+    try { s = d.endsWith('.sa') ? saOk ? await whoisSa(d) : 'unknown' : await rdap(d); } catch (e) { console.log(`::warning::${d}: ${e.message}`); }
     out.push({ d, s });
   }
   return out;
@@ -82,41 +84,60 @@ async function trademark() {
   } finally { await b.close(); }
 }
 
-/* المتاجر: بحث قوقل عن طريق جيميني. بدون مصادر فعلية لا نعطي حكمًا */
-async function stores() {
-  const KEY = process.env.GEMINI_API_KEY;
-  if (!KEY) throw new Error('المفتاح غير موجود');
-  const text = `ابحث في قوقل عن أي متجر إلكتروني أو كوفي أو محمصة أو تطبيق أو علامة في السعودية والخليج اسمه "${ar}" أو "${en}" أو اسم قريب جدًا منه في النطق. ابحث بأكثر من صيغة: "متجر ${ar}"، "${ar} قهوة"، "${ar} كوفي"، "${en} Saudi store"، "${en} coffee".
-اذكر فقط ما وجدته في نتائج البحث فعلًا، ولا تخمن. أعد JSON فقط بدون شرح:
-{"found":[{"name":"الاسم كما يظهر","what":"وصف من 3 إلى 7 كلمات","same":true إذا كان نفس الاسم وفي مجال القهوة أو الأكواب أو الهدايا أو المتاجر الإلكترونية وإلا false}]}
-إذا لم تجد شيئًا أعد {"found":[]}.`;
-  let last;
-  for (let t = 0; t < 4; t++) {
-    const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent', {
-      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY },
-      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text }] }], tools: [{ google_search: {} }] }),
-      signal: AbortSignal.timeout(90000)
-    });
-    if (!r.ok) {
-      last = new Error(`HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
-      if (r.status < 500 && r.status !== 429) break;
-      await new Promise(x => setTimeout(x, 20000 * (t + 1))); continue;
+/* المتاجر: تطبيقات آبل السعودية + مواقع الدومينات المحجوزة + روابط سلة وزد، وقوقل إذا انحط SERPAPI_KEY */
+const cut = (v, n) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
+const TRADE = /متجر|كوفي|قهوة|محمصة|كافيه|مقهى|أكواب|هدايا|تمور|عطور|مطعم|تطبيق|coffee|cafe|roast|store|shop|gift/i;
+const hasName = t => String(t).split(/[^\u0621-\u064Aa-zA-Z]+/).some(w => w && (norm(w) === norm(ar) || w.toUpperCase() === en));
+async function title(url) {
+  const r = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15000), headers: { 'user-agent': 'name-radar (+https://github.com/afaljafen/name-radar)' } });
+  if (!r.ok) return null;
+  const h = (await r.text()).slice(0, 200000);
+  const t = h.match(/<title[^>]*>([^<]*)/i)?.[1] ?? '';
+  return { t: cut(t.replace(/&[#\w]+;/g, ' '), 80), url: r.url };
+}
+async function stores(doms) {
+  const found = [], sources = [];
+  const add = f => { if (!found.some(x => x.url === f.url)) found.push(f); };
+  const step = async (label, f) => { try { await f(); sources.push(label); } catch (e) { console.log(`::warning::${label}: ${e.message}`); } };
+  await step('تطبيقات آبل', async () => {
+    for (const q of [ar, en]) {
+      const r = await fetch(`https://itunes.apple.com/search?country=sa&entity=software&limit=25&term=${encodeURIComponent(q)}`, { signal: AbortSignal.timeout(20000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      for (const x of (await r.json()).results ?? []) if (hasName(x.trackName)) add({ name: cut(x.trackName, 50), what: 'تطبيق', url: x.trackViewUrl, same: true });
     }
-    const c = (await r.json()).candidates?.[0];
-    const chunks = c?.groundingMetadata?.groundingChunks ?? [];
-    const m = (c?.content?.parts ?? []).map(p => p.text ?? '').join('').match(/\{[\s\S]*\}/);
-    if (!m || !c?.groundingMetadata?.webSearchQueries?.length) { last = new Error('رد بدون بحث فعلي'); continue; }
-    let j; try { j = JSON.parse(m[0]); } catch { last = new Error('رد غير مفهوم'); continue; }
-    const cut = (v, n) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
-    const found = (Array.isArray(j.found) ? j.found : []).slice(0, 5).map(f => ({ name: cut(f.name, 40), what: cut(f.what, 70), same: f.same === true })).filter(f => f.name);
-    const sites = [...new Set(chunks.map(x => cut(x.web?.title, 60)).filter(Boolean))].slice(0, 6);
-    if (found.length && !sites.length) { last = new Error('نتائج بدون مصدر'); continue; }
-    return { status: found.some(f => f.same) ? 'red' : found.length ? 'amber' : 'green', found, sites };
-  }
-  throw last;
+  });
+  await step('مواقع الدومينات', async () => {
+    for (const { d, s } of doms) if (s === 'taken') {
+      const p = await title('https://' + d).catch(() => null);
+      if (p?.t && hasName(p.t)) add({ name: p.t.slice(0, 50), what: d, url: p.url, same: TRADE.test(p.t) });
+    }
+  });
+  await step('سلة وزد', async () => {
+    const n = en.toLowerCase();
+    for (const [mk, at] of [[x => `https://salla.sa/${x}`, 'سلة'], [x => `https://${x}.zid.store`, 'زد']]) {
+      const fake = await title(mk('zqxnostore' + n)).catch(() => null); // لو رابط وهمي يفتح، فالنتيجة ما تعني شي
+      const p = await title(mk(n)).catch(() => null);
+      if (p?.t && p.t !== fake?.t) add({ name: p.t.slice(0, 50), what: 'متجر على ' + at, url: p.url, same: true });
+    }
+  });
+  let google = false;
+  if (process.env.SERPAPI_KEY) await step('قوقل', async () => {
+    const u = new URL('https://serpapi.com/search.json');
+    Object.entries({ engine: 'google', gl: 'sa', hl: 'ar', num: 20, q: `"${ar}" (متجر OR كوفي OR قهوة OR محمصة OR تطبيق)`, api_key: process.env.SERPAPI_KEY }).forEach(([k, v]) => u.searchParams.set(k, v));
+    const r = await fetch(u, { signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    for (const x of (await r.json()).organic_results ?? []) if (hasName(x.title) && TRADE.test(x.title + ' ' + (x.snippet ?? ''))) {
+      let host = ''; try { host = new URL(x.link).hostname; } catch { continue; }
+      add({ name: cut(x.title, 60), what: host, url: x.link, same: TRADE.test(x.title) });
+    }
+    google = true;
+  });
+  const list = found.filter(f => /^https?:\/\//.test(f.url)).slice(0, 6);
+  return { status: list.some(f => f.same) ? 'red' : list.length ? 'amber' : google ? 'green' : 'unknown', found: list, sources, google };
 }
 
-const [d, tm, st] = await Promise.all([domains(), quiet('العلامات', trademark), quiet('المتاجر', stores)]);
+const [d, tm] = await Promise.all([domains(), quiet('العلامات', trademark)]);
+const st = await quiet('المتاجر', () => stores(d));
 const out = { ar, en, at: new Date().toISOString(), domains: d, trademark: tm, stores: st };
 await mkdir(new URL('../data/checks/', import.meta.url), { recursive: true });
 await writeFile(new URL(`../data/checks/${key}.json`, import.meta.url), JSON.stringify(out, null, 1) + '\n');

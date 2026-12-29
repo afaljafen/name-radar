@@ -50,6 +50,13 @@ dialog input{width:100%;min-height:48px;border:1px solid var(--line);border-radi
 .acts a,.acts .wide{grid-column:span 3}
 .empty{padding:40px 0;color:var(--muted)}
 #more{margin:0 auto 40px;display:flex}
+.chk{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:12px}
+.chk h3{font-size:15px;font-weight:600;margin:0;display:flex;gap:8px;align-items:center}
+.chk p{margin:0;font-size:14px}
+.tag{font-size:13px;font-weight:600;border-radius:7px;padding:3px 9px;line-height:1.6;background:#e9e6e3;color:#4d4742}
+.tag.green{background:#d9f0df;color:#135c2b}.tag.red{background:#fadcd8;color:#8c1d12}.tag.amber{background:#fbe9c4;color:#6d4700}
+.doms{display:flex;flex-wrap:wrap;gap:6px}.doms .tag{direction:ltr;font-weight:400}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -69,8 +76,8 @@ dialog input{width:100%;min-height:48px;border:1px solid var(--line);border-radi
 <button id="more" hidden>اعرض أكثر</button>
 </main>
 <dialog id="ask" aria-labelledby="askT">
-<h2 id="askT">تفعيل زر التوليد</h2>
-<p>الزر يحتاج رمز من GitHub مرة وحدة. ينحفظ في هذا المتصفح فقط.</p>
+<h2 id="askT">تفعيل التوليد والفحص</h2>
+<p>التوليد الفوري والفحص يحتاجون رمز من GitHub مرة وحدة. ينحفظ في هذا المتصفح فقط.</p>
 <ol>
 <li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">صفحة الرموز</a>.</li>
 <li>Repository access: اختر Only select repositories ثم name-radar فقط.</li>
@@ -79,7 +86,7 @@ dialog input{width:100%;min-height:48px;border:1px solid var(--line);border-radi
 </ol>
 <label for="tok">الرمز</label><input id="tok" type="password" autocomplete="off" spellcheck="false">
 <p id="tokErr" class="risk" role="alert"></p>
-<div class="row"><button class="new" id="tokSave">احفظ وولّد</button><a class="b" target="_blank" rel="noopener" href="https://github.com/afaljafen/name-radar/actions/workflows/names.yml">شغّله من GitHub بدون رمز</a><button id="tokNo">إلغاء</button></div>
+<div class="row"><button class="new" id="tokSave">احفظ وكمّل</button><a class="b" target="_blank" rel="noopener" href="https://github.com/afaljafen/name-radar/actions/workflows/names.yml">شغّله من GitHub بدون رمز</a><button id="tokNo">إلغاء</button></div>
 </dialog>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="bz" gradientUnits="userSpaceOnUse" x1="15" y1="5" x2="85" y2="95"><stop offset="0" stop-color="#F3D3A0"/><stop offset=".3" stop-color="#C98A4B"/><stop offset=".55" stop-color="#8A5226"/><stop offset=".8" stop-color="#D9A066"/><stop offset="1" stop-color="#7A451F"/></linearGradient>
@@ -122,12 +129,78 @@ function card(i){
   const acts=el('div','acts');
   for(const [k,t] of [['like','عجبني'],['no','ما يناسب'],['taken','محجوز']]){
     const x=el('button','',t);x.setAttribute('aria-pressed',v===k);
-    x.onclick=()=>{if(votes[i.ar]===k)delete votes[i.ar];else votes[i.ar]=k;store.set('votes',votes);draw()};acts.append(x);
+    x.onclick=()=>{if(votes[i.ar]===k)delete votes[i.ar];else votes[i.ar]=k;store.set('votes',votes);if(votes[i.ar]==='like')check(i);draw()};acts.append(x);
   }
   const s=el('a','b','افحصه في سجل العلامات');s.href=saip(i.ar);s.target='_blank';s.rel='noopener';acts.append(s);
   const g=el('button','wide','انسخ وصف الشعار لجيميني');g.onclick=async()=>{try{await navigator.clipboard.writeText(brief(i));g.textContent='تم النسخ، الصقه في جيميني'}catch{g.textContent='تعذر النسخ'}setTimeout(()=>g.textContent='انسخ وصف الشعار لجيميني',3000)};acts.append(g);
+  if(v==='like')b.append(panel(i));
   b.append(acts);a.append(l,b);return a;
 }
+/* فحص الأسماء اللي في "عجبتني" */
+const keyOf=n=>[...n].map(c=>c.codePointAt(0).toString(16)).join('');
+let checks={},checking={},cr=store.get('cr',{});
+const tag=(c,t)=>el('span','tag '+c,t);
+const NAMES={green:'تمام',red:'متكرر',amber:'فيه قريب',unknown:'ما تأكدنا'};
+const link=(u,t)=>{const a=el('a','',t);a.href=u;a.target='_blank';a.rel='noopener';return a};
+function row(title,st,label){const d=el('div'),h=el('h3','',title);h.append(tag(st==='unknown'?'':st,label||NAMES[st]));d.append(h);return d}
+function panel(i){
+  const p=el('div','chk'),c=checks[i.ar],k=checking[i.ar];
+  if(k)p.append(el('p','',k));
+  if(c){
+    const free=c.domains.filter(x=>x.s==='free'),D=row('الدومين',free.length?'green':'red',free.length?'متاح '+free.length:'كلها محجوزة'),w=el('div','doms');
+    for(const x of [...c.domains].sort((a,b)=>(b.s==='free')-(a.s==='free')))w.append(tag(x.s==='free'?'green':x.s==='taken'?'red':'',x.d));
+    D.append(w);p.append(D);
+    const t=c.trademark,T=row('العلامة التجارية',t.status);
+    T.append(el('p','',t.status==='green'?'ما فيه علامة سارية بهالاسم.':t.status==='unknown'?'السجل ما رد، افحصه من الزر تحت.':'نفس الاسم: '+t.exact+'، وأسماء فيها الكلمة: '+t.near+'.'));p.append(T);
+    const s=c.stores,S=row('المتاجر والتطبيقات',s.status,s.status==='unknown'?'ابحث في قوقل':null);
+    for(const f of s.found||[]){const q=el('p');q.append(link(f.url,f.name),' ('+f.what+')');S.append(q)}
+    if(!(s.found||[]).length)S.append(el('p','','ما طلع شي'+(s.sources?.length?' في: '+s.sources.join('، '):'')+'.'));
+    if(!s.google){const q=el('p');q.append(link('https://www.google.com/search?q='+encodeURIComponent('"'+i.ar+'" متجر OR كوفي OR قهوة السعودية'),'ابحث عنه في قوقل'));S.append(q)}
+    p.append(S);
+  }
+  const g=cr[i.ar],R=row('السجل التجاري',g||'unknown',g?null:'يحتاج ضغطتك');
+  const q=el('p','','موقع الوزارة يطلب رمز تحقق، فابحث بنفسك وسجّل النتيجة. ');q.append(link('https://mc.gov.sa/ar/eservices/Pages/ServiceDetails.aspx?sID=91','افتح الاستعلام'));
+  const z=el('div','pair');
+  for(const [n,t] of [['green','متاح'],['red','متكرر']]){const x=el('button','',t);x.setAttribute('aria-pressed',g===n);x.onclick=()=>{if(cr[i.ar]===n)delete cr[i.ar];else cr[i.ar]=n;store.set('cr',cr);draw()};z.append(x)}
+  R.append(q,z);p.append(R);
+  if(c)p.append(el('p','risk','آخر فحص: '+when(c.at)));
+  if(!k){const x=el('button','',c?'أعد الفحص':'افحص الآن');x.onclick=()=>check(i,true);p.append(x)}
+  return p;
+}
+async function pub(path){
+  // المشروع عام، فإذا الرمز ما يكفي للقراءة نقرأ بدونه
+  if(token()){const r=await gh(path,{raw:1});if(r.ok)return r}
+  return fetch(API+path,{cache:'no-store',headers:{Accept:'application/vnd.github.raw+json'}});
+}
+const loadCheck=async i=>{const r=await fetch('data/checks/'+keyOf(i.ar)+'.json',{cache:'no-cache'}).catch(()=>null);if(r?.ok)return r.json();const q=await pub('/contents/data/checks/'+keyOf(i.ar)+'.json?ref=main').catch(()=>null);return q?.ok?q.json():null};
+async function check(i,force){
+  if(checking[i.ar])return;
+  const set=t=>{if(t)checking[i.ar]=t;else delete checking[i.ar];draw()};
+  if(!force&&!checks[i.ar]){const c=await loadCheck(i);if(c){checks[i.ar]=c;draw();return}}
+  else if(!force)return;
+  if(!token()){pending=()=>check(i,true);$('#ask').showModal();return}
+  set('يفحص الدومينات والعلامات والمتاجر، حوالي دقيقتين');
+  let fail='';
+  try{
+    const id=keyOf(i.ar)+'-'+Date.now();
+    const r=await gh('/actions/workflows/check.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{ar:i.ar,en:i.en,key:id}})});
+    if(!r.ok)throw new Error([401,403,404].includes(r.status)?'الرمز منتهي أو صلاحيته ناقصة':'GitHub رفض الطلب');
+    let w;
+    for(let n=0;n<60&&w?.status!=='completed';n++){
+      await sleep(7000);
+      const q=await gh('/actions/workflows/check.yml/runs?per_page=30').catch(()=>null);
+      if(q?.ok)w=(await q.json()).workflow_runs.find(x=>x.display_title==='check '+id);
+    }
+    if(w?.conclusion!=='success')throw new Error('الفحص ما كمل');
+    const q=await pub('/contents/data/checks/'+keyOf(i.ar)+'.json?ref=main');
+    if(!q.ok)throw new Error('الفحص خلص، حدّث الصفحة');
+    checks[i.ar]=await q.json();
+  }catch(e){fail=e instanceof TypeError?'فيه مشكلة في الاتصال':e.message}
+  set();if(fail)say(i.ar+': '+fail);
+}
+async function loadLiked(){for(const i of items)if(votes[i.ar]==='like'&&!checks[i.ar]&&!checking[i.ar]){const c=await loadCheck(i);if(c)checks[i.ar]=c}draw()}
+let pending=null;
+
 const brief=i=>`Design a premium logo for a Saudi thermal coffee mug brand.
 Arabic name, spelled exactly: ${i.ar}
 English name, spelled exactly: ${i.en}
@@ -155,7 +228,7 @@ $('#font').onchange=$('#color').onchange=look;look();
 async function load(){
   const raw=`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/data/names.json`;
   for(const u of location.hostname.endsWith('github.io')?[raw,'data/names.json']:['data/names.json']){
-    try{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)continue;const j=await r.json();items=j.items;$('#status').textContent='خمسة أسماء جديدة كل ساعة. آخر تحديث '+when(j.updated);draw();return}catch{}
+    try{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)continue;const j=await r.json();items=j.items;$('#status').textContent='خمسة أسماء جديدة كل ساعة. آخر تحديث '+when(j.updated);draw();loadLiked();return}catch{}
   }
   if(!items.length)$('#status').textContent='تعذر تحميل الأسماء. حدّث الصفحة بعد شوي.';
 }
@@ -170,12 +243,12 @@ const gh=(path,o={})=>fetch(API+path,{cache:'no-store',...o,headers:{Authorizati
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 $('#forget').hidden=!token();
 $('#forget').onclick=()=>{try{localStorage.removeItem('gh')}catch{}$('#forget').hidden=true;say('انحذف الرمز من هذا المتصفح')};
-$('#now').onclick=()=>token()?run():$('#ask').showModal();
+$('#now').onclick=()=>{pending=run;token()?run():$('#ask').showModal()};
 $('#tokNo').onclick=()=>$('#ask').close();
 $('#tokSave').onclick=()=>{
   const t=$('#tok').value.trim();
   if(!/^(github_pat_|ghp_)\w{20,}$/.test(t)){$('#tokErr').textContent='الرمز لازم يبدأ بـ github_pat_';return}
-  $('#tokErr').textContent='';store.set('gh',t);$('#tok').value='';$('#ask').close();$('#forget').hidden=false;run();
+  $('#tokErr').textContent='';store.set('gh',t);$('#tok').value='';$('#ask').close();$('#forget').hidden=false;(pending||run)();pending=null;
 };
 async function run(){
   if(busy)return;busy=true;$('#now').disabled=true;say('يرسل الطلب');

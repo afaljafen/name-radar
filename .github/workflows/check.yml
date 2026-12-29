@@ -25,7 +25,7 @@ jobs:
         env:
           NAME_AR: ${{ inputs.ar }}
           NAME_EN: ${{ inputs.en }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: node scripts/check.mjs
       - name: حفظ النتيجة
         run: |
