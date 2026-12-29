@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-29T18:01:24.617Z",
+ "updated": "2026-12-29T19:13:52.372Z",
  "items": [
+  {
+   "ar": "رواء",
+   "en": "RAWAA",
+   "theme": "شرب",
+   "meaning": "الماء والشراب الشبعان الذي يقطع العطش.",
+   "why": "اسم نقي ومستساغ يعبر عن جودة الشرب وحفظ المشروب حتى آخر قطرة.",
+   "risk": "تشابهه الصوتي مع كلمة روعة قد يشتت المعنى الأصلي.",
+   "slogan": "يروي كيفك طول اليوم.",
+   "art": "An embossed bronze metallic emblem illustrating a pristine water drop nested in a traditional vessel, captured from a front perspective with carved geometric waves, symbolizing purity and daily replenishment.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 75 40 75 75 50 85 C 25 75 25 40 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 75 40 75 75 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 55 C 40 48 60 62 70 55 C 72 68 62 78 50 78 C 38 78 28 68 30 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 40 28 C 33 38 34 52 42 62 C 37 52 35 38 43 30 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T19:13:52.372Z"
+  },
+  {
+   "ar": "فنجان",
+   "en": "FINJAN",
+   "theme": "تراث القهوة",
+   "meaning": "وعاء احتساء القهوة السعودية الاصيلة.",
+   "why": "اسم مباشر وواضح يربط المنتج بتجربة القهوة اليومية والاهداء.",
+   "risk": "اسم شائع جداً قد يحتاج حماية علامة تجارية في فئة محددة.",
+   "slogan": "فنجانك معك في كل مكان.",
+   "art": "A distinguished embossed bronze badge portraying a classic Saudi handleless finjan coffee cup, positioned at a low three-quarter angle with detailed Najdi crown serrations and rising aroma heat traces.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 30 L 75 30 L 65 75 C 58 85 42 85 35 75 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 L 75 30 L 65 75 C 58 85 50 85 50 75 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 35 L 35 45 L 40 35 L 45 45 L 50 35 L 55 45 L 60 35 L 65 45 L 70 35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 25 C 45 18 55 15 50 8"
+    },
+    {
+     "role": "light",
+     "d": "M 28 32 L 32 32 L 38 72 L 35 72 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T19:13:52.372Z"
+  },
+  {
+   "ar": "طيب",
+   "en": "TEEB",
+   "theme": "ذوق",
+   "meaning": "الرائحة والنكهة الفاخرة والطيب المستطاب.",
+   "why": "كلمة قصيرة ومحبوبة تعبر عن جودة نكهة القهوة والمزاج العالي.",
+   "risk": "استخدامه الشائع كصفة قد يقلل من تميزه كاسم علامة مستقل.",
+   "slogan": "طيب المزاج في مقك.",
+   "art": "A refined embossed bronze seal featuring a roasted coffee bean encased within a stylized aroma flame, rendered in a centered perspective with delicate heritage line engravings and metallic sheen.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 C 75 30 70 65 50 88 C 30 65 25 30 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 75 30 70 65 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 30 C 42 42 58 58 50 70 C 45 58 53 42 50 30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 38 28 C 30 42 32 58 42 70 C 35 58 34 42 40 30 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-29T19:13:52.372Z"
+  },
   {
    "ar": "جرة",
    "en": "JARRAH",
