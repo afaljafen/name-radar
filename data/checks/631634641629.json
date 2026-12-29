@@ -1,0 +1,48 @@
+{
+ "ar": "رشفة",
+ "en": "RASHFA",
+ "at": "2026-12-29T04:34:40.513Z",
+ "domains": [
+  {
+   "d": "rashfa.com",
+   "s": "taken"
+  },
+  {
+   "d": "rashfa.sa",
+   "s": "free"
+  },
+  {
+   "d": "rashfa.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "rashfa.store",
+   "s": "taken"
+  },
+  {
+   "d": "rashfa.shop",
+   "s": "taken"
+  },
+  {
+   "d": "rashfamug.com",
+   "s": "free"
+  },
+  {
+   "d": "rashfacup.com",
+   "s": "free"
+  },
+  {
+   "d": "rashfasa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 3,
+  "near": 7,
+  "dead": 3
+ },
+ "stores": {
+  "status": "unknown"
+ }
+}
