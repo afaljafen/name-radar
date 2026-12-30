@@ -1,0 +1,74 @@
+{
+ "ar": "هيف",
+ "en": "HAYF",
+ "at": "2026-12-30T22:34:17.514Z",
+ "domains": [
+  {
+   "d": "hayf.com",
+   "s": "taken"
+  },
+  {
+   "d": "hayf.sa",
+   "s": "free"
+  },
+  {
+   "d": "hayf.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "hayf.store",
+   "s": "taken"
+  },
+  {
+   "d": "hayf.shop",
+   "s": "free"
+  },
+  {
+   "d": "hayfmug.com",
+   "s": "free"
+  },
+  {
+   "d": "hayfcup.com",
+   "s": "free"
+  },
+  {
+   "d": "hayfsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 7,
+  "dead": 3
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "hayf.com",
+    "what": "hayf.com",
+    "url": "https://hayf.com/",
+    "same": false
+   },
+   {
+    "name": "هيف",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/hayf",
+    "same": true
+   },
+   {
+    "name": "هايف | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://hayf.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
