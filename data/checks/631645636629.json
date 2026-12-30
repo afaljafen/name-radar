@@ -1,0 +1,62 @@
+{
+ "ar": "رمضة",
+ "en": "RAMDAH",
+ "at": "2026-12-30T22:34:59.541Z",
+ "domains": [
+  {
+   "d": "ramdah.com",
+   "s": "taken"
+  },
+  {
+   "d": "ramdah.sa",
+   "s": "free"
+  },
+  {
+   "d": "ramdah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "ramdah.store",
+   "s": "free"
+  },
+  {
+   "d": "ramdah.shop",
+   "s": "free"
+  },
+  {
+   "d": "ramdahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "ramdahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "ramdahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "RAMDAH | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://ramdah-store.com/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
