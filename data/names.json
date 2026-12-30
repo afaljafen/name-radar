@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-30T14:17:26.987Z",
+ "updated": "2026-12-30T15:05:26.806Z",
  "items": [
+  {
+   "ar": "رضف",
+   "en": "RADHAF",
+   "theme": "تراث القهوة",
+   "meaning": "الرَّضْف هي الحجارة المحماة في النار لتسخين القهوة وإدامة حرارتها.",
+   "why": "تعكس الجمر والحرارة العالية المستمرة التي يحافظ عليها المق.",
+   "risk": "نطق حرف الضاد قد يكون ثقيلاً على بعض الألسنة غير العربية.",
+   "slogan": "حرارة رضف.. لك وللزمن.",
+   "art": "A bronze relief logo featuring smooth rounded heat stones emitting stylized radiant heat flames, rendered in a solid polished metal coin style with classic Najdi triangular decorative borders.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 15 70 C 15 55 35 55 35 70 C 35 85 15 85 15 70 Z M 40 60 C 40 45 65 45 65 60 C 65 75 40 75 40 60 Z M 65 70 C 65 58 85 58 85 70 C 85 82 65 82 65 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 25 70 C 25 77 15 80 15 70 Z M 52 60 C 52 70 40 73 40 60 Z M 75 70 C 75 76 65 79 65 70 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 62 C 23 58 30 58 32 62 Z M 45 52 C 50 48 58 48 60 52 Z M 70 64 C 73 60 80 60 82 64 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 30 50 C 25 40 35 30 30 20"
+    },
+    {
+     "role": "line",
+     "d": "M 52 42 C 47 30 57 20 52 10"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T15:05:26.806Z"
+  },
+  {
+   "ar": "كنين",
+   "en": "KANEEN",
+   "theme": "حرارة وبرودة",
+   "meaning": "الكَنِين هو المكان الدافئ المحفوظ والمصون من برودة الهواء.",
+   "why": "تصف قدرة جدران المق الستيل على صون حرارة القهوة داخل غلاف محكم.",
+   "risk": "تقارب صوتي بسيط مع اسم كنان.",
+   "slogan": "كنين حرارتك في أصعب الظروف.",
+   "art": "A bronze metallic crest featuring a protective thermal dome enveloping a coffee cup motif, crafted with heavy polished embossing and traditional Saudi triangular architectural cutouts.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 80 C 20 30 80 30 80 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 C 80 30 80 80 80 80 L 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 80 C 35 50 65 50 65 80 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 23 80 C 23 33 77 33 77 80 C 73 37 27 37 23 80 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 60 C 45 55 55 50 50 45"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T15:05:26.806Z"
+  },
+  {
+   "ar": "سدول",
+   "en": "SADOOL",
+   "theme": "حرارة وبرودة",
+   "meaning": "الأغطية والستائر التي ترخى لتوفير الظل والبرودة.",
+   "why": "اسم شاعري يعبر عن حماية المق لمشروبك من حرارة الجو الخارجي.",
+   "risk": "صعوبة النطق قليلاً بسبب حرف السين والدال متبوعين بواو.",
+   "slogan": "سدولٍ تكنّ حرها.",
+   "art": "Bronze drapery representing a tent entrance, with heavy folds and a single large tassel hanging on the left, capturing the essence of shade and thermal insulation.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 10 H 90 V 20 C 70 20 80 90 50 90 C 20 90 30 20 10 20 V 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 90 C 70 90 70 20 90 20 V 15 H 80 C 60 20 60 90 50 90 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 10 V 30 M 50 10 V 30 M 80 10 V 30"
+    },
+    {
+     "role": "light",
+     "d": "M 15 15 H 85"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T15:05:26.806Z"
+  },
+  {
+   "ar": "وكنة",
+   "en": "WAKNAH",
+   "theme": "حرارة وبرودة",
+   "meaning": "الموضع المرتفع أو المحمي الذي يقي من الشمس والريح.",
+   "why": "يوحي بأن القهوة داخل المق في مأمن من التقلبات الجوية.",
+   "risk": "قد يخلط البعض بينها وبين 'وكن' الذي يعني عش الطير.",
+   "slogan": "قهوتك في وكنتها.",
+   "art": "A bronze architectural niche or 'Roshan' with a pointed arch, decorated with small triangular carvings around the frame, evoking a sense of safe and cool storage.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 90 V 40 C 20 10 50 5 50 5 C 50 5 80 10 80 40 V 90 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 5 C 80 10 80 40 80 90 H 70 V 40 C 70 20 50 15 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 80 L 40 70 L 50 80 L 60 70 L 70 80"
+    },
+    {
+     "role": "light",
+     "d": "M 30 35 C 30 20 50 15 50 15"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T15:05:26.806Z"
+  },
+  {
+   "ar": "ثنوة",
+   "en": "THANWA",
+   "theme": "تراث القهوة",
+   "meaning": "المرة الثانية من صب القهوة أو تكرار تقديمها للضيف.",
+   "why": "يرتبط بعادات الكرم السعودية وإلحاح المضيف على ضيفه، مما يعزز تجربة الاستخدام اليومي.",
+   "risk": "قد يختلط المعنى بكلمة الاستثناء عند من لا يعرف لهجة البادية.",
+   "slogan": "عطني الثنوة لا تقطعها",
+   "art": "A detailed bronze relief of a traditional coffee finjan cup, tilted as if receiving a pour. A single, solid bronze stream descends into it, capturing the moment of hospitality and the continuous flow of coffee.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 35 40 C 35 75 65 75 65 40 H 75 C 75 85 25 85 25 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 40 C 50 75 65 75 65 40 H 70 C 70 80 50 80 50 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 10 V 35"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 50 H 70 V 55 H 30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 42 C 28 40 32 40 32 42 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T15:05:26.806Z"
+  },
   {
    "ar": "عرار",
    "en": "ARAAR",
