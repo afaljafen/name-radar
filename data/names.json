@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-30T19:14:50.739Z",
+ "updated": "2026-12-30T23:57:01.694Z",
  "items": [
+  {
+   "ar": "علال",
+   "en": "ALAL",
+   "theme": "شرب",
+   "meaning": "الشرب الثاني بعد الأول حتى الارتواء التام والتروي.",
+   "why": "يعبر عن الارتواء المتواصل واللذة المستمرة بفضل حفظ المق للحرارة طوال اليوم.",
+   "risk": "قد يلتبس مع كلمة عِلال التي تعني الأمراض إن لم يضبط بالتشكيل.",
+   "slogan": "علال الكيف حتى آخر قطرة.",
+   "art": "A solid metallic embossed seal featuring a stylized Arabic coffee cup with smooth curved lines and elegant steam rising upward, set against a circular emblem with subtle traditional geometric accents.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 C 31 85 15 69 15 50 C 15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 30 40 L 70 40 L 62 72 C 58 78 42 78 38 72 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 40 L 70 40 L 62 72 C 58 78 50 78 50 72 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 48 L 65 48 L 63 52 L 37 52 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 42 34 C 42 26 48 26 48 20"
+    },
+    {
+     "role": "line",
+     "d": "M 58 34 C 58 26 64 26 64 20"
+    },
+    {
+     "role": "light",
+     "d": "M 22 28 C 28 20 38 16 50 16"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T23:57:01.694Z"
+  },
+  {
+   "ar": "منفاخ",
+   "en": "MINFAKH",
+   "theme": "تراث القهوة",
+   "meaning": "أداة تراثية لإذكاء النار وإشعال الجمر تحت دلة القهوة.",
+   "why": "رمز أصيل لشبة النار وطقوس إعداد القهوة السعودية في العزبة والديوانية.",
+   "risk": "قد يُفهم كأداة نفخ الإطارات إن لم يرتبط بالهوية البصرية للقهوة.",
+   "slogan": "منفاخ النار وشبة الضو.",
+   "art": "A high-relief bronze badge showing a traditional Saudi fireplace bellows with a metal nozzle and leather body detailing, framed by a smooth outer circle.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 C 31 85 15 69 15 50 C 15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 20 L 72 52 C 72 70 60 80 50 80 C 40 80 28 70 28 52 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 72 52 C 72 70 60 80 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 48 12 L 52 12 L 52 22 L 48 22 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 30 L 50 72 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 75 L 30 85"
+    },
+    {
+     "role": "line",
+     "d": "M 65 75 L 70 85"
+    },
+    {
+     "role": "light",
+     "d": "M 20 30 C 28 20 38 17 50 17"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T23:57:01.694Z"
+  },
+  {
+   "ar": "صلاء",
+   "en": "SALAA",
+   "theme": "حرارة وبرودة",
+   "meaning": "الدفء الناجم عن ملازمة النار وحفظ الحرارة الساطعة.",
+   "why": "يرمز للعزل الحراري القوي الذي يحتفظ بحرارة القهوة كما لو كانت فوق الجمر.",
+   "risk": "قد يلتبس بالصلاة الدينية إن لم يُشكل وتُوضح الهمزة.",
+   "slogan": "صلاء جمرك يدوم طول اليوم.",
+   "art": "A circular bronze stamp depicting a layered protective dome shield over a stylized hot beverage icon, surrounded by a subtle traditional Saudi relief border pattern.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 C 31 85 15 69 15 50 C 15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 25 65 C 25 40 36 28 50 28 C 64 28 75 40 75 65 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 28 C 64 28 75 40 75 65 L 50 65 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 65 C 35 50 42 42 50 42 C 58 42 65 50 65 65 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 50 C 56 50 58 58 50 64 C 42 58 44 50 50 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 24 L 50 18"
+    },
+    {
+     "role": "line",
+     "d": "M 30 32 L 25 27"
+    },
+    {
+     "role": "line",
+     "d": "M 70 32 L 75 27"
+    },
+    {
+     "role": "light",
+     "d": "M 22 28 C 30 20 40 16 50 16"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T23:57:01.694Z"
+  },
   {
    "ar": "سحة",
    "en": "SAHHA",
