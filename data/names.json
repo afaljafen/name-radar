@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-30T15:05:26.806Z",
+ "updated": "2026-12-30T17:06:31.453Z",
  "items": [
+  {
+   "ar": "سجر",
+   "en": "SAJR",
+   "theme": "حرارة وبرودة",
+   "meaning": "إيقاد النار وإحماؤها للدلة وإدامة حرارتها.",
+   "why": "يمثل وظيفة العزل الحراري القوي الذي يبقي القهوة ساخنة كأنها على الجمر.",
+   "risk": "الكلمة تتضمن حدا من الشدة في المعنى الأصلي.",
+   "slogan": "حرارته تعادل سجر الجمر.",
+   "art": "Embossed bronze emblem depicting stylized flame tongues rising from a geometric brazier, rendered from a front perspective with triangular Najdi cutouts.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 65 35 75 45 70 65 C 65 80 35 80 30 65 C 25 45 35 35 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 65 35 75 45 70 65 C 65 80 50 80 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 35 C 58 48 60 55 55 68 C 45 68 42 55 50 35 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 36 50 C 33 60 38 70 45 73 C 38 70 34 60 36 50 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T17:06:31.453Z"
+  },
+  {
+   "ar": "خبية",
+   "en": "KHABIAH",
+   "theme": "حفظ الماء",
+   "meaning": "الشيء الثمين المحفوظ بعناية ومخبأ لحين الحاجة.",
+   "why": "يعبر عن حفظ المق لحرارة القهوة وكأنها كنز ثمين مخبأ داخل الفولاذ.",
+   "risk": "قد تشير للخباء السري بدل الحفظ والادخار.",
+   "slogan": "خبيئة كيفك، وقت ما تحتاجه تلقاه.",
+   "art": "Embossed bronze emblem displaying a traditional locked leather storage pouch with braided cords and triangle studs, viewed from a centered front perspective.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 35 C 25 25 75 25 75 35 L 80 75 C 80 85 20 85 20 75 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 27 C 75 25 75 35 75 35 L 80 75 C 80 85 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 22 50 H 78 V 58 H 22 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 27 38 C 27 32 45 30 45 30 L 25 75 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T17:06:31.453Z"
+  },
+  {
+   "ar": "شمال",
+   "en": "SHAMAL",
+   "theme": "حرارة وبرودة",
+   "meaning": "الريح الشمالية الباردة المنعشة للروح.",
+   "why": "يعبر عن حفظ المشروبات الباردة في القيظ شديد الحرارة ليبل الريق.",
+   "risk": "قد يعتبر اسم جهة جغرافية عامة وليس فقط اسم ريح.",
+   "slogan": "برودة الشمال معك وين ما تروح.",
+   "art": "Embossed bronze emblem illustrating a stylized snowflake interwoven with traditional Saudi palm frond geometry, viewed from the front.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 45 15 H 55 V 85 H 45 Z M 15 45 H 85 V 55 H 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 H 55 V 85 H 50 Z M 50 45 H 85 V 55 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 35 L 65 50 L 50 65 L 35 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 47 17 H 50 V 43 H 47 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T17:06:31.453Z"
+  },
   {
    "ar": "رضف",
    "en": "RADHAF",
