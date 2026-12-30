@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-30T12:08:05.798Z",
+ "updated": "2026-12-30T13:18:49.485Z",
  "items": [
+  {
+   "ar": "شذوة",
+   "en": "SHADHWA",
+   "theme": "ذوق",
+   "meaning": "بقية الرائحة الطيبة أو القطعة الصغيرة من المسك.",
+   "why": "يناسب عبق القهوة المختصة الذي يفوح من المق ويبقى أثره طويلاً.",
+   "risk": "لفظ قديم قد يحتاج بعض الزبائن للبحث عن معناه.",
+   "slogan": "ريحته تسبق طعمه.",
+   "art": "A bronze coffee bean silhouette shown at a diagonal angle. From its center, three elegant, curved steam lines rise upward to represent the intense aroma, with fine dots surrounding it to suggest the scattering scent.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 30 C 85 30 85 70 50 70 C 15 70 15 30 50 30 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 50 Q 50 40 70 50"
+    },
+    {
+     "role": "line",
+     "d": "M 40 25 Q 45 10 50 25 M 55 25 Q 60 10 65 25"
+    },
+    {
+     "role": "light",
+     "d": "M 25 40 C 25 35 35 35 35 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T13:18:49.485Z"
+  },
+  {
+   "ar": "شكة",
+   "en": "SHUKKA",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي صغير كان يستخدم لحفظ السوائل في البادية.",
+   "why": "يربط وظيفة المق الحراري الحديث بالأوعية التراثية المتينة والمحمولة.",
+   "risk": "قد يفهم البعض الكلمة بمعنى الإبرة (الشك) في لهجات معينة.",
+   "slogan": "ذخرك في كل مشوار.",
+   "art": "A detailed bronze representation of a traditional leather pouch. The view is frontal, highlighting the stitched edges and a central leather knot, reflecting the artisanal hand-crafted nature of ancient Saudi water containers.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 30 L 70 30 L 75 75 Q 50 90 25 75 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 L 70 30 L 75 75 Q 50 90 50 30 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 40 H 45 M 35 55 H 45 M 35 70 H 45"
+    },
+    {
+     "role": "line",
+     "d": "M 45 30 V 20 M 55 30 V 20"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T13:18:49.485Z"
+  },
+  {
+   "ar": "ذرى",
+   "en": "DHARA",
+   "theme": "حرارة وبرودة",
+   "meaning": "المكان الذي يستتر به الإنسان من الريح أو البرد.",
+   "why": "يعبر عن قدرة المق على حماية حرارة القهوة من الأجواء الخارجية الباردة.",
+   "risk": "كلمة قصيرة جداً قد تضيع بصرياً إذا لم تصمم بشكل قوي.",
+   "slogan": "عنك وعن البرد يذري.",
+   "art": "A minimalist bronze triangle representing a protective shelter or tent flap. Beneath the apex, a small cup silhouette is visible, symbolizing protection and warmth within a harsh environment, styled with clean, sharp lines.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 85 L 50 15 L 90 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 85 V 65 Q 50 55 60 65 V 85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 90 85 H 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 15 L 53 22 L 20 80 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T13:18:49.485Z"
+  },
+  {
+   "ar": "عبة",
+   "en": "ABBAH",
+   "theme": "شرب",
+   "meaning": "الرشْفة والجرعة الواحدة الهنيئة من المشروب دون تنفس فيه.",
+   "why": "يلائم المق الحراري الذي يحفظ لك القهوة بجرعات متتالية ساخنة ولذيذة طوال اليوم.",
+   "risk": "قد يتشابه في النطق السريع مع كلمة عباءة عند بعض الناس.",
+   "slogan": "عَبّة بعد عَبّة.. وقهوتك حارة",
+   "art": "Embossed metallic bronze emblem featuring a traditional Saudi finjan coffee cup viewed from a front angle, adorned with delicate Najdi triangular engraving along its upper rim, glowing with luxury texture.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 35 C 20 65 30 85 50 85 C 70 85 80 65 80 35 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 35 H 80 C 80 65 70 85 50 85 V 35 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 25 42 H 75 V 46 H 25 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 38 28 C 34 20 42 16 38 10"
+    },
+    {
+     "role": "line",
+     "d": "M 62 28 C 58 20 66 16 62 10"
+    },
+    {
+     "role": "light",
+     "d": "M 24 40 C 22 52 28 68 36 78 L 32 79 C 24 68 18 52 20 40 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T13:18:49.485Z"
+  },
+  {
+   "ar": "ثجة",
+   "en": "THAJJA",
+   "theme": "شرب",
+   "meaning": "دفقة القهوة المصبوبة المتتابعة بكرم",
+   "why": "يعبر عن انسيابية القهوة وصبها في المق الحراري بشكل يومي وسلس",
+   "risk": "قد يكون النطق غريباً قليلاً على غير المطلعين على فصيح اللغة",
+   "slogan": "صبّتها تروي كبَدك",
+   "art": "A luxury bronze emblem depicting a stylized, continuous stream of coffee flowing into a traditional cup, symbolizing generous hospitality. The scene is viewed from a side angle, highlighting the fluid curves and a subtle Najdi triangular pattern on the cup.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 10 C 60 10 70 50 70 80 L 60 80 C 60 50 50 20 30 20 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 85 H 90 V 95 H 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 65 50 C 65 60 62 75 60 80 L 68 80 C 68 70 68 60 65 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 35 15 C 45 15 50 25 50 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T13:18:49.485Z"
+  },
   {
    "ar": "طوية",
    "en": "TAWIYA",
