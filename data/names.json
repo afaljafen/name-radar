@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-30T10:03:41.325Z",
+ "updated": "2026-12-30T11:02:33.081Z",
  "items": [
+  {
+   "ar": "مثعب",
+   "en": "MITHAB",
+   "theme": "تراث القهوة",
+   "meaning": "المِثْعَب هو مصَبّ السائل ومجرى الانسياب في أواني القهوة والماء.",
+   "why": "يعبر بتراثية عن حافة المق المصممة لصب القهوة بسلاسة دون تنقيط.",
+   "risk": "كلمة قديمة غير شائعة في المتداول اليومي وتتطلب شرحًا معجميًا.",
+   "slogan": "من المثعب.. للراس مباشرة!",
+   "art": "A solid polished bronze badge portraying an iconic Dallah spout pouring a fluid golden drop. Low-angle side view highlighting brass rivet details crafted in authentic Saudi artisan style.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 60 C 20 40 35 30 65 25 L 80 15 L 75 35 C 55 40 45 50 40 75 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 40 75 C 45 50 55 40 75 35 L 80 15 L 65 25 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 68 26 L 76 18 L 72 32 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 75 38 C 70 50 60 70 60 85"
+    },
+    {
+     "role": "light",
+     "d": "M 25 55 C 32 40 48 32 62 28 C 50 34 32 44 28 58 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T11:02:33.081Z"
+  },
+  {
+   "ar": "جفنة",
+   "en": "JAFNAH",
+   "theme": "حفظ الماء",
+   "meaning": "إناء واسع وعميق كان يستخدم للضيافة وحفظ السوائل.",
+   "why": "يوحي بالقوة والمتانة وسعة الاستخدام اليومي التي يوفرها الستانلس ستيل.",
+   "risk": "قد يعتقد البعض أنها تخص أواني الطعام الكبيرة فقط.",
+   "slogan": "جفنة جود ما تفضى.",
+   "art": "A heavy bronze icon of a wide-mouthed traditional vessel, viewed from a low angle to emphasize its volume. The body features a horizontal band of decorative triangles, symbolizing the heritage of desert hospitality and liquid storage.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 35 H 80 L 75 80 H 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 35 H 80 L 75 80 H 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 35 H 80 V 40 H 20 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T11:02:33.081Z"
+  },
   {
    "ar": "صهد",
    "en": "SAHD",
