@@ -1,0 +1,86 @@
+{
+ "ar": "عبة",
+ "en": "ABBAH",
+ "at": "2026-12-30T22:32:21.755Z",
+ "domains": [
+  {
+   "d": "abbah.com",
+   "s": "taken"
+  },
+  {
+   "d": "abbah.sa",
+   "s": "free"
+  },
+  {
+   "d": "abbah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "abbah.store",
+   "s": "free"
+  },
+  {
+   "d": "abbah.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "abbahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "abbahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "abbahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "تحدي العقول - العب مع الاصدقاء",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A8-%D9%85%D8%B9-%D8%A7%D9%84%D8%A7%D8%B5%D8%AF%D9%82%D8%A7%D8%A1/id1197870807?uo=4",
+    "same": true
+   },
+   {
+    "name": "سؤال وجواب العب بدون نت",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B3%D8%A4%D8%A7%D9%84-%D9%88%D8%AC%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D8%A8-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%D8%AA/id1523308532?uo=4",
+    "same": true
+   },
+   {
+    "name": "العب وتعلم السيارات والطائرات",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%B9%D8%A8-%D9%88%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA/id975002014?uo=4",
+    "same": true
+   },
+   {
+    "name": "مغامرات بوبو ,إلعب ،إمرح وتعلم",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A8%D9%88%D8%A8%D9%88-%D8%A5%D9%84%D8%B9%D8%A8-%D8%A5%D9%85%D8%B1%D8%AD-%D9%88%D8%AA%D8%B9%D9%84%D9%85/id723302863?uo=4",
+    "same": true
+   },
+   {
+    "name": "abbah.com",
+    "what": "abbah.com",
+    "url": "https://abbah.com/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
