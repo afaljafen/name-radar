@@ -1,0 +1,62 @@
+{
+ "ar": "جفنة",
+ "en": "JAFNAH",
+ "at": "2026-12-30T22:33:45.942Z",
+ "domains": [
+  {
+   "d": "jafnah.com",
+   "s": "taken"
+  },
+  {
+   "d": "jafnah.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "jafnah.com.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "jafnah.store",
+   "s": "free"
+  },
+  {
+   "d": "jafnah.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "jafnahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "jafnahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "jafnahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "جفنة | Jafnah",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D9%81%D9%86%D8%A9-jafnah/id6476884017?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
