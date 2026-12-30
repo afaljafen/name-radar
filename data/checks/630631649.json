@@ -1,0 +1,92 @@
+{
+ "ar": "ذرى",
+ "en": "DHARA",
+ "at": "2026-12-30T22:32:04.441Z",
+ "domains": [
+  {
+   "d": "dhara.com",
+   "s": "taken"
+  },
+  {
+   "d": "dhara.sa",
+   "s": "taken"
+  },
+  {
+   "d": "dhara.com.sa",
+   "s": "taken"
+  },
+  {
+   "d": "dhara.store",
+   "s": "taken"
+  },
+  {
+   "d": "dhara.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "dharamug.com",
+   "s": "free"
+  },
+  {
+   "d": "dharacup.com",
+   "s": "free"
+  },
+  {
+   "d": "dharasa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 2,
+  "near": 3,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Thra | ذرى",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/thra-%D8%B0%D8%B1%D9%89/id6822726586?uo=4",
+    "same": true
+   },
+   {
+    "name": "ذرى | THRA",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B0%D8%B1%D9%89-thra/id6816724573?uo=4",
+    "same": true
+   },
+   {
+    "name": "Sai Dhara NX",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/sai-dhara-nx/id1542350561?uo=4",
+    "same": true
+   },
+   {
+    "name": "Dhara Share",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/dhara-share/id6783991208?uo=4",
+    "same": true
+   },
+   {
+    "name": "Rajneesh Dhara",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/rajneesh-dhara/id6738623487?uo=4",
+    "same": true
+   },
+   {
+    "name": "Kavya Dhara Hindi",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/kavya-dhara-hindi/id1448199694?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
