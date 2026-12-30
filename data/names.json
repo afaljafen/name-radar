@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-30T11:02:33.081Z",
+ "updated": "2026-12-30T12:08:05.798Z",
  "items": [
+  {
+   "ar": "طوية",
+   "en": "TAWIYA",
+   "theme": "حفظ الماء",
+   "meaning": "البئر المبنية بالحجارة والمطوية بإتقان.",
+   "why": "يرمز للعمق والمتانة في التصميم وبراعة الصنع اليدوي.",
+   "risk": "كلمة قديمة قد لا يعرف جيل الشباب معناها المباشر.",
+   "slogan": "عميقة مثل قهوتك",
+   "art": "A top-down circular perspective of a stone-lined well, rendered in heavy bronze. The stones are arranged in a concentric pattern, with a dark hollow center suggesting depth, surrounded by a ring of traditional decorative carvings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50,15 C 70,15 85,30 85,50 C 85,70 70,85 50,85 C 30,85 15,70 15,50 C 15,30 30,15 50,15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50,30 C 60,30 70,40 70,50 C 70,60 60,70 50,70 C 40,70 30,60 30,50 C 30,40 40,30 50,30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50,15 V 30 C 40,30 30,40 30,50 C 30,60 40,70 50,70 V 85 C 30,85 15,70 15,50 C 15,30 30,15 50,15 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 40,20 C 45,18 55,18 60,20"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T12:08:05.798Z"
+  },
+  {
+   "ar": "قدوع",
+   "en": "QADOO",
+   "theme": "تراث القهوة",
+   "meaning": "التمر والمأكولات الخفيفة التي تقدم إكرامًا مع القهوة السعودية.",
+   "why": "يرتبط مباشرة بالعادة السعودية اليومية لشرب القهوة برفقة التمر.",
+   "risk": "كلمة شعبية محددة بلهجة المنطقة وقد تحتاج لشرح للمستهلك الخارجي.",
+   "slogan": "قدوعك وقهوتك بمكان واحد.",
+   "art": "An embossed bronze medal featuring a stylized palm date fruit paired with a sleek coffee cup contour captured straight-on with step-pyramid Najdi accents.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 75 15 82 35 80 60 C 78 80 62 88 50 88 C 38 88 22 80 20 60 C 18 35 25 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 75 15 82 35 80 60 C 78 80 62 88 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 35 L 55 35 L 50 45 Z M 45 55 L 55 55 L 50 65 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 30 C 22 45 25 65 36 76 C 28 64 25 48 31 34 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T12:08:05.798Z"
+  },
+  {
+   "ar": "محض",
+   "en": "MAHDH",
+   "theme": "ذوق",
+   "meaning": "الشيء الخالص الصافي الذي لم يختلط بغيره.",
+   "why": "يناسب القهوة المختصة والباحثين عن النكهة الأصلية الصافية دون إضافات.",
+   "risk": "النطق قد يبدو ثقيلاً بسبب حرف الضاد لمن لا يتقن العربية.",
+   "slogan": "صافي مثل نيتك.",
+   "art": "A solitary, perfectly symmetrical drop of liquid in polished bronze, captured at the moment of impact. The drop features a deep recessed line representing a desert dune silhouette within its body for a premium heritage feel.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,10 C30,40 20,60 20,75 C20,90 33,98 50,98 C67,98 80,90 80,75 C80,60 70,40 50,10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M70,75 C70,85 60,92 50,92 C40,92 30,85 30,75 C30,65 50,30 50,30 C50,30 70,65 70,75 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,70 C40,80 60,80 70,70"
+    },
+    {
+     "role": "light",
+     "d": "M45,25 C35,45 30,60 30,70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T12:08:05.798Z"
+  },
+  {
+   "ar": "مدي",
+   "en": "MADI",
+   "theme": "حفظ الماء",
+   "meaning": "حوض منحوت من الحجر يجمع فيه الماء ليشرب منه الناس.",
+   "why": "يعبر عن الصلابة والمتانة (ستانلس ستيل) وقدرة الحفظ العالية للماء والقهوة.",
+   "risk": "كلمة قديمة قد لا تعرفها الأجيال الشابة جداً.",
+   "slogan": "ذخرك في كُل مشوار.",
+   "art": "An ancient rectangular stone basin viewed from a side angle, crafted in thick embossed bronze. The side of the basin is decorated with a row of small engraved triangles, signifying traditional Najdi architecture.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M15,40 H85 L80,85 H20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M20,75 H80 L78,82 H22 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,50 L40,60 L50,50 L60,60 L70,50"
+    },
+    {
+     "role": "light",
+     "d": "M15,40 H85 V45 H15 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T12:08:05.798Z"
+  },
+  {
+   "ar": "سعف",
+   "en": "SAAF",
+   "theme": "تراث القهوة",
+   "meaning": "ورق النخيل الذي يُستخدم في صناعة أدوات تقديم القهوة التراثية.",
+   "why": "يرتبط في الذاكرة السعودية بالضيافة القديمة وحصيرة القهوة (الخسف).",
+   "risk": "اسم بسيط جداً قد يفتقر للغموض التسويقي.",
+   "slogan": "أصل الضيافة في يدك.",
+   "art": "A stylized single palm frond in embossed bronze, showing a strong central rib with leaves fanning out. The entire element is angled diagonally to suggest growth and movement within a circular frame.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,95 C50,95 15,70 15,30 C50,50 85,30 85,70 C85,30 50,95 50,95 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50,95 V40"
+    },
+    {
+     "role": "dark",
+     "d": "M50,95 C50,95 25,75 25,50 C35,55 45,65 50,85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M55,80 C65,70 75,55 75,45"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T12:08:05.798Z"
+  },
   {
    "ar": "مثعب",
    "en": "MITHAB",
