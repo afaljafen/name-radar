@@ -1,0 +1,80 @@
+{
+ "ar": "قراح",
+ "en": "QARAH",
+ "at": "2026-12-30T22:34:19.224Z",
+ "domains": [
+  {
+   "d": "qarah.com",
+   "s": "taken"
+  },
+  {
+   "d": "qarah.sa",
+   "s": "free"
+  },
+  {
+   "d": "qarah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "qarah.store",
+   "s": "free"
+  },
+  {
+   "d": "qarah.shop",
+   "s": "free"
+  },
+  {
+   "d": "qarahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "qarahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "qarahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 2,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Qarah قراح",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/qarah-%D9%82%D8%B1%D8%A7%D8%AD/id6749554152?uo=4",
+    "same": true
+   },
+   {
+    "name": "Qarah Provider مزود خدمة قراح",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/qarah-provider-%D9%85%D8%B2%D9%88%D8%AF-%D8%AE%D8%AF%D9%85%D8%A9-%D9%82%D8%B1%D8%A7%D8%AD/id6749553815?uo=4",
+    "same": true
+   },
+   {
+    "name": "Qarah",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/qarah",
+    "same": true
+   },
+   {
+    "name": "قرع | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://qarah.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
