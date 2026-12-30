@@ -1,0 +1,80 @@
+{
+ "ar": "صهد",
+ "en": "SAHD",
+ "at": "2026-12-30T22:33:22.609Z",
+ "domains": [
+  {
+   "d": "sahd.com",
+   "s": "taken"
+  },
+  {
+   "d": "sahd.sa",
+   "s": "taken"
+  },
+  {
+   "d": "sahd.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "sahd.store",
+   "s": "free"
+  },
+  {
+   "d": "sahd.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "sahdmug.com",
+   "s": "free"
+  },
+  {
+   "d": "sahdcup.com",
+   "s": "free"
+  },
+  {
+   "d": "sahdsa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 0,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "sahd.com",
+    "what": "sahd.com",
+    "url": "https://sahd.com/",
+    "same": false
+   },
+   {
+    "name": "SAHD | سَهد",
+    "what": "sahd.sa",
+    "url": "https://sahd.sa/",
+    "same": false
+   },
+   {
+    "name": "شاهد",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/sahd",
+    "same": false
+   },
+   {
+    "name": "Sahd | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://sahd.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
