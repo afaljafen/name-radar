@@ -1,6 +1,358 @@
 {
- "updated": "2026-12-29T21:03:07.454Z",
+ "updated": "2026-12-30T09:12:37.092Z",
  "items": [
+  {
+   "ar": "شميم",
+   "en": "SHAMEEM",
+   "theme": "ذوق",
+   "meaning": "الرائحة العطرة الزاكية التي تطيب بها النفس عند استنشاقها.",
+   "why": "تركز على عبق البن والهيل الفواح فور فتح غطاء المق الحراري.",
+   "risk": "قد يراها البعض قريبة من أسماء العطور أكثر من أواني القهوة.",
+   "slogan": "نكهة تفوح وتبقى.",
+   "art": "An embossed bronze emblem depicting a traditional wide coffee cup viewed from a front angle. Three stylized steam curls rise gracefully above the rim, complemented by authentic Najdi geometric carvings along the lower base.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 45 C 20 85 80 85 80 45 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 45 C 50 85 80 85 80 45 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 40 C 30 30 40 20 35 12"
+    },
+    {
+     "role": "line",
+     "d": "M 50 40 C 45 30 55 20 50 12"
+    },
+    {
+     "role": "line",
+     "d": "M 65 40 C 60 30 70 20 65 12"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 60 L 50 50 L 55 60 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 48 C 35 44 45 44 50 48 C 45 46 35 46 25 48 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "دكة",
+   "en": "DAKKAH",
+   "theme": "تراث القهوة",
+   "meaning": "المجلس التراثي المرتفع المخصص للتجمع وشرب القهوة السعودية.",
+   "why": "تجسد روح المشاركة والجمعات الدافئة مع مق القهوة اليومي.",
+   "risk": "كلمة متداولة بكثرة للمقاهي والأماكن العامة مما يقلل الحصرية.",
+   "slogan": "جلسة كيف ما تنتهي.",
+   "art": "An embossed bronze emblem featuring a traditional Saudi clay bench with a thermal mug placed on top, viewed at a front angle. The bench wall displays classic triangular Najdi ventilation cutouts.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 15 60 L 85 60 L 85 72 L 75 72 L 75 88 L 63 88 L 63 72 L 37 72 L 37 88 L 25 88 L 25 72 L 15 72 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 60 L 85 60 L 85 72 L 75 72 L 75 88 L 63 88 L 63 72 L 50 72 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 42 30 L 58 30 L 56 58 L 44 58 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 L 58 30 L 56 58 L 50 58 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 57 36 C 65 36 65 52 56 52"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 64 L 35 68 L 40 64 L 45 68 L 50 64 L 55 68 L 60 64 L 65 68 L 70 64 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "ذوقة",
+   "en": "DHAWQA",
+   "theme": "ذوق",
+   "meaning": "المرة الواحدة من تذوق الشيء.",
+   "why": "اسم خفيف يوحي بأن كل ذوقة من هذا المق هي تجربة فريدة.",
+   "risk": "كلمة شائعة الاستخدام في اللهجة اليومية مما قد يقلل تميزها.",
+   "slogan": "تفرق من أول ذوقة.",
+   "art": "A circular bronze badge featuring a roasted coffee bean at the center. Two swirling lines representing aroma rise from the bean. A small crescent moon motif is subtly integrated into the outer circular frame of the emblem.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 90 C72 90 90 72 90 50 L50 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M35 50 C35 35 65 35 65 50 C65 65 35 65 35 50 M35 50 Q50 50 65 50"
+    },
+    {
+     "role": "light",
+     "d": "M30 30 C40 20 60 20 70 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "وسمة",
+   "en": "WASMA",
+   "theme": "تراث القهوة",
+   "meaning": "العلامة التي تترك أثراً، وكانت تستخدم لتمييز الممتلكات.",
+   "why": "يعطي المق قيمة كأنه قطعة شخصية مميزة تحمل بصمة صاحبها.",
+   "risk": "قد ترتبط في الأذهان بالوسم التقليدي (الكي) للحيوانات.",
+   "slogan": "بصمة فخر في يدك.",
+   "art": "A bold bronze seal featuring a geometric mark consisting of intersecting lines and dots. The background is textured like hammered metal, reminiscent of ancient Saudi copper work, emphasizing strength and a unique identity.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 20 H80 V80 H20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30 30 L70 70 M70 30 L30 70 M50 20 V80 M20 50 H80"
+    },
+    {
+     "role": "light",
+     "d": "M20 20 H80 V25 H20 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "غرفة",
+   "en": "GHARFAH",
+   "theme": "شرب",
+   "meaning": "الغرفة هي مقدار ما يُغرف باليد أو الإناء للشرب والارتواء.",
+   "why": "يعبر عن السعة الموزونة والمناسبة لمق القهوة (350 مل) التي تكفي لارتواء ممتع طوال اليوم.",
+   "risk": "قد يتبادر للذهن معنى غرفة النوم لدى بعض المستهلكين إذا لم يُربط بالشعار المعدني.",
+   "slogan": "غرفة وحدة وتكيف يومك.",
+   "art": "A centered embossed bronze medallion featuring a styled traditional metal ladle dipping into a coffee pot, three-quarters view, decorated with subtle Najdi geometric triangles along the rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 C 28 12 12 28 12 50 C 12 72 28 88 50 88 C 72 88 88 72 88 50 C 88 28 72 12 50 12 Z M 50 22 C 60 22 68 26 73 33 L 64 42 C 61 37 56 34 50 34 C 41 34 34 41 34 50 C 34 59 41 66 50 66 C 57 66 63 61 65 54 L 77 54 C 74 69 63 80 49 80 C 32 80 20 67 20 50 C 20 33 33 20 50 22 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 72 12 88 28 88 50 C 88 72 72 88 50 88 L 50 80 C 66 80 78 67 78 50 C 78 34 66 20 50 20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 28 L 54 36 L 46 36 Z M 28 50 L 36 46 L 36 54 Z M 50 72 L 46 64 L 54 64 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 32 C 31 24 40 20 50 20 C 52 20 54 20 56 21 L 54 25 C 53 25 51 25 50 25 C 42 25 34 29 29 36 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 45 42 L 68 42 L 68 48 L 45 48 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "سجبة",
+   "en": "SAJBA",
+   "theme": "شرب",
+   "meaning": "صبة الماء أو السائل دفعة واحدة بفيض وسهولة",
+   "why": "يحاكي انسيابية صب القهوة من المق الستيل وتدفقها السلس عند الشرب",
+   "risk": "قد يخلط البعض بينها وبين كلمة سجدة في النطق السريع",
+   "slogan": "سجبة تسد خاطرك",
+   "art": "A stylized traditional Dallah tilted at a forty-five degree angle, pouring a single thick drop into a small cup. The design uses bold bronze lines with a sharp triangular Najdi pattern on the pot's middle section.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 70 C30 85 70 85 70 70 V30 C70 15 30 15 30 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M70 30 V70 C70 85 50 85 50 70 V30 C50 15 70 15 70 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M20 40 Q10 40 10 60 Q10 80 20 80"
+    },
+    {
+     "role": "light",
+     "d": "M35 30 C35 25 45 25 45 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "قراح",
+   "en": "QARAH",
+   "theme": "شرب",
+   "meaning": "الماء العذب الصافي البارد الذي لا يخالطه كدر ويروي العطش.",
+   "why": "يناسب مق الستيل المقاوم للصدأ الذي يحفظ نقاء نكهة القهوة وبرودتها دون أي طعم معدني.",
+   "risk": "قد ينصرف الذهن مباشرة إلى الماء الصافي والينابيع أكثر من مشروب القهوة الداكنة.",
+   "slogan": "يصفى لك مع كل رشفة.",
+   "art": "An embossed bronze seal depicting clear water droplets cascading into a geometric chalice, detailed with Najdi diamond etchings, viewed in an elegant three-quarter perspective with metallic chisel textures.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 35 85 L 65 85 C 65 80 62 75 58 72 L 58 65 C 72 62 82 50 82 32 L 18 32 C 18 50 28 62 42 65 L 42 72 C 38 75 35 80 35 85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 32 L 82 32 C 82 50 72 62 58 65 L 58 72 C 62 75 65 80 65 85 L 50 85 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 12 C 50 12 60 22 60 26 C 60 31.5 55.5 36 50 36 C 44.5 36 40 31.5 40 26 C 40 22 50 12 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 50 12 60 22 60 26 C 60 31.5 55.5 36 50 36 L 50 12 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 42 L 56 49 L 50 56 L 44 49 Z M 35 44 L 40 49 L 35 54 L 30 49 Z M 65 44 L 70 49 L 65 54 L 60 49 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 34 C 20 48 29 58 42 62 L 40 60 C 29 56 22 46 22 34 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 48 16 C 45 20 42 24 43 27 C 44 28 45 28 45 26 C 45 23 48 18 48 16 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "حبكة",
+   "en": "HABKAH",
+   "theme": "ذوق",
+   "meaning": "إتقان صنع الشيء وتناسق مقاديره وخلطته بوزن ودقة تامة.",
+   "why": "يصف بدقة خلطة القهوة السعودية الموزونة بالهيل والزعفران، وحفظ المق لنكهتها دون تبدل.",
+   "risk": "كلمة شائعة في الاستخدام الدارج للتعبير عن الروايات أو الخطط وقد تبدو غير رسمية.",
+   "slogan": "قهوتك محبوكة على مزاجك.",
+   "art": "An embossed bronze roundel showcasing three overlapping whole cardamom pods over coffee beans, centered in symmetrical relief, complemented by delicate Najdi triangular border carvings and high-contrast specular highlights.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 C 64 28 68 55 58 76 C 54 84 46 84 42 76 C 32 55 36 28 50 12 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 42 42 C 30 42 16 56 16 70 C 16 80 25 86 34 82 C 45 78 48 62 48 50 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 58 42 C 70 42 84 56 84 70 C 84 80 75 86 66 82 C 55 78 52 62 52 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 50 12 55 26 55 45 C 55 62 58 76 58 76 C 54 84 46 84 50 76 C 52 65 50 35 50 12 Z M 66 82 C 75 86 84 80 84 70 C 84 62 76 52 68 46 C 72 58 72 72 66 82 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 20 L 50 68 M 44 32 C 42 45 42 58 46 68 M 56 32 C 58 45 58 58 54 68 M 45 88 L 50 82 L 55 88 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 48 16 C 40 28 36 48 39 65 C 38 64 36 48 44 26 C 46 22 47 18 48 16 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "جونة",
+   "en": "JAWNAH",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي مستدير مصون يُحفظ فيه الطيب والزاد والمتاع النفيس.",
+   "why": "يجسد وظيفة المق الحراري كوعاء محكم أمين يصون القهوة الثمينة أثناء التنقل والترحال.",
+   "risk": "لفظ تراثي فصيح قد يجهل معناه الدقيق فئات من الشباب والمشترين الجدد.",
+   "slogan": "حافظة سر قهوتك.",
+   "art": "An embossed bronze insignia depicting an ancient stitched leather vessel bound with cord and decorated with traditional desert geometric stamps, viewed in straight profile with weathered metallic patinas.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 42 14 L 58 14 L 58 24 C 74 28 86 42 86 60 C 86 78 70 90 50 90 C 30 90 14 78 14 60 C 14 42 26 28 42 24 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 24 C 68 25 86 40 86 60 C 86 78 70 90 50 90 L 50 24 Z M 50 14 L 58 14 L 58 24 L 50 24 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 46 C 10 35 15 22 30 18 L 42 22 M 80 46 C 90 35 85 22 70 18 L 58 22"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 28 L 50 86 M 46 36 L 54 40 M 54 36 L 46 40 M 46 52 L 54 56 M 54 52 L 46 56 M 46 68 L 54 72 M 54 68 L 46 72 M 28 56 L 33 50 L 38 56 L 33 62 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 44 16 L 44 23 C 32 26 22 37 18 52 C 16 42 24 30 40 24 L 40 16 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
+  {
+   "ar": "هيف",
+   "en": "HAYF",
+   "theme": "تراث القهوة",
+   "meaning": "الفنجال الأول الذي يرتشفه صباب القهوة أمام ضيوفه تأكيدًا لجودتها وسلامة صنعها.",
+   "why": "يرمز إلى الثقة المطلقة في الجودة والريادة في صب القهوة السعودية وفق تقاليد الضيافة.",
+   "risk": "قد يلتبس مع معنى الهيف المناخي المتعلق بالريح الحارة أو الجفاف لدى بعض المناطق.",
+   "slogan": "فنجالك الأول على أصوله.",
+   "art": "An embossed bronze badge depicting a traditional Saudi finjan viewed slightly from above, flanked by intricate Najdi zigzag incisions and a proud elevated rim bathed in warm metallic illumination.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 22 38 L 78 38 C 76 56 68 76 58 84 L 42 84 C 32 76 24 56 22 38 Z M 38 84 L 62 84 L 64 90 L 36 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 38 L 78 38 C 76 56 68 76 58 84 L 50 84 Z M 50 84 L 62 84 L 64 90 L 50 90 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 47 10 L 53 10 C 53 24 56 32 50 42 C 44 32 47 24 47 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 26 40 C 26 36 37 34 50 34 C 63 34 74 36 74 40 C 74 44 63 46 50 46 C 37 46 26 44 26 40 Z M 34 58 L 39 51 L 44 58 Z M 45 58 L 50 51 L 55 58 Z M 56 58 L 61 51 L 66 58 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 23 40 C 25 56 32 72 42 80 L 40 82 C 30 74 23 57 21 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 26 38 C 32 35 42 34 50 34 L 50 35 C 42 35 33 36 26 39 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-30T09:12:37.092Z"
+  },
   {
    "ar": "دغفة",
    "en": "DAGFAH",
