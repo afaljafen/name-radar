@@ -1,0 +1,55 @@
+{
+ "ar": "مثعب",
+ "en": "MITHAB",
+ "at": "2026-12-30T22:32:56.845Z",
+ "domains": [
+  {
+   "d": "mithab.com",
+   "s": "free"
+  },
+  {
+   "d": "mithab.sa",
+   "s": "free"
+  },
+  {
+   "d": "mithab.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "mithab.store",
+   "s": "free"
+  },
+  {
+   "d": "mithab.shop",
+   "s": "free"
+  },
+  {
+   "d": "mithabmug.com",
+   "s": "free"
+  },
+  {
+   "d": "mithabcup.com",
+   "s": "free"
+  },
+  {
+   "d": "mithabsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
