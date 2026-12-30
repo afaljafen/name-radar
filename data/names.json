@@ -1,6 +1,250 @@
 {
- "updated": "2026-12-30T17:06:31.453Z",
+ "updated": "2026-12-30T19:14:50.739Z",
  "items": [
+  {
+   "ar": "سحة",
+   "en": "SAHHA",
+   "theme": "شرب",
+   "meaning": "انصباب الماء وتدفقه بتتابع",
+   "why": "يحاكي صب القهوة السلس في المق دون انقطاع",
+   "risk": "قد يلتبس مع اسم الصحة البدنية",
+   "slogan": "سحّة هنيّة تروي الكيف",
+   "art": "A luxurious bronze embossed emblem featuring a stylized traditional bowl tilting to pour liquid. The design uses fluid curves to show movement, accented with a small Najdi triangle at the base for a heritage touch.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 40 C 20 70 80 70 80 40 C 80 20 20 20 20 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 65 C 80 65 80 40 80 40 C 80 30 50 30 50 65 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 80 40 C 95 60 70 90 50 90"
+    },
+    {
+     "role": "light",
+     "d": "M 30 35 C 40 30 60 30 70 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "زملة",
+   "en": "ZAMLA",
+   "theme": "حفظ الماء",
+   "meaning": "ما يحمله المسافر معه من أوعية ومتاع",
+   "why": "يناسب طبيعة المق كرفيق دائم في الحل والترحال",
+   "risk": "قد يفهم منه معنى الزمالة المهنية فقط",
+   "slogan": "زملة طريقك وين ما كنت",
+   "art": "A bronze medallion depicting a stylized leather travel bag with prominent stitching. The angle is a side profile emphasizing the durability and texture of the historical Saudi desert gear.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 30 H 75 V 80 C 75 90 25 90 25 80 V 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 60 30 V 85 C 60 88 75 85 75 80 V 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 10 C 20 10 20 30 25 30 M 60 10 C 80 10 80 30 75 30"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 45 H 65 M 35 55 H 65 M 35 65 H 65"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "سجوة",
+   "en": "SAJWA",
+   "theme": "حرارة وبرودة",
+   "meaning": "سكون الشيء وهدوؤه وطيب حرارته",
+   "why": "يوحي بالحفاظ على حرارة القهوة الهادئة والمثالية",
+   "risk": "نادر الاستخدام في الحديث اليومي",
+   "slogan": "سجوة جوك مع كل مدّة",
+   "art": "A circular bronze emblem showing a stylized flame and a cooling breeze intertwining. The curves are smooth and balanced, representing the perfect temperature control of the thermal mug.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 80 10 90 50 50 90 C 10 50 20 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 70 20 75 60 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 40 C 50 30 60 50 50 60"
+    },
+    {
+     "role": "light",
+     "d": "M 30 25 C 25 35 30 50 40 60"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "رهوة",
+   "en": "RAHWA",
+   "theme": "شرب",
+   "meaning": "المكان المرتفع الذي يجتمع فيه الماء الصافي",
+   "why": "يرمز للنقاء والسمو في تجربة الشرب",
+   "risk": "قد يرتبط في الأذهان بالمناطق الجبلية فقط",
+   "slogan": "رهوة تروي وتجلي الهم",
+   "art": "A bronze seal depicting a mountain plateau with a stylized water source at the peak. The design uses sharp, clean lines to convey height and clarity, with a classic Saudi desert aesthetic.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 80 L 50 20 L 90 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 90 80 H 60 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 40 C 50 35 55 40 50 45"
+    },
+    {
+     "role": "light",
+     "d": "M 25 70 L 50 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "ركنة",
+   "en": "RUKNA",
+   "theme": "تراث القهوة",
+   "meaning": "الزاوية الآمنة والرف الذي توضع عليه المعاميل",
+   "why": "تعطي شعور الاستقرار والارتباط بزاوية القهوة في المنزل",
+   "risk": "اسم بسيط جداً قد يبدو غير حصري",
+   "slogan": "ركنة هدوء في عالم صاخب",
+   "art": "A bronze corner-shaped badge featuring a decorative corbel used in ancient Saudi houses. The design is ornate with small circular indentations suggesting traditional wood or stone carving.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 20 V 80 H 80 V 60 H 40 V 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 70 60 H 80 V 80 H 30 V 70 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 30 C 35 30 35 35 30 35 Z M 30 45 C 35 45 35 50 30 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 25 V 75"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "نضرة",
+   "en": "NADRA",
+   "theme": "حرارة وبرودة",
+   "meaning": "النعومة والحسن والماء الذي يكسو الوجه بالبهجة",
+   "why": "تعكس الإحساس المنعش بالمشروبات الباردة في الصيف",
+   "risk": "قد تختلط مع كلمة ندرة (قلة الشيء)",
+   "slogan": "نضرة براد لقلب حي",
+   "art": "A bronze leaf-shaped emblem with a single prominent dew drop. The leaf has traditional geometric vein patterns, and the drop is embossed high to create a clear metallic glint.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 90 40 90 80 50 90 C 10 80 10 40 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 70 40 70 80 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 10 V 90"
+    },
+    {
+     "role": "light",
+     "d": "M 35 40 C 30 50 35 60 40 60 C 45 60 50 50 45 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "مسند",
+   "en": "MASNAD",
+   "theme": "تراث القهوة",
+   "meaning": "المَسْنَد هو اتكاءة المجلس العربي وأساس جلسات القهوة السعودية.",
+   "why": "يعطي انطباعًا بالراحة والاسترخاء أثناء تناول القهوة في المكتب أو السيارة.",
+   "risk": "قد يتبادر للذهن الأثاث أو الوسائد قبل أدوات القهوة.",
+   "slogan": "مسند يومك.. ورفيق قهوتك.",
+   "art": "A sophisticated embossed bronze emblem shaped as a traditional Saudi heritage cushion motif. Frontal flat view showing deep metallic relief, featuring intricate Najdi diamond-grid engravings carved into the polished bronze seal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 L 88 50 L 50 88 L 12 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 L 88 50 L 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 28 L 72 50 L 50 72 L 28 50 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 38 L 62 50 L 50 62 L 38 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 12 L 12 50 L 16 53 L 50 17 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
+  {
+   "ar": "شعلة",
+   "en": "SHULAH",
+   "theme": "حرارة وبرودة",
+   "meaning": "الجزء الملتهب من النار الذي يرمز للدفء والحرارة.",
+   "why": "يعبر بوضوح عن قدرة المق الفائقة على حفظ الحرارة لساعات طويلة.",
+   "risk": "اسم مستخدم في مجالات رياضية وثقافية كثيرة.",
+   "slogan": "خلك حامي مع الشعلة.",
+   "art": "A sophisticated bronze badge showcasing a vibrant flame with three distinct, layered petals to convey intense heat. A small, polished coffee bean is nestled at the base of the flame, symbolizing the energy within.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 90 C 80 90 80 50 50 10 C 20 50 20 90 50 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 90 C 70 90 70 60 50 30 C 30 60 30 90 50 90 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 30 C 55 40 45 40 50 30"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 70 C 55 70 55 80 50 80 C 45 80 45 70 50 70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-30T19:14:50.739Z"
+  },
   {
    "ar": "سجر",
    "en": "SAJR",
