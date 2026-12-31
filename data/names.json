@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-31T09:06:59.614Z",
+ "updated": "2026-12-31T10:12:26.740Z",
  "items": [
+  {
+   "ar": "وفضة",
+   "en": "WAFDAH",
+   "theme": "حفظ الماء",
+   "meaning": "الجراب الجلدي التراثي الفاخر الذي يحفظ الزاد والماء أثناء السفر.",
+   "why": "يربط بين المق الحراري الحديث وحافظة الماء التراثية التي رافقت ابن البادية.",
+   "risk": "كلمة تراثية عريقة قد تتطلب شرحاً لمعناها للجيل الشاب.",
+   "slogan": "زهابك معك، وين ما وطت قدمك.",
+   "art": "A solid bronze crest depicting a traditional leather water flask tied with braided cords, viewed at a front angle, featuring intricate Saudi Sadu weave patterns along its outer border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M35,20 H65 L75,40 L70,80 C70,85 30,85 30,80 L25,40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,20 H65 L75,40 L70,80 C70,85 50,85 50,80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40,50 L50,40 L60,50 L50,60 Z"
+    },
+    {
+     "role": "line",
+     "d": "M35,30 H65 M30,40 H70"
+    },
+    {
+     "role": "light",
+     "d": "M37,22 H45 L37,40 L40,78 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T10:12:26.740Z"
+  },
+  {
+   "ar": "زباد",
+   "en": "ZABAD",
+   "theme": "تراث القهوة",
+   "meaning": "الطيب النادر الفاخر الذي كان يُستخرج لتطييب القهوة السعودية.",
+   "why": "يمنح المق طابعاً فاخراً ومثالياً للإهداء كمنتج راقٍ ومميز.",
+   "risk": "قد يخلط البعض بينه وبين زبد البحر أو الزبدة إن لم يعرفوا معناه التراثي.",
+   "slogan": "قهوتك بزينها، وطيبك بزبادها.",
+   "art": "A luxurious bronze stamp portraying a polished heritage coffee pot emitting fragrant mist particles, depicted from a front perspective, decorated with royal Saudi rosette patterns around the rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M40,20 H60 L55,35 L65,50 L58,80 H42 L35,50 L45,35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,20 H60 L55,35 L65,50 L58,80 H50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45,55 H55 L50,70 Z"
+    },
+    {
+     "role": "line",
+     "d": "M38,35 C25,35 25,60 37,60 M60,25 C75,15 80,10 80,10"
+    },
+    {
+     "role": "light",
+     "d": "M42,22 H48 L44,35 L38,50 L43,78 H40 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T10:12:26.740Z"
+  },
+  {
+   "ar": "ثغر",
+   "en": "THAGHR",
+   "theme": "شرب",
+   "meaning": "مبسم الإناء وحافته الناعمة المصممة للشرب.",
+   "why": "يركز على ميزة التصميم المريح لحافة المق وسهولة الشرب منه مباشرة.",
+   "risk": "شائع في الشعر العربي بمعنى الفم أو الثغور مما قد يشتت الذهن.",
+   "slogan": "على ثغره، تكتمل الكيفة.",
+   "art": "A refined bronze emblem illustrating the smooth rim of a drinking vessel with fluid liquid ripples, angled in a top-three-quarters view, accented with fine Saudi geometric line engravings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M15,45 C15,30 85,30 85,45 C85,60 15,60 15,45 Z M25,48 L30,80 C30,85 70,85 70,80 L75,48 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,33 C70,33 85,38 85,45 C85,58 60,60 50,60 Z M50,48 L75,48 L70,80 C70,85 50,85 50,80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M25,43 C35,38 65,38 75,43 C65,48 35,48 25,43 Z"
+    },
+    {
+     "role": "light",
+     "d": "M18,43 C22,35 45,33 55,33 C38,33 22,38 18,43 Z M27,52 L31,78 H36 L31,52 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T10:12:26.740Z"
+  },
+  {
+   "ar": "قرى",
+   "en": "QIRA",
+   "theme": "تراث القهوة",
+   "meaning": "ما يقدمه المضيف لضيفه كعلامة على الكرم والترحيب والاحتفاء.",
+   "why": "يجعل المق خياراً مثالياً للهدايا التي تحمل طابع الحفاوة والتقدير السعودي.",
+   "risk": "قد يُنطق بشكل خاطئ كفعل القراءة لولا وجود التشكيل أو سياق العلامة.",
+   "slogan": "قِرَى الكرماء في كل مكان.",
+   "art": "A detailed bronze emblem showing a classic Saudi coffee cup being filled. A smooth, curved stream of coffee flows from an unseen Dallah, capturing a moment of traditional hospitality and generous welcome.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 65 H 70 L 65 95 H 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 65 H 70 L 65 95 H 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 85 10 C 60 10 40 30 50 60"
+    },
+    {
+     "role": "light",
+     "d": "M 32 67 H 68 V 70 H 32 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T10:12:26.740Z"
+  },
+  {
+   "ar": "غرب",
+   "en": "GHARB",
+   "theme": "حفظ الماء",
+   "meaning": "الدلو الجلدي التراثي العظيم المخرز المتين الذي يُسقى به الماء ويُحفظ.",
+   "why": "يمثل ذروة صلابة أوعية البادية في قهر العطش وحفظ السوائل، فيطابق مق الستيل العملي.",
+   "risk": "قد ينصرف الذهن لأول وهلة إلى الجهة الجغرافية بدلاً من الوعاء التراثي.",
+   "slogan": "وعاء ما يبوق بحفظ قهوتك",
+   "art": "A luxury embossed bronze emblem displaying a traditional nomadic leather water vessel with braided ropes and stitching, front-facing perspective, ornamented with authentic central Arabian stitched diamond patterns on polished metal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 18 H 60 V 28 L 78 44 C 84 56 84 76 72 84 C 62 90 38 90 28 84 C 16 76 16 56 22 44 L 40 28 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 18 H 60 V 28 L 78 44 C 84 56 84 76 72 84 C 62 90 50 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 42 L 56 50 L 50 58 L 44 50 Z M 50 62 L 56 70 L 50 78 L 44 70 Z M 34 52 L 39 58 L 34 64 L 29 58 Z M 66 52 L 71 58 L 66 64 L 61 58 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 34 22 C 22 22 18 34 22 44 M 66 22 C 78 22 82 34 78 44"
+    },
+    {
+     "role": "light",
+     "d": "M 41 20 L 24 44 C 18 56 18 70 26 80 C 21 70 21 56 26 46 L 42 28 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-31T10:12:26.740Z"
+  },
   {
    "ar": "شدو",
    "en": "SHADW",
