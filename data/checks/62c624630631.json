@@ -1,0 +1,55 @@
+{
+ "ar": "جؤذر",
+ "en": "JUTHAR",
+ "at": "2026-12-31T04:47:17.168Z",
+ "domains": [
+  {
+   "d": "juthar.com",
+   "s": "free"
+  },
+  {
+   "d": "juthar.sa",
+   "s": "free"
+  },
+  {
+   "d": "juthar.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "juthar.store",
+   "s": "free"
+  },
+  {
+   "d": "juthar.shop",
+   "s": "free"
+  },
+  {
+   "d": "jutharmug.com",
+   "s": "free"
+  },
+  {
+   "d": "jutharcup.com",
+   "s": "free"
+  },
+  {
+   "d": "jutharsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
