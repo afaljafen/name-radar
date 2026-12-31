@@ -1,0 +1,86 @@
+{
+ "ar": "مطارة",
+ "en": "MATARA",
+ "at": "2026-12-31T06:59:01.949Z",
+ "domains": [
+  {
+   "d": "matara.com",
+   "s": "taken"
+  },
+  {
+   "d": "matara.sa",
+   "s": "free"
+  },
+  {
+   "d": "matara.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "matara.store",
+   "s": "taken"
+  },
+  {
+   "d": "matara.shop",
+   "s": "free"
+  },
+  {
+   "d": "mataramug.com",
+   "s": "free"
+  },
+  {
+   "d": "mataracup.com",
+   "s": "free"
+  },
+  {
+   "d": "matarasa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "مكتبة المطار",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1/id1530319857?uo=4",
+    "same": true
+   },
+   {
+    "name": "Matara Su",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/matara-su/id6818604015?uo=4",
+    "same": true
+   },
+   {
+    "name": "Matara: Su, Kilo ve Antrenman",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/matara-su-kilo-ve-antrenman/id6823753526?uo=4",
+    "same": true
+   },
+   {
+    "name": "Automation Components | Pneumatics Components | Ma",
+    "what": "matara.com",
+    "url": "https://matara.com/",
+    "same": false
+   },
+   {
+    "name": "Elec light",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/matara",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
