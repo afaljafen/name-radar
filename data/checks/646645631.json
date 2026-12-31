@@ -1,0 +1,62 @@
+{
+ "ar": "نمر",
+ "en": "NIMR",
+ "at": "2026-12-31T04:42:55.535Z",
+ "domains": [
+  {
+   "d": "nimr.com",
+   "s": "taken"
+  },
+  {
+   "d": "nimr.sa",
+   "s": "free"
+  },
+  {
+   "d": "nimr.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "nimr.store",
+   "s": "free"
+  },
+  {
+   "d": "nimr.shop",
+   "s": "taken"
+  },
+  {
+   "d": "nimrmug.com",
+   "s": "free"
+  },
+  {
+   "d": "nimrcup.com",
+   "s": "free"
+  },
+  {
+   "d": "nimrsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 8,
+  "near": 7,
+  "dead": 5
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "نمر",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/nimr",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
