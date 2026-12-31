@@ -1,0 +1,55 @@
+{
+ "ar": "هيق",
+ "en": "HAIQ",
+ "at": "2026-12-31T04:50:13.387Z",
+ "domains": [
+  {
+   "d": "haiq.com",
+   "s": "taken"
+  },
+  {
+   "d": "haiq.sa",
+   "s": "free"
+  },
+  {
+   "d": "haiq.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "haiq.store",
+   "s": "taken"
+  },
+  {
+   "d": "haiq.shop",
+   "s": "taken"
+  },
+  {
+   "d": "haiqmug.com",
+   "s": "free"
+  },
+  {
+   "d": "haiqcup.com",
+   "s": "free"
+  },
+  {
+   "d": "haiqsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
