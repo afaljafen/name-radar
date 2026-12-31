@@ -1,0 +1,55 @@
+{
+ "ar": "هجرس",
+ "en": "HIJRIS",
+ "at": "2026-12-31T04:48:47.896Z",
+ "domains": [
+  {
+   "d": "hijris.com",
+   "s": "free"
+  },
+  {
+   "d": "hijris.sa",
+   "s": "free"
+  },
+  {
+   "d": "hijris.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "hijris.store",
+   "s": "free"
+  },
+  {
+   "d": "hijris.shop",
+   "s": "free"
+  },
+  {
+   "d": "hijrismug.com",
+   "s": "free"
+  },
+  {
+   "d": "hijriscup.com",
+   "s": "free"
+  },
+  {
+   "d": "hijrissa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
