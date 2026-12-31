@@ -1,0 +1,68 @@
+{
+ "ar": "الوعل",
+ "en": "ALWAEL",
+ "at": "2026-12-31T04:31:58.192Z",
+ "domains": [
+  {
+   "d": "alwael.com",
+   "s": "taken"
+  },
+  {
+   "d": "alwael.sa",
+   "s": "free"
+  },
+  {
+   "d": "alwael.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "alwael.store",
+   "s": "free"
+  },
+  {
+   "d": "alwael.shop",
+   "s": "free"
+  },
+  {
+   "d": "alwaelmug.com",
+   "s": "free"
+  },
+  {
+   "d": "alwaelcup.com",
+   "s": "free"
+  },
+  {
+   "d": "alwaelsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 4,
+  "near": 4,
+  "dead": 2
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "هدهد",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/alwael",
+    "same": false
+   },
+   {
+    "name": "الوعل | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://alwael.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
