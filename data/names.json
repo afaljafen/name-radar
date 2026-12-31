@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-31T16:17:42.659Z",
+ "updated": "2026-12-31T17:12:11.965Z",
  "items": [
+  {
+   "ar": "جراب",
+   "en": "JIRAB",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي تراثي يحفظ فيه المسافر زاده وماءه ومتاعه.",
+   "why": "تعكس المتانة والعزل العالي لحفظ القهوة والماء أثناء السفر والتنقل اليومي.",
+   "risk": "كلمة قد تبدو ذات طابع تراثي قديم جداً مقارنة بمظهر المق العصري.",
+   "slogan": "حافظ كيفك وين ما تسافر.",
+   "art": "An embossed bronze badge depicting a traditional leather pouch vessel with woven straps and geometric Bedouin stitches. Viewed from a three-quarters perspective, featuring polished metallic highlights and deeply etched shadow lines.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 20 L 60 20 L 65 35 L 75 55 C 80 75 65 88 50 88 C 35 88 20 75 25 55 L 35 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 60 20 L 65 35 L 75 55 C 80 75 65 88 50 88 L 50 20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 55 L 50 45 L 60 55 L 50 65 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 37 36 L 28 55 C 24 70 33 80 38 83 C 30 75 25 65 32 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 28 H 60 M 38 35 H 62"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T17:12:11.965Z"
+  },
   {
    "ar": "جمر",
    "en": "JAMR",
