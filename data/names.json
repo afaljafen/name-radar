@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-31T14:12:44.984Z",
+ "updated": "2026-12-31T15:13:31.575Z",
  "items": [
+  {
+   "ar": "ذرب",
+   "en": "THARAB",
+   "theme": "ذوق",
+   "meaning": "اللسان الفصيح أو الشيء الحاد المذاق والواضح.",
+   "why": "يناسب القهوة السعودية ذات المذاق الحاد والواضح (الذربة).",
+   "risk": "قد يُفهم في سياق آخر كحدة اللسان أو النقد.",
+   "slogan": "طعم يصحصح الراس.",
+   "art": "A sharp diamond-cut bronze star symbolizing clarity of taste. Each facet of the star is angled to catch light differently, with a deep-set Najdi triangle engraved in the center for a traditional touch.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,10 L60,40 L90,50 L60,60 L50,90 L40,60 L10,50 L40,40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,10 L60,40 L90,50 L50,50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M50,10 L40,40 L10,50 L50,50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M48,48 H52 V52 H48 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T15:13:31.575Z"
+  },
+  {
+   "ar": "هبوب",
+   "en": "HABOOB",
+   "theme": "حرارة وبرودة",
+   "meaning": "ثوران الريح أو نسمات الهواء الباردة التي تهب فجأة.",
+   "why": "يعكس قدرة المق على حفظ البرودة والانتعاش مثل هبوب النسمات.",
+   "risk": "قد يرتبط في بعض المناطق بالعواصف الغبارية فقط.",
+   "slogan": "براد يطير الهم.",
+   "art": "Bronze waves representing wind flow, sculpted in a fluid motion. The edges are sharp and polished, casting long shadows that suggest a cool and shaded sanctuary in the desert heat.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M10,50 C25,30 40,70 55,50 S85,30 95,50 V60 C80,40 65,80 55,60 S25,40 10,60 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M10,55 C25,45 40,75 55,55 S85,45 95,55 V60 C80,50 65,85 55,65 S25,50 10,65 Z"
+    },
+    {
+     "role": "light",
+     "d": "M15,48 C25,35 35,60 50,50"
+    },
+    {
+     "role": "line",
+     "d": "M10,70 H90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T15:13:31.575Z"
+  },
+  {
+   "ar": "كنف",
+   "en": "KANAF",
+   "theme": "حرارة وبرودة",
+   "meaning": "الستر والحفظ والجانب الذي يحميك ويحتويك.",
+   "why": "يؤكد على دور المق في احتواء الحرارة وحفظها داخل جدرانه المعزولة.",
+   "risk": "يعتبر اسماً رسمياً بعض الشيء وقد يفتقر للمرح التسويقي.",
+   "slogan": "في ذراها ما تبرد.",
+   "art": "A luxurious bronze emblem featuring a protective curved shell shielding a central point. The angle is top-down, showing deep shadows beneath the protective arc and a high-polish finish on the rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,80 C20,80 20,20 50,20 C80,20 80,80 50,80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M55,25 C75,25 75,75 55,75 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45,25 C25,25 25,75 45,75 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45,45 H55 V55 H45 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T15:13:31.575Z"
+  },
+  {
+   "ar": "مبرامة",
+   "en": "MABRAMA",
+   "theme": "تراث القهوة",
+   "meaning": "المبرامة أداة أصيلة من معاميل القهوة التقليدية تُبرم بها ليفة الدلة في مصبها لتصفية القهوة من الثفل.",
+   "why": "تعكس عراقة طقوس إعداد القهوة وتصفيتها ونقاوتها، مما يتطابق مع نقاوة القهوة داخل المق الستيل.",
+   "risk": "كلمة قديمة متخصصة جداً يعرفها كبار السن وعشاق المعاميل التراثية أكثر من جيل الشباب.",
+   "slogan": "صفاوة الكيف على أصولها",
+   "art": "A sculpted bronze emblem depicting the curved spout of a classic Saudi Dallah with authentic palm fiber filter detailing and embossed diamond heritage trims.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M44 14 H56 L54 30 H66 C74 30 80 38 78 50 L72 78 C70 86 62 90 50 90 C38 90 30 86 28 78 L22 50 C20 38 26 30 34 30 H46 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 30 H66 C74 30 80 38 78 50 L72 78 C70 86 62 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45 42 L50 36 L55 42 L50 48 Z M45 58 L50 52 L55 58 L50 64 Z M45 74 L50 68 L55 74 L50 80 Z"
+    },
+    {
+     "role": "line",
+     "d": "M66 36 C86 36 86 68 72 74 M34 36 C14 36 14 68 28 74"
+    },
+    {
+     "role": "light",
+     "d": "M30 34 C34 32 40 32 44 32 L30 76 C28 68 26 50 30 34 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2026-12-31T15:13:31.575Z"
+  },
   {
    "ar": "عاطر",
    "en": "AATER",
