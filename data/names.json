@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-31T17:12:11.965Z",
+ "updated": "2026-12-31T17:59:25.210Z",
  "items": [
+  {
+   "ar": "زلال",
+   "en": "ZULAL",
+   "theme": "شرب",
+   "meaning": "الشراب العذب الصافي السهل المنساب في الحلق.",
+   "why": "يعبر عن انسيابية شرب القهوة ونقاء طعمها داخل المق الستانلس الحراري.",
+   "risk": "قد يظن البعض أنه مخصص للماء الفاتر فقط وليس للقهوة الساخنة.",
+   "slogan": "يسرسح على قلبك مع كل رشفة.",
+   "art": "Embossed bronze seal featuring a sleek traditional ceramic cup silhouette with a smooth liquid drop flowing into it, framed by subtle triangular Najdi engravings, viewed from a front straight perspective.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 C 68 12 82 26 82 45 C 82 66 66 85 50 88 C 34 85 18 66 18 45 C 18 26 32 12 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 68 12 82 26 82 45 C 82 66 66 85 50 88 L 50 12 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 60 25 68 34 68 46 C 68 60 56 73 50 76 C 44 73 32 60 32 46 C 32 34 40 25 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 30 35 C 24 43 24 53 30 63 C 28 58 27 48 32 38 C 34 34 37 30 40 27 C 35 29 32 32 30 35 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T17:59:25.210Z"
+  },
+  {
+   "ar": "بهار",
+   "en": "BAHAR",
+   "theme": "تراث القهوة",
+   "meaning": "ما يُصلَح به طعم القهوة السعودية من هيل وعويدي وعفران.",
+   "why": "يمس روح القهوة السعودية الأصيلة وأدوات إعدادها التراثية.",
+   "risk": "قد يتخيل المستهلك بهارات طبخ الطعام إذا لم يُربط بالقهوة.",
+   "slogan": "قهوتك ببهارها.. حارة وكايفة.",
+   "art": "Embossed bronze seal featuring the crown finial of a traditional Saudi Dallah coffee pot topped with rising aroma lines, captured in a clean front-facing relief sculpture style.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 62 28 C 72 40 75 55 60 70 L 60 88 H 40 L 40 70 C 25 55 28 40 38 28 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 62 28 C 72 40 75 55 60 70 L 60 88 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 30 C 58 38 58 50 50 58 C 42 50 42 38 50 30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 42 24 L 48 14 L 46 26 Z M 43 74 H 47 V 84 H 43 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T17:59:25.210Z"
+  },
+  {
+   "ar": "سرب",
+   "en": "SARB",
+   "theme": "حفظ الماء",
+   "meaning": "جريان الماء وانسيابه في مجراه بسلاسة",
+   "why": "يدل على سلاسة الصب من المق وقوة إحكام الإغلاق التي تحفظ السائل",
+   "risk": "قد يلتبس مع معنى 'سرب الطيور' في الاستخدام الشائع",
+   "slogan": "خله معك وين ما تسري",
+   "art": "A bronze representation of a traditional water skin knot, stylized with sleek metallic lines and a single water drop hanging from it, symbolizing conservation and desert heritage.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C70 10 85 30 85 60 C85 85 70 95 50 95 C30 95 15 85 15 60 C15 30 30 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C65 15 75 40 75 60 C75 80 65 90 50 95 V10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45 20 H55 V25 H45 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30 40 C35 30 45 30 40 45 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T17:59:25.210Z"
+  },
+  {
+   "ar": "ولام",
+   "en": "WALAM",
+   "theme": "تراث القهوة",
+   "meaning": "تجهيز أدوات القهوة وإعدادها قبل البدء في صنعها",
+   "why": "اسم تراثي بلهجة أهل الوسطى والشمال يربط المق بجاهزية القهوة الدائمة",
+   "risk": "كلمة قديمة قد لا يفهمها الجيل الجديد بدون شرح",
+   "slogan": "قهوتك دايم والمة",
+   "art": "The iconic spout of a Saudi Dallah, rendered in a sharp bronze profile with intricate etching, focusing on the precision and the flow of the coffee pour.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 80 C20 60 40 30 80 20 L85 30 C50 40 40 70 40 85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M40 85 C40 75 50 45 80 25 L85 30 C50 40 40 70 40 85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30 65 C35 55 45 50 40 65 Z"
+    },
+    {
+     "role": "line",
+     "d": "M20 80 L15 85 L20 90 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T17:59:25.210Z"
+  },
   {
    "ar": "جراب",
    "en": "JIRAB",
