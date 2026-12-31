@@ -1,0 +1,62 @@
+{
+ "ar": "غرنوق",
+ "en": "GHARNUQ",
+ "at": "2026-12-31T04:48:58.164Z",
+ "domains": [
+  {
+   "d": "gharnuq.com",
+   "s": "taken"
+  },
+  {
+   "d": "gharnuq.sa",
+   "s": "free"
+  },
+  {
+   "d": "gharnuq.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "gharnuq.store",
+   "s": "free"
+  },
+  {
+   "d": "gharnuq.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "gharnuqmug.com",
+   "s": "free"
+  },
+  {
+   "d": "gharnuqcup.com",
+   "s": "free"
+  },
+  {
+   "d": "gharnuqsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "amber",
+  "found": [
+   {
+    "name": "Gharnuq Trading Contracting LLC | Construction Con",
+    "what": "gharnuq.com",
+    "url": "https://gharnuq.com/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
