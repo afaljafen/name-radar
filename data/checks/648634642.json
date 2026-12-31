@@ -1,0 +1,74 @@
+{
+ "ar": "وشق",
+ "en": "WASHAQ",
+ "at": "2026-12-31T04:47:38.290Z",
+ "domains": [
+  {
+   "d": "washaq.com",
+   "s": "taken"
+  },
+  {
+   "d": "washaq.sa",
+   "s": "taken"
+  },
+  {
+   "d": "washaq.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "washaq.store",
+   "s": "taken"
+  },
+  {
+   "d": "washaq.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "washaqmug.com",
+   "s": "free"
+  },
+  {
+   "d": "washaqcup.com",
+   "s": "taken"
+  },
+  {
+   "d": "washaqsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 4,
+  "near": 9,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "محمصة وشق",
+    "what": "washaq.sa",
+    "url": "https://washaq.sa/",
+    "same": true
+   },
+   {
+    "name": "washaq.store",
+    "what": "washaq.store",
+    "url": "https://washaq.store/",
+    "same": true
+   },
+   {
+    "name": "urblank",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/washaq",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
