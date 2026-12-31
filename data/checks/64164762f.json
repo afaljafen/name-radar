@@ -1,0 +1,92 @@
+{
+ "ar": "فهد",
+ "en": "FAHD",
+ "at": "2026-12-31T04:42:51.387Z",
+ "domains": [
+  {
+   "d": "fahd.com",
+   "s": "taken"
+  },
+  {
+   "d": "fahd.sa",
+   "s": "taken"
+  },
+  {
+   "d": "fahd.com.sa",
+   "s": "taken"
+  },
+  {
+   "d": "fahd.store",
+   "s": "free"
+  },
+  {
+   "d": "fahd.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "fahdmug.com",
+   "s": "free"
+  },
+  {
+   "d": "fahdcup.com",
+   "s": "free"
+  },
+  {
+   "d": "fahdsa.com",
+   "s": "taken"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 5,
+  "near": 15,
+  "dead": 5
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "فهد هوم",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%81%D9%87%D8%AF-%D9%87%D9%88%D9%85/id6477348994?uo=4",
+    "same": true
+   },
+   {
+    "name": "King Fahd Spe.Hosp.Buraydah",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/king-fahd-spe-hosp-buraydah/id1500763603?uo=4",
+    "same": true
+   },
+   {
+    "name": "FAHD AL SHIMAL",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/fahd-al-shimal/id6819228241?uo=4",
+    "same": true
+   },
+   {
+    "name": "منصةالدكتور فهد الخضيرى الصحية",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%85%D9%86%D8%B5%D8%A9%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/id6738321686?uo=4",
+    "same": true
+   },
+   {
+    "name": "Fahd Al-boloshi Group",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/fahd-al-boloshi-group/id6705134166?uo=4",
+    "same": true
+   },
+   {
+    "name": "جزء تبارك بدون نت للقارىء ادريس ابكر إهداء من فهد ",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B2%D8%A1-%D8%AA%D8%A8%D8%A7%D8%B1%D9%83-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%D8%AA-%D9%84%D9%84%D9%82%D8%A7%D8%B1%D9%89%D8%A1-%D8%A7%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A7%D8%A8%D9%83%D8%B1-%D8%A5%D9%87%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-%D9%81%D9%87%D8%AF-%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A7%D9%86/id1053057536?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
