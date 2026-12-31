@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-31T11:10:14.822Z",
+ "updated": "2026-12-31T11:58:30.863Z",
  "items": [
+  {
+   "ar": "صوان",
+   "en": "SIWAN",
+   "theme": "حفظ الماء",
+   "meaning": "الحافظ والوعاء المحكم الذي يصون ما داخله بحماية فائقة.",
+   "why": "يعكس العزل الحراري القوي والمتانة الفولاذية للمق لحفظ الحرارة.",
+   "risk": "قد يلتبس مع حجر الصوان الصلب في أذهان البعض.",
+   "slogan": "يصون كيفك ولا يتغير.",
+   "art": "A circular bronze coin emblem highlighting a stylized Bedouin leather water pouch with tied cords, framed by traditional Najdi triangular notch patterns along the border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C72 10 90 28 90 50 C90 65 79 78 66 84 C78 77 84 63 81 48 C76 32 61 18 44 14 C46 11 48 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M44 26 L56 26 L54 34 L66 46 C72 54 70 70 50 74 C30 70 28 54 34 46 L46 34 Z M46 22 H54 V26 H46 Z"
+    },
+    {
+     "role": "line",
+     "d": "M44 34 H56 M36 50 C44 54 56 54 64 50"
+    },
+    {
+     "role": "light",
+     "d": "M22 28 C30 18 42 14 52 14 C40 16 30 22 24 32 C22 30 22 29 22 28 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T11:58:30.863Z"
+  },
+  {
+   "ar": "ملقاط",
+   "en": "MILQAT",
+   "theme": "تراث القهوة",
+   "meaning": "الأداة النحاسية التراثية المستخدمة لترتيب الجمر وإعداد القهوة.",
+   "why": "يرتبط بطقوس إشعاد النار وتجهيز شبة الضو والقهوة في التراث.",
+   "risk": "اسم أداة حادة قاسية نوعاً ما قد لا يروق للبعض.",
+   "slogan": "يمسك حرارة كيفك صح.",
+   "art": "A refined bronze seal depicting ornate traditional brass coffee tongs gripping a small glowing ember, set against a backdrop of Najdi palm frond motifs.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C72 10 90 28 90 50 C90 65 79 78 66 84 C78 77 84 63 81 48 C76 32 61 18 44 14 C46 11 48 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M46 22 C46 18 54 18 54 22 L58 64 C62 66 62 72 56 74 L50 78 L44 74 C38 72 38 66 42 64 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50 22 L50 62 M44 42 H56"
+    },
+    {
+     "role": "light",
+     "d": "M22 28 C30 18 42 14 52 14 C40 16 30 22 24 32 C22 30 22 29 22 28 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T11:58:30.863Z"
+  },
+  {
+   "ar": "مشرب",
+   "en": "MASHRAB",
+   "theme": "شرب",
+   "meaning": "الإناء والموضع المخصص لشرب القهوة والماء العذب.",
+   "why": "اسم واضح مباشر يعكس الغرض الأساسي للمق بأسلوب فصيح وأنيق.",
+   "risk": "شائع الاستخدام في معاجم اللغة وقد يراه البعض تقليدياً.",
+   "slogan": "مشربك الفاخر كل يوم.",
+   "art": "A solid bronze relief badge illustrating a traditional Saudi metal drinking bowl seen from a three-quarter angle, decorated with engraved Najdi zigzag pattern lines.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C72 10 90 28 90 50 C90 65 79 78 66 84 C78 77 84 63 81 48 C76 32 61 18 44 14 C46 11 48 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M24 36 C24 32 30 30 50 30 C70 30 76 32 76 36 C76 56 64 74 50 74 C36 74 24 56 24 36 Z"
+    },
+    {
+     "role": "line",
+     "d": "M24 36 C34 40 66 40 76 36 M30 48 C40 54 60 54 70 48"
+    },
+    {
+     "role": "light",
+     "d": "M22 28 C30 18 42 14 52 14 C40 16 30 22 24 32 C22 30 22 29 22 28 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T11:58:30.863Z"
+  },
+  {
+   "ar": "مورد",
+   "en": "MAWRID",
+   "theme": "حفظ الماء",
+   "meaning": "المورد هو البئر أو مكان ورود الإبل والناس للشرب والارتواء.",
+   "why": "يوحي بالاستدامة والوفرة، فالمق هو موردك الخاص للقهوة والماء طوال ساعات العمل أو السفر.",
+   "risk": "قد يرتبط بالماء أكثر من ارتباطه بالقهوة الساخنة.",
+   "slogan": "موردك وين ما كنت.",
+   "art": "A bronze relief showing a traditional desert well head with a crossbar and a hanging rope. The well is constructed from textured stone blocks, symbolizing strength and the preservation of precious fluids.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 60H80V90H20ZM30 60V30C30 10 70 10 70 30V60"
+    },
+    {
+     "role": "dark",
+     "d": "M50 60H80V90H50ZM60 60V30C60 15 70 15 70 30V60"
+    },
+    {
+     "role": "cut",
+     "d": "M35 70H65M35 80H65"
+    },
+    {
+     "role": "line",
+     "d": "M50 20V50"
+    },
+    {
+     "role": "light",
+     "d": "M35 35V55"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T11:58:30.863Z"
+  },
+  {
+   "ar": "غضار",
+   "en": "GHADHAR",
+   "theme": "تراث القهوة",
+   "meaning": "نوع قديم من الأواني المعدنية المطلية التي كانت تستخدم للشرب في البيوت السعودية.",
+   "why": "اسم يحمل حنيناً للماضي ويؤكد على جودة المعدن (الستيل) الذي صنع منه المق بلمسة عصرية.",
+   "risk": "ارتباطه في الأذهان بالنقوش التقليدية الملونة (الأبيض والأزرق).",
+   "slogan": "بياض وجه وطعم أول.",
+   "art": "A bronze emblem of a wide, deep traditional bowl with a distinct curved base and a thick rim. A series of small triangular Najdi patterns are engraved along the upper middle section of the bowl.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M15 30H85C80 85 20 85 15 30Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 30H85C80 85 50 85Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30 45L35 35L40 45L45 35L50 45L55 35L60 45L65 35L70 45"
+    },
+    {
+     "role": "light",
+     "d": "M25 35H45"
+    },
+    {
+     "role": "line",
+     "d": "M15 30H85"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T11:58:30.863Z"
+  },
   {
    "ar": "ذوب",
    "en": "DHOWB",
