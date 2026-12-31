@@ -1,0 +1,55 @@
+{
+ "ar": "أرقط",
+ "en": "ARQAT",
+ "at": "2026-12-31T04:42:49.153Z",
+ "domains": [
+  {
+   "d": "arqat.com",
+   "s": "taken"
+  },
+  {
+   "d": "arqat.sa",
+   "s": "free"
+  },
+  {
+   "d": "arqat.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "arqat.store",
+   "s": "free"
+  },
+  {
+   "d": "arqat.shop",
+   "s": "free"
+  },
+  {
+   "d": "arqatmug.com",
+   "s": "free"
+  },
+  {
+   "d": "arqatcup.com",
+   "s": "free"
+  },
+  {
+   "d": "arqatsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
