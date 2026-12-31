@@ -1,0 +1,62 @@
+{
+ "ar": "كدري",
+ "en": "KUDRI",
+ "at": "2026-12-31T04:35:12.235Z",
+ "domains": [
+  {
+   "d": "kudri.com",
+   "s": "taken"
+  },
+  {
+   "d": "kudri.sa",
+   "s": "free"
+  },
+  {
+   "d": "kudri.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "kudri.store",
+   "s": "taken"
+  },
+  {
+   "d": "kudri.shop",
+   "s": "free"
+  },
+  {
+   "d": "kudrimug.com",
+   "s": "free"
+  },
+  {
+   "d": "kudricup.com",
+   "s": "free"
+  },
+  {
+   "d": "kudrisa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "amber",
+  "found": [
+   {
+    "name": "Kudri.com is for sale - Premium Domain",
+    "what": "kudri.com",
+    "url": "https://kudri.com/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
