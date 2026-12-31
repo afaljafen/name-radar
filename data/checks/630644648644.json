@@ -1,0 +1,55 @@
+{
+ "ar": "ذلول",
+ "en": "THALUL",
+ "at": "2026-12-31T04:36:44.100Z",
+ "domains": [
+  {
+   "d": "thalul.com",
+   "s": "free"
+  },
+  {
+   "d": "thalul.sa",
+   "s": "free"
+  },
+  {
+   "d": "thalul.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "thalul.store",
+   "s": "free"
+  },
+  {
+   "d": "thalul.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "thalulmug.com",
+   "s": "free"
+  },
+  {
+   "d": "thalulcup.com",
+   "s": "free"
+  },
+  {
+   "d": "thalulsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
