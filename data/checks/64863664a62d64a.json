@@ -1,0 +1,55 @@
+{
+ "ar": "وضيحي",
+ "en": "WUDAIHI",
+ "at": "2026-12-31T04:35:46.263Z",
+ "domains": [
+  {
+   "d": "wudaihi.com",
+   "s": "free"
+  },
+  {
+   "d": "wudaihi.sa",
+   "s": "free"
+  },
+  {
+   "d": "wudaihi.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "wudaihi.store",
+   "s": "free"
+  },
+  {
+   "d": "wudaihi.shop",
+   "s": "free"
+  },
+  {
+   "d": "wudaihimug.com",
+   "s": "free"
+  },
+  {
+   "d": "wudaihicup.com",
+   "s": "free"
+  },
+  {
+   "d": "wudaihisa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 2,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
