@@ -1,0 +1,55 @@
+{
+ "ar": "مرقط",
+ "en": "MURAQQAT",
+ "at": "2026-12-31T04:42:56.912Z",
+ "domains": [
+  {
+   "d": "muraqqat.com",
+   "s": "free"
+  },
+  {
+   "d": "muraqqat.sa",
+   "s": "free"
+  },
+  {
+   "d": "muraqqat.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "muraqqat.store",
+   "s": "free"
+  },
+  {
+   "d": "muraqqat.shop",
+   "s": "free"
+  },
+  {
+   "d": "muraqqatmug.com",
+   "s": "free"
+  },
+  {
+   "d": "muraqqatcup.com",
+   "s": "free"
+  },
+  {
+   "d": "muraqqatsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 12,
+  "dead": 1
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
