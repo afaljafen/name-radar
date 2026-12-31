@@ -1,0 +1,74 @@
+{
+ "ar": "شيهانة",
+ "en": "SHIHANA",
+ "at": "2026-12-31T04:49:57.076Z",
+ "domains": [
+  {
+   "d": "shihana.com",
+   "s": "taken"
+  },
+  {
+   "d": "shihana.sa",
+   "s": "taken"
+  },
+  {
+   "d": "shihana.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "shihana.store",
+   "s": "free"
+  },
+  {
+   "d": "shihana.shop",
+   "s": "free"
+  },
+  {
+   "d": "shihanamug.com",
+   "s": "free"
+  },
+  {
+   "d": "shihanacup.com",
+   "s": "free"
+  },
+  {
+   "d": "shihanasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 4,
+  "near": 2,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "عين شيهانه",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%B9%D9%8A%D9%86-%D8%B4%D9%8A%D9%87%D8%A7%D9%86%D9%87/id6502991648?uo=4",
+    "same": true
+   },
+   {
+    "name": "الشيهانه",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/shihana",
+    "same": true
+   },
+   {
+    "name": "مسلم حسن المالكي | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://shihana.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
