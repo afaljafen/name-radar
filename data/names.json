@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-31T11:58:30.863Z",
+ "updated": "2026-12-31T13:17:12.400Z",
  "items": [
+  {
+   "ar": "ميز",
+   "en": "MAYZ",
+   "theme": "ذوق",
+   "meaning": "تفضيل الشيء وعزله لجودته عن غيره.",
+   "why": "يوحي بأن مستخدم هذا المق يمتلك ذوقاً رفيعاً ومتميزاً في القهوة.",
+   "risk": "كلمة قصيرة جداً قد لا تبرز كعلامة تجارية قوية.",
+   "slogan": "ذوقك غير.",
+   "art": "A stylized coffee bean rendered in polished bronze with a deep central groove. The bean is framed by a series of repeating triangular patterns common in Najdi architecture, emphasizing the premium and distinguished quality of the blend.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20 C70 20 85 35 85 50 C85 65 70 80 50 80 C30 80 15 65 15 50 C15 35 30 20 50 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 25 C45 35 55 65 50 75 C55 65 45 35 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30 40 C35 35 45 35 50 40"
+    },
+    {
+     "role": "cut",
+     "d": "M20 50 L25 45 L30 50 Z M70 50 L75 45 L80 50 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T13:17:12.400Z"
+  },
+  {
+   "ar": "خرز",
+   "en": "KHIRZ",
+   "theme": "حفظ الماء",
+   "meaning": "خياطة جلود القرب والأوعية بإتقان لمنع التسريب.",
+   "why": "يرمز لمتانة المق الستيل وقدرته العالية على حبس الحرارة والبرودة.",
+   "risk": "مرتبط بالصناعات الجلدية القديمة وقد يبدو خشناً للبعض.",
+   "slogan": "جودة الأولين.",
+   "art": "A traditional leather water skin shown in a three-quarter view. The focus is on the prominent bronze stitching along the edges and the wooden nozzle, showcasing the craftsmanship of ancient Bedouin desert survival tools.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 40 C30 20 70 20 70 40 L75 80 C75 90 25 90 25 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M65 40 L70 80 C70 85 30 85 30 80 Z"
+    },
+    {
+     "role": "line",
+     "d": "M35 45 L35 55 M45 45 L45 55 M55 45 L55 55 M65 45 L65 55"
+    },
+    {
+     "role": "light",
+     "d": "M40 30 C50 28 60 28 70 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T13:17:12.400Z"
+  },
   {
    "ar": "صوان",
    "en": "SIWAN",
