@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-31T17:59:25.210Z",
+ "updated": "2026-12-31T21:58:20.077Z",
  "items": [
+  {
+   "ar": "ثبين",
+   "en": "THABEEN",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء أو ما يحمله المرء في ثوبه لحفظ أشيائه.",
+   "why": "يعبر عن احتواء الكوب للقهوة وحفظها كأنها كنز ثمين.",
+   "risk": "كلمة تراثية نادرة قد لا يعرفها الجيل الجديد.",
+   "slogan": "ثبينك يحفظ أغلى ما عندك",
+   "art": "A bronze representation of a gathered leather pouch with a braided cord at the neck. The emblem shows detailed leather grain textures and a shadow depth that suggests volume.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 40 C 20 20 80 20 80 40 L 75 80 C 70 90 30 90 25 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 40 L 80 40 L 75 80 L 50 85 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 45 C 30 40 70 40 80 45"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
+  {
+   "ar": "عولة",
+   "en": "AWLA",
+   "theme": "تراث القهوة",
+   "meaning": "مجموعة أدوات القهوة التي يحملها المسافر معه.",
+   "why": "اسم مثالي لمنتج يُباع كهدية متكاملة للاستخدام اليومي.",
+   "risk": "قد تلتبس مع معنى (العالة) أو الثقل في نطق البعض.",
+   "slogan": "عولة الكيف في كوبك",
+   "art": "A minimalist bronze silhouette of a Dallah handle and a small grinding stone, integrated into a shield shape. The surface is brushed bronze with sharp, clean edges.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 20 C 20 20 20 80 30 80 H 70 C 80 80 80 20 70 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 H 70 C 80 20 80 80 70 80 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 35 H 60 V 45 H 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
+  {
+   "ar": "بارح",
+   "en": "BARIH",
+   "theme": "حرارة وبرودة",
+   "meaning": "الريح الحارة التي تهب في فصل الصيف.",
+   "why": "يوحي بقدرة المق على عزل الحرارة الخارجية وحفظ البرودة.",
+   "risk": "يرتبط في بعض المناطق بالغبار والعواصف الرملية.",
+   "slogan": "يبرد عليك في عز البارح",
+   "art": "An emblem featuring a circular bronze frame containing stylized wind gusts represented by three horizontal S-curves, with a subtle sun symbol at the top left corner.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 25 40 C 35 30 45 50 55 40"
+    },
+    {
+     "role": "line",
+     "d": "M 35 60 C 45 50 55 70 65 60"
+    },
+    {
+     "role": "light",
+     "d": "M 20 20 C 25 15 35 15 40 20 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
+  {
+   "ar": "فهر",
+   "en": "FAHR",
+   "theme": "تراث القهوة",
+   "meaning": "حجر أملس يستخدم لسحق حبوب القهوة.",
+   "why": "يوحي بالصلابة (ستانلس ستيل) والأصالة في تحضير القهوة.",
+   "risk": "اسم تقني جدًا لممارسي إعداد القهوة التقليدية فقط.",
+   "slogan": "فهر القهوة في كفك",
+   "art": "A solid, polished bronze stone with a slightly irregular oval shape, resting on a flat surface, reflecting light to show its smooth, heavy texture.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 60 C 20 40 40 20 60 20 C 80 20 90 40 90 60 L 80 85 H 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 55 20 C 80 20 90 40 90 60 L 80 85 H 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 30 40 C 35 35 45 35 50 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
+  {
+   "ar": "طروة",
+   "en": "TARWA",
+   "theme": "ذوق",
+   "meaning": "الليونة والنداوة وكل ما هو طازج ومنعش.",
+   "why": "تناسب القهوة الباردة (Ice drip) والمشروبات المنعشة.",
+   "risk": "قد توحي بالضعف أو عدم الصلابة لمنتج مصنوع من الفولاذ.",
+   "slogan": "طروة الكيف في كل كوب",
+   "art": "A bronze leaf silhouette with a small dew drop on the tip, placed inside a square frame with Najdi zig-zag patterns on the borders.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 50 C 20 20 80 20 80 50 C 80 80 50 90 50 90 C 50 90 20 80 20 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 C 80 20 80 50 80 80 C 70 85 50 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 20 V 90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
+  {
+   "ar": "حبوة",
+   "en": "HABWA",
+   "theme": "تراث القهوة",
+   "meaning": "جلسة الاحتباء العربية التي ترتبط بمجالس القهوة.",
+   "why": "ترمز للاسترخاء والراحة أثناء شرب القهوة اليومية.",
+   "risk": "قد تُفهم بمعنى (الحبو) الخاص بالأطفال عند غير العارفين.",
+   "slogan": "حبوة وقهوة تعدل المزاج",
+   "art": "A bronze circular seal showing two crossed braided ropes, symbolizing the 'Habwa' strap used in traditional seating, with a textured metallic finish.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 45 L 70 55 M 30 55 L 70 45"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 72 10 90 28 90 50 L 50 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 25 C 30 20 40 20 45 25 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T21:58:20.077Z"
+  },
   {
    "ar": "زلال",
    "en": "ZULAL",
