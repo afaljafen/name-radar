@@ -1,0 +1,55 @@
+{
+ "ar": "خشف",
+ "en": "KHISHF",
+ "at": "2026-12-31T04:48:43.718Z",
+ "domains": [
+  {
+   "d": "khishf.com",
+   "s": "free"
+  },
+  {
+   "d": "khishf.sa",
+   "s": "free"
+  },
+  {
+   "d": "khishf.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "khishf.store",
+   "s": "free"
+  },
+  {
+   "d": "khishf.shop",
+   "s": "free"
+  },
+  {
+   "d": "khishfmug.com",
+   "s": "free"
+  },
+  {
+   "d": "khishfcup.com",
+   "s": "free"
+  },
+  {
+   "d": "khishfsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
