@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-31T21:58:20.077Z",
+ "updated": "2026-12-31T22:53:28.930Z",
  "items": [
+  {
+   "ar": "مرباع",
+   "en": "MIRBAA",
+   "theme": "تراث القهوة",
+   "meaning": "مكان المرباع والربيع واجتماع الأهالي حول القهوة.",
+   "why": "يعبر عن الكشتات والرحلات واستخدام المق في الأجواء الخارجية.",
+   "risk": "مرتبط أكثر بفصل الربيع والرحلات البرية.",
+   "slogan": "خويك في كل كشتة ومرباع.",
+   "art": "A bronze badge depicting a desert tent silhouette beside a coffee cup, angled perspective, detailed with traditional Saudi Sadu geometric border patterns along the edges.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 L 88 78 H 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 88 78 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 45 L 65 78 H 35 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 15 L 14 77 L 18 78 L 50 20 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T22:53:28.930Z"
+  },
+  {
+   "ar": "هطال",
+   "en": "HATTAL",
+   "theme": "شرب",
+   "meaning": "المطر المتتابع والسكب المستمر للخير والارتواء.",
+   "why": "يرمز لانسيابية الصب والشرب وسعة المق البالغة 350 مل.",
+   "risk": "قد يُفهم بالمعنى المناخي أكثر من الشرب.",
+   "slogan": "انسيابية صب تروي خاطرك.",
+   "art": "An embossed bronze shield displaying a drop merging into a flowing mug outline, front angle view, embellished with subtle Najdi carved line patterns on the outer frame.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 40 H 75 L 68 85 H 32 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 40 H 75 L 68 85 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 12 C 58 24 60 28 50 35 C 40 28 42 24 50 12 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 43 L 34 82 L 31 82 L 26 43 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T22:53:28.930Z"
+  },
+  {
+   "ar": "وبلة",
+   "en": "WABLA",
+   "theme": "شرب",
+   "meaning": "القطرة الواحدة الضخمة من المطر أو السيل",
+   "why": "يرمز لتدفق القهوة وانصبابها في المق كأنها غيث يروي الظمأ",
+   "risk": "قد يتشابه نطقها مع كلمة إنجليزية بمعنى الاهتزاز",
+   "slogan": "قهوتك.. من أول وبلة",
+   "art": "A luxury bronze seal depicting a single, heavy liquid drop. The drop is captured at a dynamic angle with a mirror-like reflective surface. Traditional Saudi etched patterns surround the base, highlighting a heritage of purity and flow.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,10 C30,45 20,65 20,82 C20,92 50,98 80,82 C80,65 70,45 50,10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,20 C35,45 30,65 30,82 C30,88 50,92 70,82 C70,65 65,45 50,20 Z"
+    },
+    {
+     "role": "light",
+     "d": "M35,65 C30,70 30,75 35,80 C38,75 38,70 35,65 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T22:53:28.930Z"
+  },
+  {
+   "ar": "مزية",
+   "en": "MAZIYA",
+   "theme": "ذوق",
+   "meaning": "الصفة التي ترفع من شأن الشيء وتميزه عن غيره",
+   "why": "يركز على جودة تصنيع المق الستيل وتفوقه في حفظ الطعم",
+   "risk": "معناها مجرد قليلاً وقد لا يربطها البعض بالقهوة فوراً",
+   "slogan": "خذ المزية.. وخل البقية",
+   "art": "A premium bronze relief logo centered on a polished coffee bean with a glowing star above it. The bean features a deep, curved fissure and fine diagonal hatchings, representing superior quality and the spirit of Saudi coffee.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,30 C25,30 25,85 50,85 C75,85 75,30 50,30 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M35,60 C50,50 50,70 65,60"
+    },
+    {
+     "role": "light",
+     "d": "M50,5 L55,15 L65,20 L55,25 L50,35 L45,25 L35,20 L45,15 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T22:53:28.930Z"
+  },
+  {
+   "ar": "منصب",
+   "en": "MANSAB",
+   "theme": "تراث القهوة",
+   "meaning": "القاعدة الحديدية ثلاثية الأرجل التي توضع فوق النار لحمل الدلة",
+   "why": "يدل على الثبات والاستقرار والارتباط الوثيق بجلسة القهوة",
+   "risk": "قد تنصرف الأذهان لمعنى المنصب الوظيفي",
+   "slogan": "ركّز مزاجك بالمنصب",
+   "art": "An elegant bronze badge featuring a three-legged traditional pot stand. The stand is rendered in high relief with a charred metallic texture, showcasing hand-forged iron aesthetics and a central void for a flickering flame symbol.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,20 L15,85 L85,85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50,35 L30,80 L70,80 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50,20 V45"
+    },
+    {
+     "role": "light",
+     "d": "M18,83 L25,75 M75,75 L82,83"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T22:53:28.930Z"
+  },
   {
    "ar": "ثبين",
    "en": "THABEEN",
