@@ -1,0 +1,68 @@
+{
+ "ar": "حبارى",
+ "en": "HUBARA",
+ "at": "2026-12-31T04:38:06.076Z",
+ "domains": [
+  {
+   "d": "hubara.com",
+   "s": "taken"
+  },
+  {
+   "d": "hubara.sa",
+   "s": "free"
+  },
+  {
+   "d": "hubara.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "hubara.store",
+   "s": "taken"
+  },
+  {
+   "d": "hubara.shop",
+   "s": "taken"
+  },
+  {
+   "d": "hubaramug.com",
+   "s": "free"
+  },
+  {
+   "d": "hubaracup.com",
+   "s": "free"
+  },
+  {
+   "d": "hubarasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 3,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Hubara Design: Luxury Clothing Brand Dubai | UAE",
+    "what": "hubara.com",
+    "url": "https://hubara.com/",
+    "same": false
+   },
+   {
+    "name": "HUBARA PERFUMES",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/hubara",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
