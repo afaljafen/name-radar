@@ -1,0 +1,62 @@
+{
+ "ar": "إدمي",
+ "en": "IDMI",
+ "at": "2026-12-31T04:36:58.867Z",
+ "domains": [
+  {
+   "d": "idmi.com",
+   "s": "taken"
+  },
+  {
+   "d": "idmi.sa",
+   "s": "free"
+  },
+  {
+   "d": "idmi.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "idmi.store",
+   "s": "free"
+  },
+  {
+   "d": "idmi.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "idmimug.com",
+   "s": "free"
+  },
+  {
+   "d": "idmicup.com",
+   "s": "free"
+  },
+  {
+   "d": "idmisa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "amber",
+  "found": [
+   {
+    "name": "DMi",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/idmi",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
