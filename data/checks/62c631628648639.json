@@ -1,0 +1,74 @@
+{
+ "ar": "جربوع",
+ "en": "JARBOA",
+ "at": "2026-12-31T04:37:49.325Z",
+ "domains": [
+  {
+   "d": "jarboa.com",
+   "s": "taken"
+  },
+  {
+   "d": "jarboa.sa",
+   "s": "free"
+  },
+  {
+   "d": "jarboa.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "jarboa.store",
+   "s": "free"
+  },
+  {
+   "d": "jarboa.shop",
+   "s": "free"
+  },
+  {
+   "d": "jarboamug.com",
+   "s": "free"
+  },
+  {
+   "d": "jarboacup.com",
+   "s": "free"
+  },
+  {
+   "d": "jarboasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 2,
+  "dead": 5
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "الجربوع | ألغاز ذكاء وسودوكو",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%AC%D8%B1%D8%A8%D9%88%D8%B9-%D8%A3%D9%84%D8%BA%D8%A7%D8%B2-%D8%B0%D9%83%D8%A7%D8%A1-%D9%88%D8%B3%D9%88%D8%AF%D9%88%D9%83%D9%88/id6800588104?uo=4",
+    "same": true
+   },
+   {
+    "name": "الجربوع للعسل البري",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%AC%D8%B1%D8%A8%D9%88%D8%B9-%D9%84%D9%84%D8%B9%D8%B3%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A/id1555590259?uo=4",
+    "same": true
+   },
+   {
+    "name": "جربوع طيّار",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D8%AC%D8%B1%D8%A8%D9%88%D8%B9-%D8%B7%D9%8A-%D8%A7%D8%B1/id6848369835?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
