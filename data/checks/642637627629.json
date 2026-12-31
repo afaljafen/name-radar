@@ -1,0 +1,68 @@
+{
+ "ar": "قطاة",
+ "en": "QATAH",
+ "at": "2026-12-31T04:35:24.927Z",
+ "domains": [
+  {
+   "d": "qatah.com",
+   "s": "taken"
+  },
+  {
+   "d": "qatah.sa",
+   "s": "taken"
+  },
+  {
+   "d": "qatah.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "qatah.store",
+   "s": "free"
+  },
+  {
+   "d": "qatah.shop",
+   "s": "free"
+  },
+  {
+   "d": "qatahmug.com",
+   "s": "free"
+  },
+  {
+   "d": "qatahcup.com",
+   "s": "free"
+  },
+  {
+   "d": "qatahsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "مؤسسة قطاع التجارية - Qatah Trading Establishment",
+    "what": "qatah.sa",
+    "url": "https://qatah.sa/",
+    "same": false
+   },
+   {
+    "name": "qatah",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/qatah",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
