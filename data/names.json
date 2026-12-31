@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-30T23:57:01.694Z",
+ "updated": "2026-12-31T01:16:44.183Z",
  "items": [
+  {
+   "ar": "زكن",
+   "en": "ZAKAN",
+   "theme": "ذوق",
+   "meaning": "شدة الفطنة والقدرة على تمييز جودة الشيء من رائحته.",
+   "why": "يعبر عن ذوق مستخدم القهوة السعودي الذي يعرف جودة المحصول وحمسته.",
+   "risk": "كلمة فصحى قديمة نادرة الاستخدام في الحديث اليومي.",
+   "slogan": "خلك زَكَن.. واعرف وش تشرب.",
+   "art": "A luxurious bronze circular emblem showcasing three elegant steam wisps rising in a curved motion. Each wisp is detailed with fine lines resembling traditional silk embroidery, positioned above a solid horizontal base that suggests a resting vessel.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 80 H80 V85 H20 Z M40 70 C35 60 45 50 40 40 S45 20 40 10"
+    },
+    {
+     "role": "line",
+     "d": "M50 70 C45 60 55 50 50 40 S55 20 50 10"
+    },
+    {
+     "role": "line",
+     "d": "M60 70 C55 60 65 50 60 40 S65 20 60 10"
+    },
+    {
+     "role": "light",
+     "d": "M41 35 C43 35 43 45 41 45 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T01:16:44.183Z"
+  },
+  {
+   "ar": "وكاف",
+   "en": "WIKAF",
+   "theme": "حفظ الماء",
+   "meaning": "الغطاء أو القاعدة الجلدية التي تحمي الإناء من الأرض.",
+   "why": "مثالي لمق حراري وظيفته الأساسية الحفظ والحماية بجودة عالية.",
+   "risk": "قد يخلط البعض بينه وبين كلمة وكلاء.",
+   "slogan": "وِكاف.. يحفظ لك الكيف.",
+   "art": "A solid bronze seal representing a thick leather base with visible stitching details. The perspective is top-down, showing a heavy circular rim with recurring triangular Saudi motifs etched into the metal surface to signify heritage and durability.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 S72 90 50 90 S10 72 10 50 S28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 20 C66 20 80 34 80 50 S66 80 50 80 V20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45 15 L50 25 L55 15 Z M15 45 L25 50 L15 55 Z M85 45 L75 50 L85 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30 30 C35 25 45 25 50 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T01:16:44.183Z"
+  },
+  {
+   "ar": "خلال",
+   "en": "KHILAL",
+   "theme": "تراث القهوة",
+   "meaning": "العود أو الدبوس الخشبي الذي يُغلق به وعاء العزبة والمتاع.",
+   "why": "يرمز للإحكام والخصوصية المرتبطة بمعدات القهوة الشخصية.",
+   "risk": "كلمة تستخدم أيضاً لخلال الأسنان مما قد يسبب لبساً بسيطاً.",
+   "slogan": "خِلال.. رفيقك في شدك وترحالك.",
+   "art": "A bronze relief depicting a long, tapered traditional pin placed diagonally across a textured surface. The pin head is shaped like an acorn, featuring cross-hatched engravings that mirror the patterns found on historic Saudi wooden doors.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M15 85 L85 15 L90 20 L20 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M15 85 L50 50 L55 55 L20 90 Z"
+    },
+    {
+     "role": "light",
+     "d": "M75 25 L85 15 L90 20 L80 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M70 10 L90 30 M75 5 L95 25"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T01:16:44.183Z"
+  },
+  {
+   "ar": "ضرم",
+   "en": "DHARAM",
+   "theme": "حرارة وبرودة",
+   "meaning": "اشتعال النار وقوتها في بداية الحطب.",
+   "why": "يعبر عن حرارة القهوة واستمراريتها في المق الحراري.",
+   "risk": "قد يعطي انطباعاً بالقسوة أو القوة الزائدة لمنتج ناعم.",
+   "slogan": "ضَرَم.. قهوتك دايم حارّة.",
+   "art": "A striking bronze logo of a stylized flame rising from three charcoal pieces. The flames are tiered with sharp edges and polished surfaces, creating a play of light that mimics the intense glow of a desert campfire.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C60 30 75 40 75 70 C75 85 60 95 50 95 S25 85 25 70 C25 40 40 30 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C55 30 65 40 65 70 C65 85 55 95 50 95 V10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M45 80 H55 V85 H45 Z M48 60 H52 V75 H48 Z"
+    },
+    {
+     "role": "light",
+     "d": "M40 40 C45 35 48 45 45 55 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T01:16:44.183Z"
+  },
+  {
+   "ar": "شبم",
+   "en": "SHABAM",
+   "theme": "حرارة وبرودة",
+   "meaning": "البرد الشديد أو الماء البارد الصافي.",
+   "why": "يؤكد على كفاءة المق في حفظ المشروبات الباردة والآيس دريب.",
+   "risk": "غير مألوف للأذن التي لم تعتد على الفصحى الغريبة.",
+   "slogan": "شَبَم.. يبرد على قلبك صيفاً.",
+   "art": "A sharp-edged bronze design showing two interlocking crystalline shapes representing ice or intense cold. The facets are highly polished to reflect light, creating a stark contrast against a dark, matte bronze background, evoking a sense of crisp refreshment.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 30 L50 10 L70 30 L50 50 Z M30 70 L50 50 L70 70 L50 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 L60 25 L50 50 L40 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M35 35 L40 30 M35 65 L40 70"
+    },
+    {
+     "role": "line",
+     "d": "M10 50 H90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T01:16:44.183Z"
+  },
   {
    "ar": "علال",
    "en": "ALAL",
