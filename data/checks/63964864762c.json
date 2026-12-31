@@ -1,0 +1,68 @@
+{
+ "ar": "عوهج",
+ "en": "AWHAJ",
+ "at": "2026-12-31T04:47:22.329Z",
+ "domains": [
+  {
+   "d": "awhaj.com",
+   "s": "free"
+  },
+  {
+   "d": "awhaj.sa",
+   "s": "free"
+  },
+  {
+   "d": "awhaj.com.sa",
+   "s": "taken"
+  },
+  {
+   "d": "awhaj.store",
+   "s": "free"
+  },
+  {
+   "d": "awhaj.shop",
+   "s": "free"
+  },
+  {
+   "d": "awhajmug.com",
+   "s": "free"
+  },
+  {
+   "d": "awhajcup.com",
+   "s": "free"
+  },
+  {
+   "d": "awhajsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "amber",
+  "found": [
+   {
+    "name": "أوهـاج ✨",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/awhaj",
+    "same": false
+   },
+   {
+    "name": "أوهج | متجر إلكتروني",
+    "what": "اسم مختلف ماخذ الرابط على زد",
+    "url": "https://awhaj.zid.store/",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
