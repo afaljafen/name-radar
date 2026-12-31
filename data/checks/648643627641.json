@@ -1,0 +1,55 @@
+{
+ "ar": "وكاف",
+ "en": "WIKAF",
+ "at": "2026-12-31T04:30:04.428Z",
+ "domains": [
+  {
+   "d": "wikaf.com",
+   "s": "taken"
+  },
+  {
+   "d": "wikaf.sa",
+   "s": "free"
+  },
+  {
+   "d": "wikaf.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "wikaf.store",
+   "s": "free"
+  },
+  {
+   "d": "wikaf.shop",
+   "s": "free"
+  },
+  {
+   "d": "wikafmug.com",
+   "s": "free"
+  },
+  {
+   "d": "wikafcup.com",
+   "s": "free"
+  },
+  {
+   "d": "wikafsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 3,
+  "dead": 2
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
