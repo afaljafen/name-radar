@@ -1,0 +1,55 @@
+{
+ "ar": "سلوقي",
+ "en": "SALUQI",
+ "at": "2026-12-31T04:36:43.582Z",
+ "domains": [
+  {
+   "d": "saluqi.com",
+   "s": "taken"
+  },
+  {
+   "d": "saluqi.sa",
+   "s": "free"
+  },
+  {
+   "d": "saluqi.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "saluqi.store",
+   "s": "free"
+  },
+  {
+   "d": "saluqi.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "saluqimug.com",
+   "s": "free"
+  },
+  {
+   "d": "saluqicup.com",
+   "s": "free"
+  },
+  {
+   "d": "saluqisa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 2,
+  "dead": 1
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
