@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-31T15:13:31.575Z",
+ "updated": "2026-12-31T16:17:42.659Z",
  "items": [
+  {
+   "ar": "جمر",
+   "en": "JAMR",
+   "theme": "حرارة وبرودة",
+   "meaning": "القطع المشتعلة من الحطب التي تحفظ الدفء",
+   "why": "تعبير قوي عن حفظ الحرارة العالية لساعات طويلة",
+   "risk": "قد يوحي بالحرارة فقط ويتجاهل ميزة حفظ البرودة",
+   "slogan": "قهوتك عليه تجمر",
+   "art": "A round bronze seal featuring a single glowing charcoal ember with stylized rising heat lines, viewed from a low angle, with a base decorated with traditional Sadu weaving motifs.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 80 L 20 50 L 35 20 L 65 20 L 80 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 80 L 80 50 L 65 20 H 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 15 V 5 M 50 12 V 2 M 60 15 V 5"
+    },
+    {
+     "role": "light",
+     "d": "M 30 45 L 45 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T16:17:42.659Z"
+  },
+  {
+   "ar": "نفس",
+   "en": "NAFAS",
+   "theme": "ذوق",
+   "meaning": "الروح واللمسة الخاصة في صنع القهوة وطعمها",
+   "why": "يركز على الجانب العاطفي والمزاجي لشارب القهوة",
+   "risk": "كلمة شائعة جدًا وقد لا تُسجل كعلامة تجارية بسهولة",
+   "slogan": "نفسك في قهوتك",
+   "art": "A bronze circular crest depicting three elegant wisps of steam rising from an unseen cup, viewed from the front, incorporating a minimalist Al-Qatt Al-Asiri geometric line at the base.",
+   "shapes": [
+    {
+     "role": "line",
+     "d": "M 30 70 C 30 50 45 50 45 30 M 50 70 C 50 50 65 50 65 30 M 70 70 C 70 60 75 60 75 50"
+    },
+    {
+     "role": "ink",
+     "d": "M 20 80 H 80 V 90 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 80 H 80 V 90 H 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 82 H 40"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T16:17:42.659Z"
+  },
+  {
+   "ar": "مناخ",
+   "en": "MUNAKH",
+   "theme": "تراث القهوة",
+   "meaning": "مبرك الإبل وموقع نزول الضيوف للاحتفاء بهم وإعداد القهوة.",
+   "why": "ينقل روح الضيافة السعودية وأصالة جلسات القهوة في السفر والترحال.",
+   "risk": "قد ينصرف ذهَن المشتري للوهلة الأولى إلى معنى المناخ والطقس.",
+   "slogan": "وين ما تناخ... كيفك معك جاهز.",
+   "art": "A relief bronze emblem portraying the majestic silhouette of an authentic Saudi Dallah coffee pot, captured in profile view, highlighted with traditional Najdi geometric crown patterns.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 35 85 L 65 85 L 60 55 C 68 50 68 40 58 35 L 56 25 L 50 10 L 44 25 L 42 35 C 32 40 32 50 40 55 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 56 25 L 58 35 C 68 40 68 50 60 55 L 65 85 L 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 42 L 55 42 L 50 48 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 62 43 C 78 45 80 70 63 78 C 73 70 72 50 60 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 42 58 C 38 68 40 78 45 82 C 40 76 39 67 43 56 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T16:17:42.659Z"
+  },
+  {
+   "ar": "حفاوة",
+   "en": "HAFAWA",
+   "theme": "تراث القهوة",
+   "meaning": "الإكرام والمبالغة في التكريم وحسن استقبال الضيوف.",
+   "why": "تعلّق المنتج بقيمة سعودية أصيلة تجعله الخيار الأول للإهداء الفاخر.",
+   "risk": "قد يُرى كاسم عام لقطاع الضيافة وليس لمنتج مق حراري تحديداً.",
+   "slogan": "قهوتك بحفاوة... تهدى وتدوم.",
+   "art": "An embossed bronze emblem depicting a traditional Saudi coffee cup resting gracefully on an ornate Najdi tray, presented in a elevated perspective with intricate geometric cutout motifs.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 35 C 25 25 75 25 75 35 L 65 70 C 58 80 42 80 35 70 Z M 15 80 L 85 80 L 80 88 L 20 88 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 25 C 75 25 75 35 75 35 L 65 70 C 58 80 50 80 Z M 50 80 L 85 80 L 80 88 L 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 42 45 L 50 35 L 58 45 Z M 42 60 L 50 50 L 58 60 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 28 35 C 28 30 48 27 50 29 C 36 29 30 32 28 35 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2026-12-31T16:17:42.659Z"
+  },
+  {
+   "ar": "وضين",
+   "en": "WADIN",
+   "theme": "حفظ الماء",
+   "meaning": "سيور من الجلد تُنسج ببعضها لتثبيت الأحمال وحمل الأوعية.",
+   "why": "يرمز لمتانة المق المصنوع من الستيل وقدرته على تحمل الاستخدام اليومي مثل أدوات البادية القوية.",
+   "risk": "كلمة فصيحة نادرة قد تحتاج من المستخدم البحث عن معناها لتقدير عمقها التراثي.",
+   "slogan": "وضين يحفظ لك ودادك",
+   "art": "A high-end bronze crest featuring a tightly braided leather strap forming a protective circular border. In the center, a simple vessel silhouette is seen from the front, highlighting the intricate texture of the hand-woven traditional Saudi craft.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M35 25C25 25 25 75 35 75H65C75 75 75 25 65 25H35Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 25C50 25 50 75 50 75H65C75 75 75 25 65 25H50Z"
+    },
+    {
+     "role": "line",
+     "d": "M42 25V75M58 25V75"
+    },
+    {
+     "role": "light",
+     "d": "M38 30H45M38 40H45"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T16:17:42.659Z"
+  },
   {
    "ar": "ذرب",
    "en": "THARAB",
