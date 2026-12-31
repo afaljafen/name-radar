@@ -1,0 +1,55 @@
+{
+ "ar": "غطاط",
+ "en": "GHATAT",
+ "at": "2026-12-31T04:36:54.467Z",
+ "domains": [
+  {
+   "d": "ghatat.com",
+   "s": "taken"
+  },
+  {
+   "d": "ghatat.sa",
+   "s": "free"
+  },
+  {
+   "d": "ghatat.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "ghatat.store",
+   "s": "free"
+  },
+  {
+   "d": "ghatat.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "ghatatmug.com",
+   "s": "free"
+  },
+  {
+   "d": "ghatatcup.com",
+   "s": "free"
+  },
+  {
+   "d": "ghatatsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 1,
+  "dead": 0
+ },
+ "stores": {
+  "status": "unknown",
+  "found": [],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
