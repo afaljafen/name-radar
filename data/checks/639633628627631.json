@@ -1,0 +1,62 @@
+{
+ "ar": "عسبار",
+ "en": "ISBAR",
+ "at": "2026-12-31T04:50:01.350Z",
+ "domains": [
+  {
+   "d": "isbar.com",
+   "s": "taken"
+  },
+  {
+   "d": "isbar.sa",
+   "s": "free"
+  },
+  {
+   "d": "isbar.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "isbar.store",
+   "s": "free"
+  },
+  {
+   "d": "isbar.shop",
+   "s": "free"
+  },
+  {
+   "d": "isbarmug.com",
+   "s": "free"
+  },
+  {
+   "d": "isbarcup.com",
+   "s": "free"
+  },
+  {
+   "d": "isbarsa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "green",
+  "exact": 0,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "NEWS2 ISBAR CALCULATOR PRO",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/news2-isbar-calculator-pro/id6755094496?uo=4",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
