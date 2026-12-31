@@ -1,0 +1,80 @@
+{
+ "ar": "قرناس",
+ "en": "QIRNAS",
+ "at": "2026-12-31T04:47:45.805Z",
+ "domains": [
+  {
+   "d": "qirnas.com",
+   "s": "taken"
+  },
+  {
+   "d": "qirnas.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "qirnas.com.sa",
+   "s": "unknown"
+  },
+  {
+   "d": "qirnas.store",
+   "s": "free"
+  },
+  {
+   "d": "qirnas.shop",
+   "s": "unknown"
+  },
+  {
+   "d": "qirnasmug.com",
+   "s": "free"
+  },
+  {
+   "d": "qirnascup.com",
+   "s": "free"
+  },
+  {
+   "d": "qirnassa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 2,
+  "dead": 1
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "قرناس",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%82%D8%B1%D9%86%D8%A7%D8%B3/id6797024971?uo=4",
+    "same": true
+   },
+   {
+    "name": "Qarnas | قرناس",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/qarnas-%D9%82%D8%B1%D9%86%D8%A7%D8%B3/id6757862035?uo=4",
+    "same": true
+   },
+   {
+    "name": "مطاعم ومطابخ قرناس",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE-%D9%82%D8%B1%D9%86%D8%A7%D8%B3/id6742145461?uo=4",
+    "same": true
+   },
+   {
+    "name": "Q",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/qirnas",
+    "same": false
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
