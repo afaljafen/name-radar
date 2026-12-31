@@ -1,0 +1,62 @@
+{
+ "ar": "يعفور",
+ "en": "YAFOUR",
+ "at": "2026-12-31T04:48:50.126Z",
+ "domains": [
+  {
+   "d": "yafour.com",
+   "s": "taken"
+  },
+  {
+   "d": "yafour.sa",
+   "s": "free"
+  },
+  {
+   "d": "yafour.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "yafour.store",
+   "s": "free"
+  },
+  {
+   "d": "yafour.shop",
+   "s": "free"
+  },
+  {
+   "d": "yafourmug.com",
+   "s": "free"
+  },
+  {
+   "d": "yafourcup.com",
+   "s": "free"
+  },
+  {
+   "d": "yafoursa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "red",
+  "exact": 1,
+  "near": 0,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "يعفور",
+    "what": "متجر على سلة",
+    "url": "https://salla.sa/yafour",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
