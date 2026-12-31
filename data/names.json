@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-31T01:16:44.183Z",
+ "updated": "2026-12-31T07:36:23.084Z",
  "items": [
+  {
+   "ar": "نطول",
+   "en": "NATUL",
+   "theme": "شرب",
+   "meaning": "فعل صب الماء أو القهوة بهدوء وانسياب.",
+   "why": "يوحي بعملية صب القهوة المثالية داخل المق الحراري.",
+   "risk": "قد يلتبس مع كلمة طول المكانية.",
+   "slogan": "صبّ وتهنّى",
+   "art": "A bronze desert pitcher angled at forty-five degrees, with a single thick droplet falling from its spout. The handle features small Najdi triangle engravings for a royal touch.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 40 C 30 30 40 20 55 20 H 60 L 35 45 C 35 60 45 85 65 85 C 85 85 95 65 95 50 S 80 20 60 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M65 85 C 85 85 95 65 95 50 S 85 25 70 20 V 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M60 35 L 65 40 L 60 45 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45 55 C 40 60 40 70 45 75 C 42 70 42 60 45 55 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "نسم",
+   "en": "NASM",
+   "theme": "حرارة وبرودة",
+   "meaning": "نسيم الهواء البارد اللطيف الذي يبعث الراحة.",
+   "why": "مثالي لمق يحفظ البرودة في الصيف ويشعرك بالانتعاش.",
+   "risk": "قد يُنطق بفتح السين فيختلط مع معانٍ أخرى.",
+   "slogan": "يبرد على قلبك",
+   "art": "Elegant bronze swirls representing a cool desert breeze. In the center, a single five-pointed North Star is etched, reflecting the clear cold night sky of the Saudi desert.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M10 50 C 30 30 50 70 70 50 S 90 30 95 40 S 70 70 50 50 S 30 30 10 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M20 40 C 40 20 60 60 80 40"
+    },
+    {
+     "role": "dark",
+     "d": "M50 50 C 70 70 90 30 95 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M50 15 L 53 23 L 60 25 L 53 27 L 50 35 L 47 27 L 40 25 L 47 23 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "بجس",
+   "en": "BAJAS",
+   "theme": "شرب",
+   "meaning": "انفجار الماء من منبعه بغزارة ونقاء.",
+   "why": "يعطي شعوراً بالريّ التام والارتواء من القهوة أو الماء.",
+   "risk": "الجيم والسين قد تجعل النطق ثقيلاً للبعض.",
+   "slogan": "روى وانشراح",
+   "art": "A stylized bronze spring with three concentric circular ripples. A single palm frond curves around the edge, symbolizing life and freshness emerging from the rocky desert terrain.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C 20 10 20 90 50 90 S 80 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 30 C 40 30 40 50 50 50 S 60 30 50 30 Z M50 60 C 40 60 40 80 50 80 S 60 60 50 60 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C 80 10 80 90 50 90 V 10 Z"
+    },
+    {
+     "role": "light",
+     "d": "M40 20 C 35 25 35 35 40 40 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "لقن",
+   "en": "LAQN",
+   "theme": "حفظ الماء",
+   "meaning": "إناء ضيافة كبير يرمز للسخاء والجود.",
+   "why": "يناسب حجم المق 350 مل كونه رفيقاً يومياً سخياً.",
+   "risk": "قد يُفهم كمعنى تعليمي في سياقات أخرى.",
+   "slogan": "راعي كرم",
+   "art": "A wide shallow bronze hospitality bowl viewed from a slight top angle. Its rim is embossed with a continuous pattern of repeating squares mimicking traditional Saudi metalwork.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M10 40 C 10 80 90 80 90 40 C 90 30 10 30 10 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 40 C 90 40 90 80 50 80 V 40 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M20 45 H 80 V 47 H 20 Z"
+    },
+    {
+     "role": "light",
+     "d": "M20 35 C 15 35 15 45 20 45 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "أرث",
+   "en": "ARATH",
+   "theme": "حرارة وبرودة",
+   "meaning": "إشعال النار وإذكاء لهيبها لتبقى متقدة.",
+   "why": "يوحي بقدرة المق الفائقة على الحفاظ على سخارة القهوة.",
+   "risk": "صعوبة نطق حرف الثاء لدى البعض.",
+   "slogan": "حار بلهبته",
+   "art": "A single glowing ember of coal depicted as a faceted bronze diamond shape. It sits atop a simple four-legged traditional burner with small holes for air circulation.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20 L 70 40 L 50 60 L 30 40 Z M 20 70 H 80 V 85 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 20 L 70 40 L 50 60 V 20 Z M 50 70 H 80 V 85 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40 75 H 42 M 58 75 H 60"
+    },
+    {
+     "role": "light",
+     "d": "M40 30 L 45 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "نضح",
+   "en": "NADH",
+   "theme": "حفظ الماء",
+   "meaning": "ظهور قطرات الماء البارد على جدار الوعاء.",
+   "why": "يدل على برودة المحتوى وانتعاشه في الأيام الحارة.",
+   "risk": "قد يرتبط في الأذهان بتسريب السوائل.",
+   "slogan": "يقطر براد",
+   "art": "A tall bronze clay-style jar with tiny raised beads representing cool condensation on its exterior. The neck of the jar is wrapped in a textured bronze rope pattern.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M40 20 H 60 V 30 C 80 40 80 80 60 90 H 40 C 20 80 20 40 40 30 V 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 20 H 60 V 30 C 80 40 80 80 60 90 H 50 V 20 Z"
+    },
+    {
+     "role": "line",
+     "d": "M40 30 H 60"
+    },
+    {
+     "role": "light",
+     "d": "M35 50 C 35 48 37 48 37 50 S 35 52 35 50 Z M 30 65 C 30 63 32 63 32 65 S 30 67 30 65 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
+  {
+   "ar": "ثغب",
+   "en": "THAGAB",
+   "theme": "حرارة وبرودة",
+   "meaning": "الماء الصافي البارد الموجود في فجوات الصخور بالجبال.",
+   "why": "يرمز للنقاء الشديد والحفاظ على البرودة الطبيعية.",
+   "risk": "كلمة فصحى قديمة جداً تحتاج لشرح.",
+   "slogan": "صافي وبارد",
+   "art": "A bronze mountain rock formation with a deep smooth hollow in the center. A perfectly flat surface within the hollow represents still cold water reflecting the sky.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M10 80 L 30 40 L 50 60 L 70 20 L 90 80 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 60 L 70 20 L 90 80 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40 65 H 60 C 60 75 40 75 40 65 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25 45 L 30 40 L 35 50 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2026-12-31T07:36:23.084Z"
+  },
   {
    "ar": "زكن",
    "en": "ZAKAN",
