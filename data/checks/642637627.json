@@ -1,0 +1,80 @@
+{
+ "ar": "قطا",
+ "en": "QATA",
+ "at": "2026-12-31T04:35:12.132Z",
+ "domains": [
+  {
+   "d": "qata.com",
+   "s": "taken"
+  },
+  {
+   "d": "qata.sa",
+   "s": "free"
+  },
+  {
+   "d": "qata.com.sa",
+   "s": "free"
+  },
+  {
+   "d": "qata.store",
+   "s": "free"
+  },
+  {
+   "d": "qata.shop",
+   "s": "free"
+  },
+  {
+   "d": "qatamug.com",
+   "s": "free"
+  },
+  {
+   "d": "qatacup.com",
+   "s": "free"
+  },
+  {
+   "d": "qatasa.com",
+   "s": "free"
+  }
+ ],
+ "trademark": {
+  "status": "amber",
+  "exact": 0,
+  "near": 5,
+  "dead": 0
+ },
+ "stores": {
+  "status": "red",
+  "found": [
+   {
+    "name": "Qata: Group Travel Safety",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/qata-group-travel-safety/id6838349608?uo=4",
+    "same": true
+   },
+   {
+    "name": "Yalla Qata-يلا قطة",
+    "what": "تطبيق",
+    "url": "https://apps.apple.com/sa/app/yalla-qata-%D9%8A%D9%84%D8%A7-%D9%82%D8%B7%D8%A9/id6757243626?uo=4",
+    "same": true
+   },
+   {
+    "name": "قَطه",
+    "what": "اسم مختلف ماخذ الرابط على سلة",
+    "url": "https://salla.sa/qata",
+    "same": false
+   },
+   {
+    "name": "Qata | متجر إلكتروني",
+    "what": "متجر على زد",
+    "url": "https://qata.zid.store/",
+    "same": true
+   }
+  ],
+  "sources": [
+   "تطبيقات آبل",
+   "مواقع الدومينات",
+   "سلة وزد"
+  ],
+  "google": false
+ }
+}
