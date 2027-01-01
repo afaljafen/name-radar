@@ -1,6 +1,232 @@
 {
- "updated": "2027-01-01T17:52:48.511Z",
+ "updated": "2027-01-01T19:59:29.381Z",
  "items": [
+  {
+   "ar": "فغمة",
+   "en": "FAGHMAH",
+   "theme": "ذوق",
+   "meaning": "الرائحة العبقة الطيبة التي تملأ الأنف وتعدل المزاج.",
+   "why": "غطاء المق يحبس عبير القهوة والهيل حتى لحظة فتحه لتفغمك ريحتها الفواحة.",
+   "risk": "كلمة نادرة الاستخدام قد تتطلب شرحاً لمعناها في الحملات التسويقية.",
+   "slogan": "ريحتها تفغم الراس من أول فتحة.",
+   "art": "A solid bronze emblem showing a split roasted coffee bean from a front perspective, with aromatic steam plumes curling upward and engraved traditional geometric diamond carvings along its outer metallic shell.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 15 C28 15 22 42 22 55 C22 75 35 85 50 85 C65 85 78 75 78 55 C78 42 72 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 15 C62 15 78 35 78 55 C78 75 65 85 50 85 C53 70 56 50 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 20 C42 35 58 45 50 60 C44 70 52 78 50 80 C54 75 48 68 53 58 C60 46 46 35 50 20 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25 50 C25 35 32 20 46 17 C36 21 28 35 28 50 C28 65 33 75 42 81 C32 76 25 65 25 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M46 12 C44 6 52 4 50 1 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "ثفية",
+   "en": "THUFYAH",
+   "theme": "تراث القهوة",
+   "meaning": "حجر الموقد الذي تُنصب عليه الدلة لتظل ثابتة فوق حرارة الجمر.",
+   "why": "تجسيد للثبات وحفظ الدفء الذي تستقيه القهوة من موقد الضيافة.",
+   "risk": "قد يجهل معناها من لم يعايش مواقد إشعال النار التقليدية.",
+   "slogan": "ثابت على الدفا، ووافي في الوفا.",
+   "art": "An embossed bronze emblem depicting three hearth stones cradling a traditional brass coffee pot over low embers, viewed from a dramatic low angle with authentic desert stone textures and chiselled accents.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 78 L28 65 H72 L80 78 L75 88 H25 Z M38 65 L42 35 H58 L62 65 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 35 H58 L62 65 H50 Z M50 65 H72 L80 78 L75 88 H50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M46 48 L50 42 L54 48 Z M44 56 H56 V58 H44 Z M44 80 L50 72 L56 80 Z"
+    },
+    {
+     "role": "light",
+     "d": "M40 37 L44 63 H41 L38 37 Z M22 76 L28 67 H34 L27 82 Z"
+    },
+    {
+     "role": "line",
+     "d": "M47 34 C47 26 53 26 53 34 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "غفة",
+   "en": "GHAFAH",
+   "theme": "شرب",
+   "meaning": "الجرعة السريعة والمشبعة من المشروب.",
+   "why": "يناسب المق اليومي لخطف رشفات سريعة ودافئة أثناء العمل دون عناء.",
+   "risk": "قد يلتبس مع الغفلة أو الخفة إن لم يُبرز الشعار فخامة المنتج.",
+   "slogan": "خذ لك غفّة كيف تروي يومك",
+   "art": "A centered embossed bronze emblem showing a sleek stylized coffee finjan with smooth steam curves rising, angled at three-quarters, featuring Najdi triangular engraved patterns along its rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20,40 C20,70 35,85 50,85 C65,85 80,70 80,40 L20,40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,40 C65,40 80,50 80,40 C80,70 65,85 50,85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M25,44 L30,52 L35,44 Z M40,44 L45,52 L50,44 Z M55,44 L60,52 L65,44 Z M70,44 L75,52 L80,44 Z"
+    },
+    {
+     "role": "light",
+     "d": "M23,42 C21,55 28,75 40,82 C28,78 22,62 23,42 Z"
+    },
+    {
+     "role": "line",
+     "d": "M35,32 Q40,20 35,10 M50,32 Q55,20 50,10 M65,32 Q70,20 65,10"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "مرجل",
+   "en": "MIRJAL",
+   "theme": "تراث القهوة",
+   "meaning": "القدر أو الإناء المعدني الثقيل المصنوع لغلي القهوة وإعدادها.",
+   "why": "يعكس صلابة الستيل وحفظه للحرارة كالأواني التراثية المعدنية.",
+   "risk": "كلمة تراثية ذات طابع ثقيل قد لا تناسب المنتجات الخفيفة جداً.",
+   "slogan": "مرجل ستيل... ثقل وتراث يضايفك وين ما كنت",
+   "art": "A heavy embossed bronze stamp showing a traditional brass cauldron vessel with side loop handles, viewed front-on, featuring carved Najdi zig-zag patterns around its neck.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30,25 L70,25 L75,38 C88,40 90,60 76,62 L75,65 C70,85 30,85 25,65 L24,62 C10,60 12,40 25,38 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,25 L70,25 L75,38 C88,40 90,60 76,62 L75,65 C70,85 50,85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,32 L35,27 L40,32 L45,27 L50,32 L55,27 L60,32 L65,27 L70,32 M15,48 C15,55 22,55 24,50 M85,48 C85,55 78,55 76,50"
+    },
+    {
+     "role": "light",
+     "d": "M32,27 L45,27 L27,65 C25,72 32,80 40,83 C30,78 24,68 27,55 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "وقاء",
+   "en": "WEQAA",
+   "theme": "حفظ الماء",
+   "meaning": "ما يحيط بالشيء فيحميه ويحفظه من المؤثرات الخارجية.",
+   "why": "يمثل جدار المق الفولاذي المزدوج الذي يقي الحرارة من التسرب والضياع.",
+   "risk": "اسم يميل للرسمية والجزالة الفصيحة، فيحتاج لنبرة تسويق دافئة.",
+   "slogan": "وقاء... الحارس الشخصي لحرارة قهوتك",
+   "art": "A bold bronze crest displaying a protective shield enclosing a steaming hot coffee bean, angled straight-on, embellished with traditional Najdi geometric cutouts.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50,10 L85,25 L85,55 C85,75 50,90 50,90 C50,90 15,75 15,55 L15,25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,10 L85,25 L85,55 C85,75 50,90 50,90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50,30 C40,40 60,60 50,70 C52,60 38,40 50,30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M50,14 L20,27 L20,53 C20,70 45,83 48,85 C22,72 18,52 18,28 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "ورود",
+   "en": "WURUD",
+   "theme": "شرب",
+   "meaning": "الوصول إلى موارد المياه والارتواء الشافي منها.",
+   "why": "يناسب المق الحراري كرفيق دائم يروي عطشك بالقهوة أو الماء في كل مكان.",
+   "risk": "قد يلتبس مع كلمة الورد (الزهور) إن لم يُربط مفهومه بالبئر والارتواء.",
+   "slogan": "ورود... رفيقك للمورد وين ما اتجهت",
+   "art": "An embossed bronze badge depicting a deep desert water well with a bucket pulley, viewed at three-quarters angle, framed with Najdi step patterns.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20,50 L80,50 L85,85 L15,85 Z M25,50 L25,15 L75,15 L75,50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,50 L80,50 L85,85 L50,85 Z M50,15 L75,15 L75,50 L50,50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M30,58 L70,58 L67,78 L33,78 Z M45,25 C45,20 55,20 55,25 C55,30 45,30 45,25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M22,52 L48,52 L48,83 L18,83 Z M27,17 L48,17 L48,48 L27,48 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
+  {
+   "ar": "نهزة",
+   "en": "NAHZA",
+   "theme": "شرب",
+   "meaning": "النصيب أو الحصة التي تُنال من الماء أو الشرب",
+   "why": "يعبر عن فكرة أن القهوة هي حصتك المستحقة من الهدوء والاستمتاع خلال اليوم",
+   "risk": "قد يلتبس مع كلمة همزة في النطق السريع",
+   "slogan": "نهزتك من الكيف وصلت",
+   "art": "A bronze emblem featuring a traditional Saudi clay jar tilted at a forty-five-degree angle. The design captures the moment a drop falls into a small cup, with intricate Najdi triangles engraved on the jar's neck for luxury.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30,70 C30,85 70,85 70,70 L65,30 C65,20 35,20 35,30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50,25 C65,25 65,35 65,70 C65,80 50,85 50,85 V25 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M40,35 H60 M40,45 H60 M40,55 H60"
+    },
+    {
+     "role": "light",
+     "d": "M35,30 C35,25 45,25 45,35"
+    },
+    {
+     "role": "line",
+     "d": "M70,70 C85,70 85,50 70,50"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T19:59:29.381Z"
+  },
   {
    "ar": "راوية",
    "en": "RAWEYAH",
