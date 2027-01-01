@@ -1,6 +1,156 @@
 {
- "updated": "2027-01-01T09:07:16.413Z",
+ "updated": "2027-01-01T10:07:35.484Z",
  "items": [
+  {
+   "ar": "أدمة",
+   "en": "ADMA",
+   "theme": "حفظ الماء",
+   "meaning": "باطن الجلد أو الجلد الخالص الذي تُصنع منه القرب.",
+   "why": "توحي بالمتانة والقدرة العالية على حفظ السوائل والحرارة.",
+   "risk": "كلمة طبية في بعض السياقات تشير لطبقات الجلد.",
+   "slogan": "أصلها.. يحفظ حرارتها.",
+   "art": "A bronze badge shaped like a traditional leather water skin. The angle is three-quarters, showing cross-stitched seams and a wooden neck. Features a textured surface mimicking the grain of natural leather in metal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 10 L 60 10 L 70 30 C 90 50 90 80 70 90 L 30 90 C 10 80 10 50 30 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 60 10 L 60 30 C 80 50 80 80 60 90 L 70 90 C 90 80 90 50 70 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 20 H 60 M 35 40 L 45 40 M 35 50 L 45 50 M 35 60 L 45 60"
+    },
+    {
+     "role": "light",
+     "d": "M 45 15 V 25 L 40 25 V 15 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T10:07:35.484Z"
+  },
+  {
+   "ar": "نصبة",
+   "en": "NASBA",
+   "theme": "تراث القهوة",
+   "meaning": "ترتيب دلال القهوة وأدواتها فوق الوجار أو الرف.",
+   "why": "تعكس الاهتمام بجمالية تقديم القهوة وجلسة الكيف السعودية.",
+   "risk": "تستخدم في العامية بمعنى الاحتيال أحياناً.",
+   "slogan": "زانت النصبة.. وزان الكيف.",
+   "art": "A high-end bronze plaque depicting a Najdi 'Kammar' shelf with three silhouettes of coffee pots. Front-facing view with characteristic triangular geometric carvings. The light reflects off the polished bronze edges of the miniature shelves.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 80 H 90 V 90 H 10 Z M 20 20 H 80 V 30 H 20 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 30 80 V 35 L 40 35 L 40 80 M 50 80 V 35 L 60 35 L 60 80 M 70 80 V 35 L 80 35 L 80 80"
+    },
+    {
+     "role": "dark",
+     "d": "M 10 85 H 90 V 90 H 10 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 22 H 80 V 25 H 20 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T10:07:35.484Z"
+  },
+  {
+   "ar": "سيال",
+   "en": "SAYAL",
+   "theme": "شرب",
+   "meaning": "كل ما جرى وسال بسرعة وسهولة.",
+   "why": "تعبر عن انسيابية صب القهوة وسهولة الشرب من المق.",
+   "risk": "اسم لنوع من الأشجار الشوكية، قد يغيب معناه عن البعض.",
+   "slogan": "صبّته.. تجلي الهم.",
+   "art": "A minimalist bronze plaque depicting a continuous stream of coffee flowing into a cup. Side view emphasizing a smooth, elegant curve. Subtle Sadu-inspired triangular patterns are engraved along the bottom edge of the medal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 10 C 40 10 40 80 80 80 L 80 90 C 30 90 30 10 20 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 40 50 C 40 80 60 80 80 80 L 80 85 C 50 85 45 60 45 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 70 70 L 90 70 L 80 95 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 15 C 35 15 35 40 35 50 L 38 50 C 38 40 38 15 28 15 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T10:07:35.484Z"
+  },
+  {
+   "ar": "غرزة",
+   "en": "GHARZAH",
+   "theme": "حفظ الماء",
+   "meaning": "الغَرْزَةُ هي القطبة في الجلد عند صناعة أواني حفظ الماء.",
+   "why": "توحي بالمتانة والصناعة اليدوية الفاخرة التي تحفظ المحتوى.",
+   "risk": "قد ترتبط في الذهن بالخياطة والمنسوجات أكثر من أوعية الشرب.",
+   "slogan": "غرزة جود تحفظ مابها.",
+   "art": "A stylized bronze pouch emblem representing a traditional leather storage bag. The texture mimics aged leather with intricate braided cord details around the neck, evoking the desert heritage of preserving valuables and sharing generous gifts with loved ones.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 40 Q 50 20 70 40 L 82 85 Q 50 95 18 85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 Q 65 20 70 40 L 82 85 Q 65 92 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 55 L 60 55 M 40 65 L 60 65"
+    },
+    {
+     "role": "light",
+     "d": "M 35 35 Q 40 30 45 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T10:07:35.484Z"
+  },
+  {
+   "ar": "صلية",
+   "en": "SALYAH",
+   "theme": "حرارة وبرودة",
+   "meaning": "الصَلْيَةُ هي حرارة النار وقوة اتقاد الجمر.",
+   "why": "تؤكد على ميزة حفظ الحرارة العالية للمق الستيل.",
+   "risk": "توحي بالحرارة الشديدة مما قد لا يجذب محبي المشروبات الباردة.",
+   "slogan": "صلية دفا لبردك.",
+   "art": "A sophisticated bronze relief of a glowing ember or a stylized flame, viewed head-on. The icon is framed by a traditional Najdi triangular pattern, capturing the essence of warmth and the cozy atmosphere of a desert gathering.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 95 C 10 75 30 5 50 35 C 70 5 90 75 50 95 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 95 C 65 80 75 45 50 45 V 95 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 40 55 C 45 50 50 50 55 55"
+    },
+    {
+     "role": "line",
+     "d": "M 35 90 Q 50 75 65 90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T10:07:35.484Z"
+  },
   {
    "ar": "سحلة",
    "en": "SAHLAH",
