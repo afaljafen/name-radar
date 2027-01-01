@@ -1,6 +1,180 @@
 {
- "updated": "2026-12-31T22:53:28.930Z",
+ "updated": "2027-01-01T04:16:33.515Z",
  "items": [
+  {
+   "ar": "مزملة",
+   "en": "MIZMALAH",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء فخاري تقليدي مخصص لحفظ السوائل وتبريدها.",
+   "why": "يعقد مقارنة تراثية بين تبريد الفخار القديم وحفظ المق الحراري الحديث للبرودة.",
+   "risk": "الاسم مكون من خمسة حروف وقد يبدو ثقيلاً في الشعارات الصغيرة.",
+   "slogan": "تحفظ كيفك مثل المزملة",
+   "art": "A circular bronze coin depicting an antique clay cooling jar with handles. Accentuated with micro Najdi serrated engravings across the shoulder, set against a dark brushed metallic backdrop.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 38 15 35 25 35 30 L 30 45 C 20 55 20 75 35 85 C 45 90 55 90 65 85 C 80 75 80 55 70 45 L 65 30 C 65 25 62 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 50 89 C 55 89 65 85 70 45 L 65 30 C 65 25 62 15 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 42 60 L 50 50 L 58 60 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 28 40 C 15 45 15 65 27 68"
+    },
+    {
+     "role": "line",
+     "d": "M 72 40 C 85 45 85 65 73 68"
+    },
+    {
+     "role": "light",
+     "d": "M 40 20 C 45 18 50 18 55 20"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T04:16:33.515Z"
+  },
+  {
+   "ar": "مركاز",
+   "en": "MERKAZ",
+   "theme": "تراث القهوة",
+   "meaning": "المجلس المخصص لالتقاء الكرام وتبادل الأحاديث وشرب القهوة.",
+   "why": "يرتبط بثقافة الجمعة والشباب في السعودية وتقديم القهوة كرمز للحفاوة.",
+   "risk": "مستخدم أحياناً كاسم عام لمراكز خدمة أو أنشطة مجتمعية.",
+   "slogan": "مقك معك وين ما يكون مركازك",
+   "art": "An elegant bronze seal portraying a classic coffee pot resting on a decorated brass brazier. Features geometric palm motif cutouts along the brazier rim, polished with deep relief shading.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 60 L 25 85 L 75 85 L 80 60 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 60 L 50 85 L 75 85 L 80 60 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 70 L 35 78 L 40 70 Z M 45 70 L 50 78 L 55 70 Z M 60 70 L 65 78 L 70 70 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 42 30 C 40 40 40 50 50 58 C 60 50 60 40 58 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 43 35 C 35 30 30 20 28 18"
+    },
+    {
+     "role": "light",
+     "d": "M 22 62 L 78 62"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T04:16:33.515Z"
+  },
+  {
+   "ar": "ذواق",
+   "en": "DHAWAQ",
+   "theme": "ذوق",
+   "meaning": "التذوق المستمر وطيب النكهة وطعم القهوة المتقن.",
+   "why": "يخاطب أصحاب المزاج العالي والمهتمين بدقة نكهة القهوة المختصة.",
+   "risk": "قريب من كلمة ذوق الشائعة جداً في التجارة التسويقية.",
+   "slogan": "للذواق اللي يعشق التفاصيل",
+   "art": "A circular antique bronze seal highlighting a stylized coffee bean enclosed within a radiant sunburst frame. Detailed with micro-embossed Najdi star points along the outer border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 30 35 30 65 50 75 C 38 65 38 35 50 25 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 62 35 62 65 50 75 C 60 65 60 35 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 14 C 68 14 82 26 84 45"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T04:16:33.515Z"
+  },
+  {
+   "ar": "مزاج",
+   "en": "MAZAJ",
+   "theme": "ذوق",
+   "meaning": "اعتدال الطبع وصفاء الذهن بطيب القهوة ونكهتها.",
+   "why": "يخاطب مباشرة الغاية الأهم لكل مستخدم قهوة في السعودية وهي تعديل المزاج.",
+   "risk": "كلمة مستعملة بكثرة في السوق وتتطلب هويّة بصريّة مميزة للتفرد.",
+   "slogan": "يضبط مزاجك من أول ررشفة",
+   "art": "An eight-pointed Najdi bronze star emblem featuring an inverted Finjan cup in cut relief. Highlights crisp sharp angles with alternating polished gold and deep bronze shade facets.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 60 25 L 78 15 L 75 35 L 90 45 L 75 55 L 78 75 L 60 65 L 50 80 L 40 65 L 22 75 L 25 55 L 10 45 L 25 35 L 22 15 L 40 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 60 25 L 78 15 L 75 35 L 90 45 L 75 55 L 78 75 L 60 65 L 50 80 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 38 35 L 42 60 C 44 65 56 65 58 60 L 62 35 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 14 L 42 27 L 26 18"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T04:16:33.515Z"
+  },
+  {
+   "ar": "رقراق",
+   "en": "RAQRAQ",
+   "theme": "حفظ الماء",
+   "meaning": "السائل الصافي الذي يترقرق ويزهو داخل وعائه المحفوظ.",
+   "why": "يعبر عن نقاء القهوة أو الماء داخل بطانة الستيل غير القابلة للتفاعل.",
+   "risk": "الكلمة مكررة الحروف وقد تتطلب مساحة أكبر في التصاميم.",
+   "slogan": "رقراق صافي على كيف كيفك",
+   "art": "A vintage bronze coin representing a Bedouin leather water skin with cross-stitch details. Rendered with antique brass patina, heavy 3D relief, and bright top lighting.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 25 C 20 35 20 70 35 85 C 50 95 65 85 70 70 C 80 50 70 25 55 25 C 50 20 40 20 30 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 22 C 50 20 55 25 70 70 C 80 50 70 25 55 25 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 25 C 38 12 45 12 48 22"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 45 L 55 55 Z M 55 45 L 45 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 32 30 C 25 40 25 65 36 78"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T04:16:33.515Z"
+  },
   {
    "ar": "مرباع",
    "en": "MIRBAA",
