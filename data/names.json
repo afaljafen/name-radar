@@ -1,6 +1,134 @@
 {
- "updated": "2027-01-01T11:09:17.182Z",
+ "updated": "2027-01-01T11:58:54.689Z",
  "items": [
+  {
+   "ar": "علاب",
+   "en": "ILAAB",
+   "theme": "حفظ الماء",
+   "meaning": "العلاب هو الوعاء الجلدي التراثي المتين المصنوع من جلد الإبل لحفظ السوائل.",
+   "why": "يربط بين قدرة المق الحراري الحديث على العزل ووعاء حفظ السوائل التاريخي لدى البادية.",
+   "risk": "كلمة تراثية نادرة قد تتطلب توضيح المعنى للجيل الشاب.",
+   "slogan": "حفظ الأولين.. بتقنية الحاضر",
+   "art": "An elegant embossed bronze badge depicting a traditional Bedouin leather water skin at a slight angle, accented with hand-stitched leather seams and geometric desert motifs.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 40 15 H 60 L 64 25 C 82 35 85 70 68 85 C 55 92 40 90 28 80 C 18 68 22 38 36 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 H 60 L 64 25 C 82 35 85 70 68 85 C 58 90 50 90 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 36 50 L 42 40 L 48 50 Z M 52 50 L 58 40 L 64 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 42 15 V 25 M 58 15 V 25"
+    },
+    {
+     "role": "light",
+     "d": "M 36 27 C 24 40 22 62 30 74 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T11:58:54.689Z"
+  },
+  {
+   "ar": "مهراس",
+   "en": "MEHRAS",
+   "theme": "تراث القهوة",
+   "meaning": "المهراس هو أداة التراث الثقيلة المصنوعة لدق وتجهيز حبوب البن والهيل.",
+   "why": "يرمز لأصالة طحن القهوة السعودية وعراقة أدوات تحضيرها.",
+   "risk": "قد يختلط في الأذهان مع اسم النجر الشائع.",
+   "slogan": "أصالة البن.. في كل رشفة",
+   "art": "A refined embossed bronze emblem highlighting a heavy Saudi coffee mortar and pestle from a front angle, featuring intricate horizontal geometric carvings around its solid metallic body.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 35 H 75 L 70 70 L 80 84 H 20 L 30 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 35 H 75 L 70 70 L 80 84 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 28 50 H 72 V 55 H 28 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 12 L 62 40"
+    },
+    {
+     "role": "light",
+     "d": "M 26 37 L 31 68 L 22 82 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T11:58:54.689Z"
+  },
+  {
+   "ar": "صون",
+   "en": "SOWN",
+   "theme": "حفظ الماء",
+   "meaning": "الصَّوْن هو حفظ الشيء وحمايته وإبقاؤه على جودته وحرارته الأصلية.",
+   "why": "يعبر بوضوح عن وظيفة الستانلس ستيل المعزول في حماية نكهة القهوة وحرارتها.",
+   "risk": "اسم مقتضب جدًا قد يتطلب هوية بصرية قوية لتمييزه.",
+   "slogan": "صون النكهة.. وحفظ الحرارة",
+   "art": "A robust embossed bronze shield emblem facing forward, centered with a traditional flask silhouette and framed by clean heritage bevels that reflect light and deep metallic shadow.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 L 85 22 V 55 C 85 75 68 88 50 94 C 32 88 15 75 15 55 V 22 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 L 85 22 V 55 C 85 75 68 88 50 94 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 42 38 H 58 L 56 68 C 56 72 53 74 50 74 C 47 74 44 72 44 68 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 18 25 V 53 C 18 70 32 82 46 88 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T11:58:54.689Z"
+  },
+  {
+   "ar": "وهر",
+   "en": "WAHR",
+   "theme": "حرارة وبرودة",
+   "meaning": "شدة توهج الحرارة وسطوعها من الشمس أو النار.",
+   "why": "يعبر بشكل مباشر عن قدرة المق الفائقة على حبس الحرارة وحمايتها من التبدد.",
+   "risk": "كلمة نادرة الاستخدام قد لا يعرف البعض معناها اللغوي الدقيق.",
+   "slogan": "يصمد في عز الشموس",
+   "art": "A bold bronze seal of a glowing diamond-shaped ember. Sharp, clean lines represent the focus of intense heat, surrounded by four radiant sunbeams, all enclosed in a thick, polished metallic circular frame.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 20 L 80 50 L 50 80 L 20 50 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 80 50 L 50 80 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 30 L 60 50 L 50 70 L 40 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 5 V 15 M 50 85 V 95 M 5 50 H 15 M 85 50 H 95"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T11:58:54.689Z"
+  },
   {
    "ar": "لذاذ",
    "en": "LADHADH",
