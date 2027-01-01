@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-01T19:59:29.381Z",
+ "updated": "2027-01-01T20:54:30.406Z",
  "items": [
+  {
+   "ar": "فيض",
+   "en": "FAYDH",
+   "theme": "شرب",
+   "meaning": "الغزارة والتدفق والامتلاء حتى الحواف.",
+   "why": "يعبر عن تجربة الشرب المشبعة والارتواء الكامل من المق.",
+   "risk": "قد يرتبط في الذهن بالفيضان المائي أكثر من القهوة.",
+   "slogan": "فيض الكيف في يدك.",
+   "art": "A luxurious bronze emblem showcasing a fluid wave emerging from a traditional vessel. Captured from a side angle, it highlights the smooth flow of coffee, accented with a subtle desert-inspired etching on the base of the wave.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 60 C20 40 40 40 50 60 S80 80 80 60 V90 H20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 60 C65 70 80 70 80 60 V90 H50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M25 55 C30 45 45 45 50 55"
+    },
+    {
+     "role": "line",
+     "d": "M10 50 C30 30 70 90 90 50"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T20:54:30.406Z"
+  },
+  {
+   "ar": "سماوة",
+   "en": "SAMAWA",
+   "theme": "تراث القهوة",
+   "meaning": "غطاء إناء القهوة أو الجزء العلوي المرتفع.",
+   "why": "كلمة فخمة توحي بالعلو والجودة العالية للمنتج.",
+   "risk": "قد تختلط بأسماء جغرافية لمدن خارج المملكة.",
+   "slogan": "علو في الذوق والكيف.",
+   "art": "A regal bronze depiction of a coffee pot lid with a sharp, elegant finial. The top-down perspective highlights the circular symmetry and intricate Najdi patterns etched along the edges, representing the high status of coffee rituals.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 L60 40 H80 C80 60 20 60 20 40 H40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 L60 40 H80 C80 60 50 60 V10"
+    },
+    {
+     "role": "line",
+     "d": "M30 40 H70"
+    },
+    {
+     "role": "light",
+     "d": "M45 20 L48 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T20:54:30.406Z"
+  },
+  {
+   "ar": "رذاذ",
+   "en": "RADHAD",
+   "theme": "حرارة وبرودة",
+   "meaning": "المطر الخفيف الناعم الذي يلطف الجو.",
+   "why": "مناسب لمق يحفظ البرودة في أيام الصيف الحارة.",
+   "risk": "تكرار حرف الذال قد يسبب ثقلاً في النطق السريع.",
+   "slogan": "يبرد على قلبك.",
+   "art": "A minimalist bronze emblem of scattered droplets forming a cooling mist. The layout is balanced and airy, viewed from the front to symbolize temperature control, featuring a single polished diamond shape in the center.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20 C60 20 65 30 50 40 C35 30 40 20 50 20 M20 50 C30 50 35 60 20 70 C5 60 10 50 20 50 M80 50 C90 50 95 60 80 70 C65 60 70 50 80 50"
+    },
+    {
+     "role": "dark",
+     "d": "M50 25 C55 25 58 30 50 35 V25"
+    },
+    {
+     "role": "light",
+     "d": "M48 22 L52 22"
+    },
+    {
+     "role": "line",
+     "d": "M10 80 Q50 90 90 80"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T20:54:30.406Z"
+  },
   {
    "ar": "فغمة",
    "en": "FAGHMAH",
