@@ -1,6 +1,156 @@
 {
- "updated": "2027-01-01T14:19:35.204Z",
+ "updated": "2027-01-01T15:13:08.879Z",
  "items": [
+  {
+   "ar": "صرح",
+   "en": "SARH",
+   "theme": "تراث القهوة",
+   "meaning": "البناء العالي المرتفع والمميز.",
+   "why": "يعطي شعوراً بالفخامة والشموخ كهدية قيمة.",
+   "risk": "قد يعتقد البعض أنه اسم لشركة مقاولات.",
+   "slogan": "صرحك في كل ميراد.",
+   "art": "A stylized bronze architectural arch inspired by Najdi palaces. The emblem features a dark recessed center to create depth, while the outer pillars are decorated with fine horizontal lines and triangular carvings.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 90 V 20 H 80 V 90 H 70 V 40 H 30 V 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 70 40 H 80 V 90 H 70 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 20 H 80"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 10 L 55 10 L 50 0 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T15:13:08.879Z"
+  },
+  {
+   "ar": "دوف",
+   "en": "DAWF",
+   "theme": "ذوق",
+   "meaning": "خلط الطيب أو القهوة بالهيل حتى تتمازج.",
+   "why": "يرمز لعملية تحضير القهوة المثالية والمزاج الموزون.",
+   "risk": "كلمة قصيرة جداً قد يسهل نسيانها.",
+   "slogan": "دوف نكهتك بيدك.",
+   "art": "A bronze pestle and mortar shown from an overhead perspective. The pestle is angled to imply movement, while the mortar features a thick outer rim with subtle traditional dotted patterns.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 75 15 95 35 95 60 C 95 85 75 95 50 95 C 25 95 5 85 5 60 C 5 35 25 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 25 C 70 25 85 40 85 60 C 85 80 70 85 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 40 C 45 35 55 35 55 40 L 55 70 C 55 75 45 75 45 70 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 40 C 30 30 50 25 70 40"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T15:13:08.879Z"
+  },
+  {
+   "ar": "صوح",
+   "en": "SAWH",
+   "theme": "حرارة وبرودة",
+   "meaning": "جانب الجبل المظلل والبارد.",
+   "why": "كناية عن حفظ البرودة والفيء داخل المق.",
+   "risk": "صعوبة تخيل المعنى دون العودة للمعجم.",
+   "slogan": "صوحك يبرد عليك.",
+   "art": "A bronze relief of a jagged mountain peak. One side is crafted with a deep textured shadow to represent the shaded 'Sawh', while the crest is polished to a brilliant shine.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 90 L 50 20 L 90 90 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 L 90 90 H 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 10 90 L 50 20"
+    },
+    {
+     "role": "line",
+     "d": "M 40 60 L 60 80"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T15:13:08.879Z"
+  },
+  {
+   "ar": "دفق",
+   "en": "DAFQ",
+   "theme": "شرب",
+   "meaning": "صب الماء أو السائل بقوة وتتابع.",
+   "why": "يدل على سلاسة الصب من المق وكرم الكمية.",
+   "risk": "قد يوحي بالاندفاع الزائد للسائل.",
+   "slogan": "دفق الهنا بصدرك.",
+   "art": "A dynamic bronze emblem depicting three curved fluid lines flowing from a single point. The lines are thick and polished, resembling a steady stream of liquid with minimalist aesthetic appeal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 20 C 40 20 60 40 60 80 H 40 C 40 50 30 40 10 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 40 80 H 60 C 60 60 50 40 40 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 25 C 40 25 50 35 50 60"
+    },
+    {
+     "role": "line",
+     "d": "M 70 30 C 80 40 80 70 70 80"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T15:13:08.879Z"
+  },
+  {
+   "ar": "دهمة",
+   "en": "DAHMA",
+   "theme": "ذوق",
+   "meaning": "السواد الشديد، وهو وصف للقهوة المركزة الصافية.",
+   "why": "تعكس قوة النكهة ولون القهوة الداكن المفضل في المقات الحرارية.",
+   "risk": "قد توحي بالظلمة، لكنها في القهوة رمز للجودة والتركيز.",
+   "slogan": "دهمة تخدر، وتعدل الكيف.",
+   "art": "A stylized bronze coffee bean medallion with a deep, dramatic central fissure. The smooth, curved surfaces catch light beautifully, emphasizing the bean's rich volume and representing the concentrated flavor stored within the thermal mug.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20C85 20 85 80 50 80C15 80 15 20 50 20Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 20C85 20 85 80 50 80L50 20Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 25C65 40 35 60 50 75"
+    },
+    {
+     "role": "light",
+     "d": "M30 40C30 35 35 35 35 40"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T15:13:08.879Z"
+  },
   {
    "ar": "ليفة",
    "en": "LEEFAH",
