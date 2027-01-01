@@ -1,6 +1,164 @@
 {
- "updated": "2027-01-01T11:58:54.689Z",
+ "updated": "2027-01-01T13:17:55.487Z",
  "items": [
+  {
+   "ar": "جعبة",
+   "en": "JABA",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء من جلد أو غيره لحفظ السهام أو المتاع.",
+   "why": "يشبّه المق بالجعبة التي تحفظ 'ذخيرة' الإنسان من القهوة يومياً.",
+   "risk": "وقع الكلمة قد يبدو حربياً لبعض الفئات.",
+   "slogan": "زهابك في جعبتك.",
+   "art": "A bronze emblem of a traditional leather pouch with visible heavy-duty stitching on the sides. The texture of the bronze mimics aged leather, with a simple Saudi geometric pattern at the center clasp.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 25 20 H 75 V 70 C 75 85 25 85 25 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 H 75 V 70 C 75 85 50 85 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 25 40 H 75 M 40 20 V 40 M 60 20 V 40"
+    },
+    {
+     "role": "light",
+     "d": "M 30 25 H 40 V 30 H 30 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T13:17:55.487Z"
+  },
+  {
+   "ar": "طرق",
+   "en": "TARQ",
+   "theme": "تراث القهوة",
+   "meaning": "صوت ضرب النجر أو دلالة على قدوم الضيف.",
+   "why": "يربط المق بذكريات اجتماع الأهل وصوت تحضير القهوة.",
+   "risk": "كلمة 'طرق' لها معانٍ متعددة قد تشتت المستهلك.",
+   "slogan": "جاك العلم.",
+   "art": "A luxury bronze censer (Mubkhara) with rising steam curls, viewed from a slightly elevated angle. The square base features traditional Najdi triangular cutouts, symbolizing hospitality and warmth.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 90 H 70 V 70 H 30 Z M 35 70 L 25 30 H 75 L 65 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 90 H 70 V 70 H 50 Z M 50 70 L 75 30 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 75 L 50 85 L 55 75 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 20 C 40 10 50 10 50 20 S 60 30 60 20"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T13:17:55.487Z"
+  },
+  {
+   "ar": "طاسة",
+   "en": "TASAH",
+   "theme": "تراث القهوة",
+   "meaning": "الطاسة هي إناء معدني تراثي صقيل كان يُقدم فيه الماء والشراب في البيوت السعودية.",
+   "why": "تستحضر ذكريات الضيافة المعدنية الصافية وتتناسب مع المق المصنوع من الستيل.",
+   "risk": "شديدة الارتباط بالبساطة التراثية وقد لا تعكس عصرية المنتج لبعض الفئات.",
+   "slogan": "طاسة الفخر.. في كفك دايم.",
+   "art": "A rounded bronze emblem featuring a relief of a traditional metallic coffee bowl with chiseled border accents, lit from top-left to cast realistic metallic shadows.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 15 35 L 85 35 C 85 65 70 80 50 80 C 30 80 15 65 15 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 35 L 85 35 C 85 65 70 80 50 80 L 50 35 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 20 42 L 25 48 L 30 42 L 35 48 L 40 42 L 45 48 L 50 42 L 55 48 L 60 42 L 65 48 L 70 42 L 75 48 L 80 42 L 80 40 L 20 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 18 37 C 22 50 28 65 42 74 C 32 67 22 52 20 37 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T13:17:55.487Z"
+  },
+  {
+   "ar": "لمظة",
+   "en": "LAMDHA",
+   "theme": "ذوق",
+   "meaning": "تذوق الشيء بطرف اللسان لاستكشاف نكهته وجماله.",
+   "why": "يركز على تقدير جودة القهوة المختصة وتذوق تفاصيل النكهة بتركيز عالٍ ومزاج رفيع.",
+   "risk": "الكلمة قد تبدو غير مألوفة للجيل الجديد في المدن الكبرى.",
+   "slogan": "لمظة تبهج خاطرك.",
+   "art": "A symmetrical bronze coffee bean with a deep, elegant curve carved into its center. The top-left edge reflects a sharp golden glint, contrasting with the dark, textured shadows on the lower half.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20 C20 20 20 80 50 80 C80 80 80 20 50 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 80 C70 80 75 60 70 40 L65 40 C65 60 60 75 50 75 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 20 C40 45 60 55 50 80"
+    },
+    {
+     "role": "light",
+     "d": "M35 35 Q45 25 55 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T13:17:55.487Z"
+  },
+  {
+   "ar": "خصفة",
+   "en": "KHASFA",
+   "theme": "تراث القهوة",
+   "meaning": "وعاء مصنوع من سعف النخل المحبوك يستخدم لحفظ حبوب البن أو التمر.",
+   "why": "يرتبط بمرحلة تخزين البن وحفظ جودته، مما يجعله اسماً مناسباً لوعاء يحفظ جودة المشروب.",
+   "risk": "ارتباطها الشائع بوعاء التمر قد يشتت الانتباه عن القهوة قليلاً.",
+   "slogan": "قهوتك من قلب الخصفة.",
+   "art": "An isometric bronze basket showing a tightly woven pattern. The rim is decorated with engraved Najdi triangles, while the overall metallic finish glows with a warm, golden bronze light.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 35 H80 L70 85 H30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M60 35 H80 L70 85 H55 Z"
+    },
+    {
+     "role": "line",
+     "d": "M40 35 L45 85"
+    },
+    {
+     "role": "line",
+     "d": "M50 35 V85"
+    },
+    {
+     "role": "line",
+     "d": "M60 35 L55 85"
+    },
+    {
+     "role": "light",
+     "d": "M25 40 H75"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T13:17:55.487Z"
+  },
   {
    "ar": "علاب",
    "en": "ILAAB",
