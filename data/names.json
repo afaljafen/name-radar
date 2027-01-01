@@ -1,6 +1,306 @@
 {
- "updated": "2027-01-01T15:13:08.879Z",
+ "updated": "2027-01-01T17:02:57.433Z",
  "items": [
+  {
+   "ar": "سيب",
+   "en": "SEEB",
+   "theme": "شرب",
+   "meaning": "السيب هو الماء الجاري المنساب والخير المندفق.",
+   "why": "يعكس انسيابية انسكاب القهوة وسلاسة الشرب من المق الحراري.",
+   "risk": "اسم قصير جداً قد يتشابه مع كلمات عامية أخرى.",
+   "slogan": "سيب الكيف ما ينقطع",
+   "art": "Embossed bronze badge showing a stylized liquid drop icon surrounded by steam waves, rendered at a eye-level angle with ornate Saudi Sadu zig-zag border details.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 30 40 25 55 25 65 C 25 78 36 85 50 85 C 64 85 75 78 75 65 C 75 55 70 40 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 70 40 75 55 75 65 C 75 78 64 85 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 35 C 40 50 38 60 38 66 C 38 73 43 77 50 77 C 57 77 62 73 62 66 C 62 60 60 50 50 35 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 33 55 C 30 62 33 72 40 78 C 34 74 30 65 33 55 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "ذاكية",
+   "en": "THAKYAH",
+   "theme": "ذوق",
+   "meaning": "الذاكية هي رائحة الطيب الفواحة التي تملأ الأرجاء.",
+   "why": "يعبر عن احتباس عبق القهوة السعودية وانطلاقه عند فتح الوعاء.",
+   "risk": "قد تبدو نغمة الاسم قريبة من الأسماء الشخصية المؤنثة.",
+   "slogan": "قهوتك ذاكية طول اليوم",
+   "art": "Embossed bronze medallion showing a cardamom pod icon oriented vertically at a side angle, adorned with subtle desert rosettes carved along the rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 30 30 25 50 35 75 L 50 85 L 65 75 C 75 50 70 30 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 L 50 85 L 65 75 C 75 50 70 30 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 V 75 M 40 35 C 45 50 45 60 40 70 M 60 35 C 55 50 55 60 60 70"
+    },
+    {
+     "role": "light",
+     "d": "M 35 32 C 30 45 32 60 38 70 C 32 60 30 45 35 32 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "سحارة",
+   "en": "SUHARAH",
+   "theme": "تراث القهوة",
+   "meaning": "السحارة هي الصندوق التراثي المحكم لحفظ نفائس أدوات القهوة.",
+   "why": "رمزيتها تعني حفظ حرارة القهوة كما تحفظ السحارة النفائس.",
+   "risk": "قد توحي بالصناديق الخشبية الكبيرة أكثر من المق الشخصي.",
+   "slogan": "احفظ كيفك في سحارة",
+   "art": "Embossed bronze medallion showing a heritage treasure chest icon rendered at a dynamic angle, highlighted with traditional Saudi brass latch details.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 30 H 80 V 75 H 20 Z M 20 30 C 20 20 35 15 50 15 C 65 15 80 20 80 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 65 15 80 20 80 30 V 75 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 45 H 55 V 60 H 45 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 23 32 V 72 H 28 V 32 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "برمة",
+   "en": "BURMAH",
+   "theme": "حفظ الماء",
+   "meaning": "إناء حجري قديم يُستخدم لحفظ وتبريد السوائل.",
+   "why": "يعزز فكرة الحفظ والمتانة التي يوفرها الستيل الحراري.",
+   "risk": "اسم تقليدي جداً قد لا يروق للباحثين عن الحداثة المطلقة.",
+   "slogan": "برمة زمان.. بجودة هالحين.",
+   "art": "A sturdy bronze depiction of a rounded stone pot with two small decorative handles. The base is flat, and the surface shows a hammered metal texture, reflecting light like traditional Saudi hand-crafted cookware from the central region.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 40 C 30 80 70 80 70 40 H 80 V 30 H 20 V 40 H 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 V 75 C 65 75 70 60 70 40 H 50 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 45 L 15 50 M 80 45 L 85 50"
+    },
+    {
+     "role": "light",
+     "d": "M 35 35 H 40"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "شروى",
+   "en": "SHARWA",
+   "theme": "تراث القهوة",
+   "meaning": "المثل والقيمة، وتستخدم للمدح (شروى الطيب).",
+   "why": "مناسب جداً كهدية فخمة تعبر عن تقدير المهدى إليه.",
+   "risk": "ارتباطها بكلمة شراء قد يربك البعض.",
+   "slogan": "شروى الطيب مثلك.",
+   "art": "A bronze medallion featuring a balanced pair of scales with a palm frond silhouette in the background. The design is symmetrical and clean, representing justice and quality, with a polished outer ring that catches the light brilliantly.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 45 20 H 55 V 80 H 45 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 20 30 L 80 30"
+    },
+    {
+     "role": "ink",
+     "d": "M 15 50 L 25 50 L 20 60 Z M 75 50 L 85 50 L 80 60 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 47 25 V 75"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "نفجة",
+   "en": "NAFJAH",
+   "theme": "ذوق",
+   "meaning": "انتشار رائحة القهوة الزكية في المكان.",
+   "why": "يركز على التجربة الحسية وجمال رائحة الهيل والبن.",
+   "risk": "قد تتشابه كتابتها مع كلمة نفخة.",
+   "slogan": "نفجة هيل تقعد الراس.",
+   "art": "A circular bronze emblem showing five stylized S-shaped lines rising vertically to represent escaping steam or aroma. The lines vary in thickness, and the base is a simple curved line suggesting the rim of a premium mug.",
+   "shapes": [
+    {
+     "role": "line",
+     "d": "M 30 60 C 20 50 40 40 30 30 M 50 70 C 40 60 60 50 50 40 M 70 60 C 60 50 80 40 70 30"
+    },
+    {
+     "role": "ink",
+     "d": "M 20 80 C 40 90 60 90 80 80 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 85 C 60 85 80 80 80 80 H 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 45 45 L 47 47"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "غدوة",
+   "en": "GHADWA",
+   "theme": "شرب",
+   "meaning": "المرة من الغدو وهو الشرب أو الأكل أول الصباح.",
+   "why": "يناسب القهوة السعودية التي تعتبر ركيزة أساسية في روتين الصباح.",
+   "risk": "قد يربطها البعض بالوقت فقط وليس بفعل الاستمتاع بالمشروب.",
+   "slogan": "عشان يومك يبدأ صح.",
+   "art": "A bronze emblem featuring a stylized coffee cup silhouette with a rising sun behind it, seen from a side angle. It incorporates Najdi triangular patterns along the base, symbolizing the first refreshing drink of the desert morning.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 70 15 85 30 85 50 C 85 70 70 85 50 85 C 30 85 15 70 15 50 C 15 30 30 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 15 C 70 15 85 30 85 50 C 85 70 70 85 50 85 L 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 45 H 65 V 65 C 65 70 60 75 50 75 C 40 75 35 70 35 65 V 45 Z M 30 30 C 35 25 40 25 45 30 M 55 30 C 60 25 65 25 70 30"
+    },
+    {
+     "role": "light",
+     "d": "M 30 35 C 35 20 65 20 70 35 L 68 37 C 63 25 37 25 32 37 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "هنوة",
+   "en": "HANWA",
+   "theme": "ذوق",
+   "meaning": "المتعة والسرور وما يهنأ به الإنسان من طعام وشراب.",
+   "why": "يعزز من تجربة الاستمتاع بمذاق القهوة والهيل كهدية تمنح البهجة.",
+   "risk": "وقع الاسم ناعم جداً مما قد يجعله يبدو منتجاً نسائياً فقط.",
+   "slogan": "هنوة في كل رشفة.",
+   "art": "A luxurious bronze seal depicting a single cardamom pod with fine textures, tilted at a forty-five-degree angle. The design features traditional Saudi engraving details on the pod’s surface, representing the depth of aroma and flavor.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 20 C 70 20 80 40 80 60 C 80 85 65 90 50 90 C 35 90 20 85 20 60 C 20 40 30 20 50 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 C 65 20 80 40 80 60 C 80 85 65 90 50 90 L 50 20 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 48 30 V 80 M 35 45 L 45 50 M 35 65 L 45 70 M 65 45 L 55 50 M 65 65 L 55 70"
+    },
+    {
+     "role": "light",
+     "d": "M 35 35 C 40 25 50 25 55 35 L 53 37 C 48 30 42 30 37 37 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "جوبة",
+   "en": "JUBA",
+   "theme": "تراث القهوة",
+   "meaning": "الفراغ في وسط البيت أو الساحة التي يجتمع فيها الناس.",
+   "why": "القهوة هي محور الجمعات في البيوت السعودية، والمق رفيق هذه اللحظات.",
+   "risk": "الكلمة قديمة وقد لا يعرف جيل الشباب معناها المعماري فوراً.",
+   "slogan": "راعي المجمع والجمعة.",
+   "art": "A majestic bronze emblem of a traditional Najdi window frame with intricate geometric cutouts. The perspective is frontal, capturing the architectural heritage and the airy openness of a classic Saudi courtyard.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 20 H 80 V 80 H 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 20 H 80 V 80 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 35 H 65 V 65 H 35 Z M 40 40 H 45 V 45 H 40 Z M 55 40 H 60 V 45 H 55 Z M 40 55 H 45 V 60 H 40 Z M 55 55 H 60 V 60 H 55 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 20 H 80 L 78 22 H 22 V 78 L 20 80 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
+  {
+   "ar": "هدأة",
+   "en": "HADA",
+   "theme": "حرارة وبرودة",
+   "meaning": "السكون والوقت الذي يبرد فيه الجو وتسكن فيه الحركة.",
+   "why": "مثالي لمق يحافظ على برودة المشروب أو حرارته في أوقات الاسترخاء.",
+   "risk": "الهدأة قد توحي بالبطء بينما القهوة غالباً مرتبطة بالنشاط.",
+   "slogan": "هدأة بال مع كل كُوب.",
+   "art": "A polished bronze seal showing a Bedouin tent silhouette nestled under a large, glowing star. The scene captures the tranquility of the desert night, with a subtle breeze effect rendered in elegant metallic lines.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 10 70 L 50 30 L 90 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 30 L 90 70 H 50 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 45 70 V 55 H 55 V 70"
+    },
+    {
+     "role": "light",
+     "d": "M 48 10 C 52 10 52 15 50 20 C 48 15 48 10 50 10 Z M 45 15 H 55 M 50 12 V 18"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:02:57.433Z"
+  },
   {
    "ar": "صرح",
    "en": "SARH",
