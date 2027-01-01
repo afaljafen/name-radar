@@ -1,6 +1,168 @@
 {
- "updated": "2027-01-01T10:07:35.484Z",
+ "updated": "2027-01-01T11:09:17.182Z",
  "items": [
+  {
+   "ar": "لذاذ",
+   "en": "LADHADH",
+   "theme": "ذوق",
+   "meaning": "ما كان شهياً ومستساغاً من الشراب.",
+   "why": "اسم يدل على الجودة والمتعة الحسية التي توفرها القهوة المختصة في هذا المق.",
+   "risk": "صعوبة نطق حرف الذال المكرر لغير العرب.",
+   "slogan": "طعم يروق لك.",
+   "art": "Luxury bronze emblem featuring a stylized coffee cup with three elegant steam lines curling into tiny floral shapes, highlighting the refined taste and rich aroma of traditional coffee.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 70 L 70 70 L 85 30 L 15 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 70 L 70 70 L 85 30 L 65 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 40 25 C 40 10 45 10 45 25 M 50 20 C 50 5 55 5 55 20 M 60 25 C 60 10 65 10 65 25"
+    },
+    {
+     "role": "light",
+     "d": "M 20 35 L 30 65"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T11:09:17.182Z"
+  },
+  {
+   "ar": "قرس",
+   "en": "QARAS",
+   "theme": "حرارة وبرودة",
+   "meaning": "البرد الشديد الذي يجمد الماء.",
+   "why": "اسم قوي وقصير يعبر عن كفاءة المق الاستثنائية في حفظ المشروبات الباردة جداً.",
+   "risk": "وقعه الصوتي قد يبدو ثقيلاً أو حاداً.",
+   "slogan": "يبرد على قلبك.",
+   "art": "A sharp bronze seal depicting a crystalline frost pattern centered within a heavy ring, with mirrored facets symbolizing the mug's superior ability to maintain freezing temperatures.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 85 30 L 85 70 L 50 90 L 15 70 L 15 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 50 90 L 85 70 L 85 30 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 30 V 70 M 35 40 L 65 60 M 35 60 L 65 40"
+    },
+    {
+     "role": "light",
+     "d": "M 20 35 L 45 20"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T11:09:17.182Z"
+  },
+  {
+   "ar": "سجة",
+   "en": "SAJJAH",
+   "theme": "ذوق",
+   "meaning": "الاستمتاع بلحظة من الهدوء والراحة بعيداً عن المشاغل.",
+   "why": "القهوة هي رفيقة السجة والهدوء، والمق يسمح لك بأخذها معك في أي مكان.",
+   "risk": "كلمة عامية قد لا تفهم في بعض الأقاليم العربية الأخرى.",
+   "slogan": "سجة تضبط يومك.",
+   "art": "Elegant bronze emblem featuring a crescent moon positioned above a small, stylized campfire, symbolizing the perfect mood for evening coffee and the relaxation of a calm desert night.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 10 10 10 90 50 90 C 90 90 90 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 70 10 70 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 30 C 60 30 60 70 40 70 C 50 70 50 30 40 30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 30 25 Q 40 20 50 25"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T11:09:17.182Z"
+  },
+  {
+   "ar": "هفهف",
+   "en": "HAFHAF",
+   "theme": "حرارة وبرودة",
+   "meaning": "النسيم البارد اللطيف الذي يخفف الحرارة.",
+   "why": "يوحي بالانتعاش والراحة، مما يجعله مثالياً لمق يحافظ على برودة الماء والعصائر.",
+   "risk": "تكرار الحروف قد يجعل الاسم يبدو كأنه صوتي وليس وصفياً.",
+   "slogan": "نسيم يروق المزاج.",
+   "art": "Circular bronze logo with fluid, sweeping lines representing a cool desert breeze, contained within a minimalist ring to suggest the preservation of temperature and refreshing comfort.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 10 10 10 90 50 90 C 90 90 90 10 50 10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 30 40 Q 50 30 70 40 M 30 50 Q 50 40 70 50 M 30 60 Q 50 50 70 60"
+    },
+    {
+     "role": "dark",
+     "d": "M 70 20 Q 85 50 70 80"
+    },
+    {
+     "role": "light",
+     "d": "M 25 30 Q 15 50 25 70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T11:09:17.182Z"
+  },
+  {
+   "ar": "سلسال",
+   "en": "SALSAL",
+   "theme": "شرب",
+   "meaning": "الشراب العذب السهل السائغ الانسياب في الحلق الذي يروي ويستلذ به الشارب.",
+   "why": "يعبر عن انسيابية القهوة وسهولة الشرب من المق الحراري دون عناء.",
+   "risk": "قد يتوهم البعض للوهلة الأولى أنه مرتبط بالحُلي والمجوهرات بدلاً من المشروبات.",
+   "slogan": "سلسال الكيف ينزل على الروح",
+   "art": "A luxurious embossed bronze badge featuring a traditional Saudi finjan coffee cup receiving a smooth liquid stream. View from a subtle front perspective, adorned with geometric Najdi triangular engravings along the ceramic body.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M25 40 L75 40 C72 70 62 82 50 82 C38 82 28 70 25 40 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M38 82 H62 V86 C62 88 58 90 50 90 C42 90 38 88 38 86 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 40 L75 40 C72 70 62 82 50 82 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M25 40 C25 35 75 35 75 40 C75 45 25 45 25 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M45 10 C45 20 48 25 48 38 H52 C52 25 49 20 49 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M35 55 L50 67 L65 55 L60 52 L50 60 L40 52 Z"
+    },
+    {
+     "role": "light",
+     "d": "M28 42 C30 65 38 75 46 78 C44 75 33 65 32 42 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T11:09:17.182Z"
+  },
   {
    "ar": "أدمة",
    "en": "ADMA",
