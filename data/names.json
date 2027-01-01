@@ -1,6 +1,32 @@
 {
- "updated": "2027-01-01T13:17:55.487Z",
+ "updated": "2027-01-01T14:19:35.204Z",
  "items": [
+  {
+   "ar": "ليفة",
+   "en": "LEEFAH",
+   "theme": "تراث القهوة",
+   "meaning": "ليف النخلة الذي يوضع في فم الدلة لتصفية القهوة.",
+   "why": "مرتبطة بأصالة القهوة السعودية وتجهيزها اليدوي التقليدي.",
+   "risk": "قد يتبادر للذهن ليفة الاستحمام عند البعض.",
+   "slogan": "صافي مثل نيتك.",
+   "art": "A circular bronze plaque with a high-relief texture resembling interwoven palm fibers. The pattern is dense and organic, centered within a smooth metallic ring, symbolizing filtration and the purity of the coffee ritual.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 28 10 10 28 10 50 S 28 90 50 90 S 90 72 90 50 S 72 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 20 50 H 80 M 50 20 V 80 M 30 30 L 70 70 M 70 30 L 30 70"
+    },
+    {
+     "role": "light",
+     "d": "M 15 35 C 20 20 40 15 50 15 V 10 C 35 10 15 25 15 45 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T14:19:35.204Z"
+  },
   {
    "ar": "جعبة",
    "en": "JABA",
