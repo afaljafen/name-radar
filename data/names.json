@@ -1,6 +1,142 @@
 {
- "updated": "2027-01-01T07:27:15.139Z",
+ "updated": "2027-01-01T09:07:16.413Z",
  "items": [
+  {
+   "ar": "سحلة",
+   "en": "SAHLAH",
+   "theme": "حفظ الماء",
+   "meaning": "السحلة هي إناء الشرب المعدني العميق المعروف في التراث السعودي.",
+   "why": "يجسد معدن المق المقاوم للصدأ ومفهوم وعاء الشرب الفاخر والمستدام.",
+   "risk": "قد يجهل معناه التراثي الدقيق أفراد الجيل الشاب.",
+   "slogan": "سحلة معدن تحفظ روائك.",
+   "art": "A heavy bronze medallion showing a traditional brass Sahlah bowl angled upward, engraved with vertical Najdi ribbed lines and a gleaming polished metal finish.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 16 C 68 16 84 32 84 50 C 84 68 68 84 50 84 C 32 84 16 68 16 50 C 16 32 32 16 50 16 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 22 45 C 22 75 78 75 78 45 L 72 38 L 28 38 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 38 L 72 38 L 78 45 C 78 75 50 75 50 38 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 40 C 40 37 60 37 70 40 C 60 43 40 43 30 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 46 C 26 60 35 68 40 70 C 32 64 26 56 25 46 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T09:07:16.413Z"
+  },
+  {
+   "ar": "ري",
+   "en": "RAYY",
+   "theme": "شرب",
+   "meaning": "الارتواء التام بعد عطش شديد والوصول لحالة الاكتفاء من الماء.",
+   "why": "يعبر عن الوظيفة الجوهرية للمق وهي إرواء المستخدم بمشروبه المفضل في أي وقت.",
+   "risk": "قصر الكلمة الشديد قد يجعلها غير ملفتة في لوحات المحلات الكبيرة.",
+   "slogan": "ريٍّ يروي روحك.",
+   "art": "A bronze seal featuring three concentric polished ripples emanating from a central Saudi star point, viewed from above to symbolize the moment of quenching thirst in a deep vessel.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 15 C69 15 85 31 85 50 C85 69 69 85 50 85 C31 85 15 69 15 50 C15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 25 C64 25 75 36 75 50 C75 64 64 75 50 75 C36 75 25 64 25 50 C25 36 36 25 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M30 30 C35 25 45 25 50 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T09:07:16.413Z"
+  },
+  {
+   "ar": "مزلة",
+   "en": "MAZLAH",
+   "theme": "تراث القهوة",
+   "meaning": "الدلة التي يُسكب فيها صافي القهوة بعد غليها لتُقدم للضيوف.",
+   "why": "تمثل المرحلة النهائية والراقية من إعداد القهوة السعودية وتكريم الضيف.",
+   "risk": "قد يشتبه نطقها مع كلمة 'مزلاج' لدى بعض اللهجات.",
+   "slogan": "مزلة أهل الكيف.",
+   "art": "A luxurious bronze Dallah silhouette with a long, elegant spout and a large curved handle, featuring a series of small embossed triangles at the base.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M40 85 L60 85 L65 40 L35 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 85 L60 85 L65 40 L50 40 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M35 40 C30 35 30 20 50 15 C70 20 70 35 65 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M65 50 C85 50 85 80 60 80"
+    },
+    {
+     "role": "line",
+     "d": "M35 50 L15 35 L35 45"
+    },
+    {
+     "role": "light",
+     "d": "M45 25 C50 20 55 20 60 25"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T09:07:16.413Z"
+  },
+  {
+   "ar": "وقيد",
+   "en": "WAQEED",
+   "theme": "حرارة وبرودة",
+   "meaning": "النار المشتعلة أو الوقود الذي يحفظ دوام الحرارة.",
+   "why": "يعبر عن قدرة المق الفائقة على حبس الحرارة وإبقاء المشروب ساخناً.",
+   "risk": "يحمل نبرة قوية قد لا تناسب الهدايا الرقيقة والناعمة.",
+   "slogan": "وقيدٍ ما طفى.",
+   "art": "A bronze stylized flame composed of three sharp vertical blades of varying heights, emerging from a solid semi-circular base representing a traditional clay stove.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M20 80 C20 90 80 90 80 80 L80 70 L20 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 80 L80 80 L80 70 L50 70 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M50 10 C60 40 70 50 70 70 L30 70 C30 50 40 40 50 10 Z"
+    },
+    {
+     "role": "light",
+     "d": "M45 30 C50 20 55 20 55 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T09:07:16.413Z"
+  },
   {
    "ar": "غبوق",
    "en": "GHABOOK",
