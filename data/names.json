@@ -1,6 +1,142 @@
 {
- "updated": "2027-01-01T17:02:57.433Z",
+ "updated": "2027-01-01T17:52:48.511Z",
  "items": [
+  {
+   "ar": "راوية",
+   "en": "RAWEYAH",
+   "theme": "حفظ الماء",
+   "meaning": "الراوية هي الوعاء الكبير المتين الذي يحفظ الماء والشراب في الرحلات والتنقل.",
+   "why": "اسم تراثي قوي يرمز لحفظ السوائل والحرارة في الحل والترحال يومياً.",
+   "risk": "الكلمة لها معنى آخر يرتبط برواية الأحاديث والقصص.",
+   "slogan": "تروي يومك وين ما تروح",
+   "art": "A luxury bronze badge displaying a traditional leather water skin vessel with tied leather cords and brass stoppers, rendered with deep relief textures and authentic Saudi heritage craftsmanship.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 30 C20 50 25 80 50 85 C75 80 80 50 70 30 C65 20 55 15 50 15 C45 15 35 20 30 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 15 C55 15 65 20 70 30 C80 50 75 80 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M25 50 L75 50 L73 56 L27 56 Z"
+    },
+    {
+     "role": "light",
+     "d": "M32 25 C38 18 48 18 45 28 C38 27 30 32 32 25 Z"
+    },
+    {
+     "role": "line",
+     "d": "M40 20 L30 12"
+    },
+    {
+     "role": "line",
+     "d": "M60 20 L70 12"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:52:48.511Z"
+  },
+  {
+   "ar": "مشب",
+   "en": "MASHAB",
+   "theme": "تراث القهوة",
+   "meaning": "المَشَب هو الموقد والمكان التراثي المخصص لإشعال النار وإعداد القهوة وإكرام الضيوف.",
+   "why": "يعكس دلالة الأصالة وحرارة القهوة السعودية المحضرة على أصولها.",
+   "risk": "مرتبط في الأذهان بالمجالس الشعبية التراثية أكثر من المقات الحديثة.",
+   "slogan": "دفا المشب.. في يدك",
+   "art": "An embossed bronze emblem portraying a classic Najdi fire hearth with stepped triangular pinnacle arches and rising flames, crafted with sharp geometric bevels and warm metallic highlights.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M15 85 L50 15 L85 85 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 15 L85 85 L50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M35 85 L50 50 L65 85 Z"
+    },
+    {
+     "role": "light",
+     "d": "M18 83 L48 20 L50 20 L22 85 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50 45 Q55 35 50 28 Q45 35 50 45 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:52:48.511Z"
+  },
+  {
+   "ar": "منهل",
+   "en": "MANHAL",
+   "theme": "شرب",
+   "meaning": "المَنْهَل هو موضع الشرب ومورد الماء العذب الذي يرتوي منه الناس.",
+   "why": "يمثل المق كمورد شخصي يومي للشرب والارتواء بالقهوة والمشروبات.",
+   "risk": "اسم مذكر متداول أحياناً كاسم علم شخصي.",
+   "slogan": "منهلك الدايم للروقان",
+   "art": "A luxury embossed bronze circular emblem showing a traditional stone desert well with a rope pulley and stylized water ripples, framed by an elegant Saudi heritage rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 C28 90 10 72 10 50 C10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 10 C72 10 90 28 90 50 C90 72 72 90 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 25 C64 25 75 36 75 50 C75 64 64 75 50 75 C36 75 25 64 25 50 C25 36 36 25 50 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M20 20 C35 12 65 12 40 22 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50 25 V50"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-01T17:52:48.511Z"
+  },
+  {
+   "ar": "ورة",
+   "en": "WARRA",
+   "theme": "حرارة وبرودة",
+   "meaning": "شدة وهج النار وحرارتها",
+   "why": "يعكس قدرة المق الفولاذي على حفظ حرارة القهوة كأنها توها طالعة من النار",
+   "risk": "ثقيلة في النطق قليلاً بسبب الشدّة على الراء",
+   "slogan": "قهوتك دايم حارّة",
+   "art": "A striking bronze emblem of a stylized, sharp flame symbolizing intense heat, captured from a front perspective with radial brushed-metal lines suggesting energy emanating from the center.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 70 40 90 50 90 75 C 90 95 10 95 10 75 C 10 50 30 40 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 60 40 90 50 90 75 C 90 95 50 95 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 70 C 40 60 60 60 60 70 C 60 85 40 85 40 70 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 30 60 C 25 70 30 85 40 90"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-01T17:52:48.511Z"
+  },
   {
    "ar": "سيب",
    "en": "SEEB",
