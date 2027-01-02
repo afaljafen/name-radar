@@ -1,6 +1,188 @@
 {
- "updated": "2027-01-02T09:56:48.976Z",
+ "updated": "2027-01-02T10:55:40.684Z",
  "items": [
+  {
+   "ar": "طعمة",
+   "en": "TOAMAH",
+   "theme": "ذوق",
+   "meaning": "الطُّعْمَة هي اللذة والحظ الوافر من الطعم والجاه والنكهة الطيبة.",
+   "why": "ترتبط بمذاق القهوة السعودية الأصيلة ونكهة الهيل والبن الفاخر.",
+   "risk": "قد تُفهم بمعنى الطعام العام بدلاً من الطعم واللذة الخاصة بالقهوة.",
+   "slogan": "طعمة الكيف اللي تدورها",
+   "art": "A luxury embossed bronze seal featuring a stylized whole coffee bean emitting aromatic scent waves, angled at three-quarters view, decorated with authentic Saudi Sadu weaving linear patterns along the outer edge.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 80 10 90 40 90 60 C 90 85 65 90 50 90 C 20 90 10 60 10 40 C 10 15 35 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 80 10 90 40 90 60 C 90 85 65 90 50 90 C 50 70 60 40 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 35 35 65 65 50 85 C 53 85 55 84 55 80 C 67 62 37 38 52 15 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 25 C 35 18 45 15 50 15 C 40 18 30 25 22 35 C 18 45 18 55 22 40 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 8 C 45 3 55 3 65 8"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T10:55:40.684Z"
+  },
+  {
+   "ar": "محمس",
+   "en": "MAHMAS",
+   "theme": "تراث القهوة",
+   "meaning": "المَحْمَس هو أداة تحميس البن وإعداده على جمر الضو التراثية.",
+   "why": "يرتبط مباشرة بأصل صنع القهوة وحرفية تحميس الحبة السعودية.",
+   "risk": "اسم ذو طابع فني قديم قد يبدو تقليدياً للجيل الشاب.",
+   "slogan": "من المحمس لمقك.. كيف أصيل",
+   "art": "A luxury embossed bronze seal presenting a traditional long-handled coffee roaster pan containing roasted beans, isometric top angle, embellished with classic Najdi carved geometric lines on the handle.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 25 C 55 25 75 35 75 55 C 75 75 55 85 30 85 C 15 85 10 70 10 55 C 10 35 15 25 30 25 Z M 70 50 L 95 45 L 95 55 L 70 60 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 30 25 C 55 25 75 35 75 55 C 75 75 55 85 30 85 L 30 55 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 32 40 C 38 40 42 45 42 50 C 42 55 38 60 32 60 C 26 60 22 55 22 50 C 22 45 26 40 32 40 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 20 30 C 35 27 50 28 65 33 C 55 30 38 29 22 33 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 68 55 L 92 50"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T10:55:40.684Z"
+  },
+  {
+   "ar": "قور",
+   "en": "QAWR",
+   "theme": "حرارة وبرودة",
+   "meaning": "القَوْر هو الجبل المستدير المرتفع المنعزل، وظلّه المديد البارد الدائم وسط الرمضاء.",
+   "why": "يعكس صلابة الستيل كالصخر وقدرته الفائقة على حبس البرودة والحرارة كظل الجبل الراسخ.",
+   "risk": "كلمة جزلة وقصيرة جدًا قد تحتاج ترويجًا لربطها المباشر بحفظ المشروبات.",
+   "slogan": "ثابت على حرّه وبرده",
+   "art": "A bold circular bronze plaque featuring a stylized sunburst bisected by a sharp cooling crystalline apex, set over a solid stone-cut horizon with micro-beveled relief.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 12 C70 12 88 30 88 50 C88 70 70 88 50 88 C30 88 12 70 12 50 C12 30 30 12 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 12 C70 12 88 30 88 50 C88 70 70 88 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M50 24 L56 42 L74 50 L56 58 L50 76 L44 58 L26 50 L44 42 Z"
+    },
+    {
+     "role": "light",
+     "d": "M20 30 C28 20 38 16 50 14 C36 18 26 24 20 30 Z"
+    },
+    {
+     "role": "line",
+     "d": "M50 20 V80 M20 50 H80"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T10:55:40.684Z"
+  },
+  {
+   "ar": "زهوة",
+   "en": "ZAHWAH",
+   "theme": "ذوق",
+   "meaning": "النضارة والبهجة وطيب المزاج والطعم الطازج الزاهي.",
+   "why": "يعكس نكهة القهوة السعودية الفاخرة بالهيل والزعفران التي تبهج المزاج.",
+   "risk": "اسم قريب من الأسماء الأنثوية الشائعة مما يتطلب إبراز طابعه الفاخر.",
+   "slogan": "زهوة طعم.. تزين يومك",
+   "art": "A luxurious embossed bronze emblem displaying a stylized cardamom pod merged with a coffee bean at its core. Straight front angle with rich metallic sheen, surrounded by fine Najdi triangular relief patterns on a coin base.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72.09 10 90 27.91 90 50 C 90 72.09 72.09 90 50 90 C 27.91 90 10 72.09 10 50 C 10 27.91 27.91 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 69.33 15 85 30.67 85 50 C 85 69.33 69.33 85 50 85 C 30.67 85 15 69.33 15 50 C 15 30.67 30.67 15 50 15 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 25 C 70 35 70 65 50 75 C 30 65 30 35 50 25 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 25 C 70 35 70 65 50 75 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 28 C 45 40 55 60 50 72 C 51 60 43 40 50 28 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 26 26 C 33 19 41 16 50 16 C 39 16 29 21 23 29 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T10:55:40.684Z"
+  },
+  {
+   "ar": "وفادة",
+   "en": "WAFADAH",
+   "theme": "تراث القهوة",
+   "meaning": "استقبال الضيوف وإكرامهم بالقهوة السعودية والترحيب الأصيل.",
+   "why": "يناسب المق الذي يقدم كهدية فاخرة تعبر عن الحفاوة السعودية والكرم.",
+   "risk": "طوله خمسة حروف مما يجعله أطول قليلاً من الكلمات الثلاثية والرباعية.",
+   "slogan": "قدرك كبير.. وقهوتك تمس الرأس",
+   "art": "An elegant embossed bronze coin emblem depicting a classic Saudi Dallah coffee pot with its curved spout. Front view with sculpted metallic highlights, framed by historic Najdi geometric carvings along the raised outer border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72.09 10 90 27.91 90 50 C 90 72.09 72.09 90 50 90 C 27.91 90 10 72.09 10 50 C 10 27.91 27.91 10 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 15 C 69.33 15 85 30.67 85 50 C 85 69.33 69.33 85 50 85 C 30.67 85 15 69.33 15 50 C 15 30.67 30.67 15 50 15 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 46 25 L 54 25 L 52 38 C 60 42 62 55 58 65 L 62 72 L 38 72 L 42 65 C 38 55 40 42 48 38 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 25 L 54 25 L 52 38 C 60 42 62 55 58 65 L 62 72 L 50 72 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 44 42 C 34 38 30 28 32 24 L 36 28 C 34 34 40 38 45 44 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 56 42 C 68 42 70 60 56 64"
+    },
+    {
+     "role": "light",
+     "d": "M 25 25 C 32 18 41 14 50 14 C 40 14 30 19 23 27 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T10:55:40.684Z"
+  },
   {
    "ar": "مقدح",
    "en": "MIQDAH",
