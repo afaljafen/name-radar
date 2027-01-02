@@ -1,6 +1,184 @@
 {
- "updated": "2027-01-02T07:15:21.048Z",
+ "updated": "2027-01-02T08:12:34.800Z",
  "items": [
+  {
+   "ar": "مرشف",
+   "en": "MARSHAF",
+   "theme": "شرب",
+   "meaning": "المرشف هو موضع الشرب والارتواء بكل هدوء ولذة.",
+   "why": "يلائم المق الحراري كونه الأداة المثالية لارتشاف القهوة الدافئة في كل مكان.",
+   "risk": "تقارب نطق الكلمة مع مصطلحات لغوية أخرى قد يستدعي التوضيح في البداية.",
+   "slogan": "كل مرشف يروي كيفك.",
+   "art": "A circular bronze metallic seal showcasing a traditional Finjan cup icon with delicate rising steam curves, front view, adorned with engraved Saudi Najdi geometric borders.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 72 10 90 28 90 50 C 90 72 72 90 50 90 C 28 90 10 72 10 50 C 10 28 28 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 90 C 72 90 90 72 90 50 C 90 35 82 22 70 15 C 82 30 80 65 60 82 C 56 86 53 88 50 90 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 30 45 L 70 45 L 62 72 C 60 78 40 78 38 72 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 32 47 L 68 47 L 61 70 C 58 75 42 75 39 70 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 47 L 68 47 L 61 70 C 56 75 50 73 50 47 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 42 38 C 42 30 48 28 45 22"
+    },
+    {
+     "role": "line",
+     "d": "M 58 38 C 58 30 64 28 61 22"
+    },
+    {
+     "role": "light",
+     "d": "M 22 25 C 32 16 48 14 58 15 C 43 17 28 25 20 38 C 20 33 21 28 22 25 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T08:12:34.800Z"
+  },
+  {
+   "ar": "رومة",
+   "en": "RUMAH",
+   "theme": "ذوق",
+   "meaning": "خلاصة الشيء وأفضل ما فيه، وتطلق على مخ العظم.",
+   "why": "تشير إلى أن القهوة داخل هذا المق هي الخلاصة والصفوة في المذاق.",
+   "risk": "كلمة فصحى نادرة قد تحتاج لشرح المعنى في البداية.",
+   "slogan": "خذ رومة الكيف.",
+   "art": "A thick, luxurious bronze coffee bean centered at a slanted angle. The bean features a deep, dark-engraved central split and fine horizontal texture lines across its surface to represent premium quality and roasting craft.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 80 15 90 40 90 55 C 90 85 65 90 50 90 C 35 90 10 85 10 55 C 10 40 20 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 55 15 C 45 35 55 70 45 90 C 40 70 50 35 45 15 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 25 40 C 30 30 45 25 55 25"
+    },
+    {
+     "role": "line",
+     "d": "M 65 75 L 75 75 M 68 65 L 78 65"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T08:12:34.800Z"
+  },
+  {
+   "ar": "صرفة",
+   "en": "SARFAH",
+   "theme": "حرارة وبرودة",
+   "meaning": "وقت انصراف الحر أو البرد وتحول الجو.",
+   "why": "اسم عبقري لمق حراري يحافظ على المشروب في عز الصيف أو الشتاء.",
+   "risk": "قد تستخدم في اللهجة بمعنى 'تصريف' أو تدبير الأمور.",
+   "slogan": "بين حر وبرد.. مالك إلا صرفة.",
+   "art": "A circular bronze emblem split vertically by a curved line. The left side features a sharp flame tip, while the right side displays a stylized snowflake branch, both embossed with high-shine metallic highlights.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 80 10 90 30 90 50 C 90 70 80 90 50 90 C 20 90 10 70 10 50 C 10 30 20 10 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 65 30 35 70 50 90 L 90 90 C 90 90 90 10 50 10 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 10 C 65 30 35 70 50 90"
+    },
+    {
+     "role": "light",
+     "d": "M 35 30 L 40 20 L 45 30 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 65 60 L 75 70 M 75 60 L 65 70"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T08:12:34.800Z"
+  },
+  {
+   "ar": "سائغ",
+   "en": "SAIGH",
+   "theme": "ذوق",
+   "meaning": "الشراب الطيب السهل اللذيذ الذي يمر في الحلق بسلاسة.",
+   "why": "يعبر عن روعة المذاق واعتدال نكهة القهوة داخل المق الستيل الناعم.",
+   "risk": "اسم مشتق على وزن فاعل وقد يبدو وصفيًا أكثر من كونه اسمًا علمًا.",
+   "slogan": "سائغ وهني.. على خاطرك.",
+   "art": "A luxurious 3D embossed bronze badge displaying a stylized coffee bean emerging from a fragrant cardamom pod, highlighted with polished metallic edges and set inside a traditional Najdi patterned diamond border.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 12 C 25 35 25 65 50 88 C 75 65 75 35 50 12 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 C 75 35 75 65 50 88 V 12 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 25 C 42 38 58 62 50 75 C 53 62 37 38 50 25 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 30 Q 30 50 40 70 L 37 71 Q 26 50 32 29 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 46 16 C 30 35 30 65 46 84 C 36 67 36 33 46 16 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T08:12:34.800Z"
+  },
+  {
+   "ar": "حريز",
+   "en": "HAREEZ",
+   "theme": "حفظ الماء",
+   "meaning": "الشيء المحفوظ في مكان حصين ومثالي لا يتسرب منه شيء.",
+   "why": "يمثل قدرة المق الحراري العالية على العزل التام وحفظ السوائل كالأوعية التراثية.",
+   "risk": "قد يوحي بالحرص الشديد أو البخل في بعض الاستعمالات الدارجة.",
+   "slogan": "حرارتها داخل.. حريز ما تضيع.",
+   "art": "A luxurious 3D embossed bronze badge portraying a traditional stitched Saudi leather water vessel with a tightly closed stopper, rendered with rich relief textures, polished light highlights, and deep shadow contours.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 42 12 H 58 V 24 L 68 32 C 82 45 82 72 65 84 C 50 92 35 84 20 72 C 12 60 18 40 32 32 L 42 24 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 12 H 58 V 24 L 68 32 C 82 45 82 72 65 84 C 58 88 53 90 50 90 V 12 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 46 38 L 54 38 L 50 44 Z M 46 48 L 54 48 L 50 54 Z M 46 58 L 54 58 L 50 64 Z M 46 68 L 54 68 L 50 74 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 12 C 40 12 36 5 50 2 C 64 5 60 12 50 12 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 30 36 C 20 48 24 64 34 76 C 26 66 24 50 32 38 Z"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T08:12:34.800Z"
+  },
   {
    "ar": "غرة",
    "en": "GHURRAH",
