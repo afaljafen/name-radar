@@ -1,6 +1,70 @@
 {
- "updated": "2027-01-02T09:05:31.591Z",
+ "updated": "2027-01-02T09:56:48.976Z",
  "items": [
+  {
+   "ar": "مقدح",
+   "en": "MIQDAH",
+   "theme": "تراث القهوة",
+   "meaning": "أداة إشعال النار التراثية لإيقاد حطب القهوة السعودية.",
+   "why": "يعبر عن البداية والشغف والحرارة والانطلاقة اليومية مع أول كوب قهوة.",
+   "risk": "قد يبدو قاسياً أو حاد النطق على الأذن لبعض فئات الهدايا.",
+   "slogan": "شرارة يومك.. تبدأ بمقدح.",
+   "art": "A metallic bronze seal showcasing an ancient Saudi flint steel fire striker, depicted at an angled perspective with ornate curved hand grips and crisp embossed geometric details.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 20 C 60 15 80 25 80 45 C 80 65 60 75 30 75 L 30 60 C 50 60 65 53 65 45 C 65 37 50 30 30 30 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 18 C 70 20 80 30 80 45 C 80 65 60 75 50 75 L 50 60 C 60 60 65 53 65 45 C 65 37 60 30 50 30 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 38 L 55 38 L 55 52 L 40 52 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 35 23 C 58 20 74 30 74 45"
+    },
+    {
+     "role": "light",
+     "d": "M 32 21 C 52 18 68 25 72 35"
+    }
+   ],
+   "model": "gemini-3.6-flash",
+   "at": "2027-01-02T09:56:48.976Z"
+  },
+  {
+   "ar": "زلفة",
+   "en": "ZALFAH",
+   "theme": "تراث القهوة",
+   "meaning": "إناء صغير أو صحن معدني يوضع فيه التمر أو يقدم فيه الطعام.",
+   "why": "اسم خفيف يوحي بالأواني المنزلية الفاخرة، ويناسب قطع التقديم والهدايا اليومية.",
+   "risk": "كلمة نادرة الاستخدام قد تتطلب شرحًا للمستهلكين الأصغر سنًا.",
+   "slogan": "هذي اللي تملأ العين.",
+   "art": "A front-facing bronze emblem of a decorative heritage dish, characterized by a series of repeating sun-burst etchings on its base and a thick, polished outer edge reflecting traditional craftsmanship.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 15 C 69 15 85 31 85 50 C 85 69 69 85 50 85 C 31 85 15 69 15 50 C 15 31 31 15 50 15 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 25 C 64 25 75 36 75 50 C 75 64 64 75 50 75 V 25 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 40 50 L 50 40 L 60 50 L 50 60 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 15 C 60 15 70 20 75 30"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T09:56:48.976Z"
+  },
   {
    "ar": "صربة",
    "en": "SARBAH",
