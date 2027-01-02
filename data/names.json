@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T20:54:30.406Z",
+ "updated": "2027-01-02T07:15:21.048Z",
  "items": [
+  {
+   "ar": "غرة",
+   "en": "GHURRAH",
+   "theme": "تراث القهوة",
+   "meaning": "الغرة هي بياض في الجبهة، وتُطلق على خيار الشيء وأفضله.",
+   "why": "تعبير عن الجودة العالية والتميز بين منتجات القهوة.",
+   "risk": "قد تُفهم بالمعنى الجسدي (جبهة الإنسان) فقط.",
+   "slogan": "غرة مقاتك.",
+   "art": "A bronze medallion featuring a stylized radiant star inside a shield-like frame. The perspective is isometric, emphasizing the sharp, clean edges of the star which represents the 'cream of the crop' in Saudi quality.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 L 60 40 L 90 50 L 60 60 L 50 90 L 40 60 L 10 50 L 40 40 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 L 60 40 L 90 50 L 60 60 L 50 90 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 45 45 L 50 25 L 55 45 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 48 48 L 52 48 L 52 52 L 48 52 Z"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T07:15:21.048Z"
+  },
   {
    "ar": "فيض",
    "en": "FAYDH",
