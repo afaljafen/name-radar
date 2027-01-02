@@ -1,6 +1,188 @@
 {
- "updated": "2027-01-02T11:49:52.747Z",
+ "updated": "2027-01-02T13:02:01.866Z",
  "items": [
+  {
+   "ar": "بليل",
+   "en": "BALEEL",
+   "theme": "حرارة وبرودة",
+   "meaning": "النسيم البارد الندي الرطب الذي يكسر شدة القيظ وينعش الأنفاس.",
+   "why": "يعبر بشاعرية عن كفاءة المق العالية في حفظ المشروبات الباردة والآيس دريب.",
+   "risk": "قد يتوهم البعض ارتباط اللفظ بالرطوبة والبلل بدلاً من البرودة والانتعاش.",
+   "slogan": "براد بليل ينعشك في عز الصيف.",
+   "art": "Sculpted bronze emblem showing a stylized cooling snowflake fused with a desert star motif, featuring beveled facets, radiating geometric Najdi triangle vents, and an outer circulating orbital ring.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 47 14 L 53 14 L 53 36 L 68 21 L 72 25 L 57 40 L 79 40 L 79 46 L 57 46 L 72 61 L 68 65 L 53 50 L 53 72 L 47 72 L 47 50 L 32 65 L 28 61 L 43 46 L 21 46 L 21 40 L 43 40 L 28 25 L 32 21 L 47 36 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 50 8 C 73.2 8 92 26.8 92 50 C 92 73.2 73.2 92 50 92 C 26.8 92 8 73.2 8 50 C 8 26.8 26.8 8 50 8 Z M 50 14 C 30.1 14 14 30.1 14 50 C 14 69.9 30.1 86 50 86 C 69.9 86 86 69.9 86 50 C 86 30.1 69.9 14 50 14 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 14 L 53 14 L 53 36 L 68 21 L 72 25 L 57 40 L 79 40 L 79 46 L 50 46 Z M 50 50 L 72 61 L 68 65 L 53 50 L 53 72 L 50 72 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 38 L 58 46 L 50 54 L 42 46 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 50 8 C 35 8 22 16 15 28 L 19 31 C 25 21 37 14 50 14 Z M 47 14 L 47 36 L 32 21 L 28 25 L 43 40 L 47 40 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T13:02:01.866Z"
+  },
+  {
+   "ar": "أوار",
+   "en": "UWAR",
+   "theme": "حرارة وبرودة",
+   "meaning": "وهج الجمر المستعر وحرارة الدفء الصافية الخالية من الدخان.",
+   "why": "يؤكد على العزل الحراري الفائق الذي يحفظ حرارة القهوة لساعات طويلة.",
+   "risk": "مفردة فصيحة نادرة قد يجهل معناها الدقيق جيل الشباب.",
+   "slogan": "جمر قهوتك دايم ما يبرد.",
+   "art": "Deeply embossed bronze badge representing an eternal ember flame cradled within a geometric hearth, adorned with traditional Saudi chevron engravings and sharp polished light-reflecting bevels.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 10 C 62 26 78 42 78 62 C 78 77 65 90 50 90 C 35 90 22 77 22 62 C 22 45 36 32 44 22 C 45 32 52 38 52 46 C 44 44 40 50 40 56 C 40 64 46 70 52 70 C 58 70 64 64 64 56 C 64 42 54 30 50 10 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 C 54 30 64 42 64 56 C 64 64 58 70 52 70 L 52 90 C 65 90 78 77 78 62 C 78 42 62 26 50 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 50 54 C 54 54 57 58 57 62 C 57 67 54 71 50 71 C 46 71 43 67 43 62 C 43 58 46 54 50 54 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 34 78 L 40 72 L 46 78 L 40 84 Z M 54 78 L 60 72 L 66 78 L 60 84 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 44 22 C 36 32 24 46 24 62 C 24 68 27 74 30 78 L 28 80 C 24 75 22 69 22 62 C 22 45 36 32 44 22 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T13:02:01.866Z"
+  },
+  {
+   "ar": "تلقيمة",
+   "en": "TALQIMAH",
+   "theme": "تراث القهوة",
+   "meaning": "الوزنة الدقيقة لحبوب البن والهيل التي تُلقم بها الدلة لصنع قهوة متقنة.",
+   "why": "يرتبط في الذاكرة السعودية بطقوس إعداد القهوة الأصلية والمزاج المضبوط.",
+   "risk": "قد يعتقد العميل أنه نوع بن أو خلطة حبوب وليس اسماً لحافظة قهوة.",
+   "slogan": "تلقيمة على أصولها وين ما رحت.",
+   "art": "Ornate bronze seal of a classic Saudi dallah coffee pot in profile, showing its tall arched spout, curved finial lid, and a band of traditional Najdi triangular perforations across its belly.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 44 14 L 56 14 L 53 28 L 62 38 L 58 64 C 64 74 68 84 62 88 L 38 88 C 32 84 36 74 42 64 L 38 38 L 47 28 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 39 46 C 24 46 16 28 14 18 C 18 24 24 38 41 42 Z M 50 6 L 52 14 L 48 14 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 57 34 C 74 34 84 52 74 72 L 70 70 C 78 54 70 40 57 38 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 14 L 56 14 L 53 28 L 62 38 L 58 64 C 64 74 68 84 62 88 L 50 88 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 44 48 L 48 54 L 52 48 Z M 52 48 L 56 54 L 60 48 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 44 14 L 47 28 L 38 38 L 40 40 L 48 30 L 46 14 Z M 39 84 L 37 87 L 48 87 L 48 85 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T13:02:01.866Z"
+  },
+  {
+   "ar": "صلاية",
+   "en": "SALAYAH",
+   "theme": "تراث القهوة",
+   "meaning": "الصخرة الملساء المنحوتة التي كان الأجداد يسحقون ويدقون عليها حبات البن.",
+   "why": "يعكس صلابة الستيل المقاوم للصدمات مع ربطه بجذور أدوات القهوة في الجزيرة.",
+   "risk": "أداة بدائية قديمة قد لا يتعرف عليها جيل الشباب بسهولة.",
+   "slogan": "أصالة دلة ومتانة صخر.",
+   "art": "Solid bronze emblem representing a sculpted ancient stone mortar and pestle, rendered with chiseled geometric facets, textured desert rock edges, and an incised chevron border inspired by ancient Arabian petroglyphs.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 18 42 L 82 42 L 74 82 C 72 87 64 90 50 90 C 36 90 28 87 26 82 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 46 12 L 60 16 L 52 48 L 42 46 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 42 L 82 42 L 74 82 C 72 87 64 90 50 90 L 50 42 Z M 54 14 L 60 16 L 52 48 L 47 47 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 26 52 L 32 62 L 38 52 Z M 42 52 L 48 62 L 54 52 Z M 58 52 L 64 62 L 70 52 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 46 12 L 53 14 L 43 46 L 41 44 Z M 18 42 L 48 42 L 48 44 L 20 44 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 34 89 L 66 89 L 64 94 L 36 94 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T13:02:01.866Z"
+  },
+  {
+   "ar": "تهييل",
+   "en": "TAHYEEL",
+   "theme": "ذوق",
+   "meaning": "فن إضافة الهيل الأخضر الفاخر للبن لتعطير نكهته وضبط مذاق شاربه.",
+   "why": "يخاطب مباشرة الذائقة السعودية الرفيعة التي تجعل شرب القهوة متعة حسية.",
+   "risk": "صيغة مصدر قد تبدو وكأنها وصف لحركة التحضير وليست اسماً لمنتج مادي.",
+   "slogan": "ريحة الهيل ومزاج ما يميل.",
+   "art": "Luxurious bronze emblem depicting an open cardamom pod releasing aromatic steam spirals, grounded by a geometric triangular pedestal with traditional Saudi heritage filigree and polished edge facets.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 50 24 C 68 36 74 60 68 76 C 64 84 56 88 50 88 C 44 88 36 84 32 76 C 26 60 32 36 50 24 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 24 C 60 32 74 54 68 76 C 64 84 56 88 50 88 L 50 24 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 48 34 C 52 34 54 44 52 56 C 50 68 46 78 48 82 C 44 80 44 68 46 56 C 48 44 46 36 48 34 Z M 48 42 L 52 46 L 48 50 Z M 48 56 L 52 60 L 48 64 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 44 20 C 44 14 52 12 50 6 M 54 20 C 56 16 60 14 58 8"
+    },
+    {
+     "role": "light",
+     "d": "M 50 24 C 36 34 28 56 34 74 L 32 75 C 26 58 32 35 48 24 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 38 90 L 62 90 L 60 94 L 40 94 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T13:02:01.866Z"
+  },
   {
    "ar": "دلو",
    "en": "DALW",
