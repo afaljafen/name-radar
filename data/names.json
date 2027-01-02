@@ -1,6 +1,176 @@
 {
- "updated": "2027-01-02T08:12:34.800Z",
+ "updated": "2027-01-02T09:05:31.591Z",
  "items": [
+  {
+   "ar": "صربة",
+   "en": "SARBAH",
+   "theme": "حفظ الماء",
+   "meaning": "اللبن الذي يُجمع ويُحفظ في القربة أو الوعاء الجلدي",
+   "why": "يدل على قدرة الوعاء على الحفظ والجمع، وهو اسم تراثي نادر وقوي",
+   "risk": "كلمة قديمة قد تتطلب شرحاً للجيل الشاب",
+   "slogan": "ذخرك في صربة",
+   "art": "A bronze representation of a traditional leather water skin, angled diagonally. The texture mimics stretched leather, and a row of Najdi triangular stitches decorates the top edge, showcasing ancient Saudi preservation techniques.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 30 20 C 10 40 10 80 40 90 H 60 C 90 80 90 40 70 20 V 10 H 30 V 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 10 V 90 C 85 85 85 45 70 20 V 10 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 35 15 L 40 25 L 45 15 L 50 25 L 55 15 L 60 25 L 65 15"
+    },
+    {
+     "role": "light",
+     "d": "M 25 40 C 20 50 20 70 30 80"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T09:05:31.591Z"
+  },
+  {
+   "ar": "حبب",
+   "en": "HABAB",
+   "theme": "شرب",
+   "meaning": "طرائق الفقاعات الصافية المتلألئة التي تعلو وجه الفنجان عند إتقان الصب.",
+   "why": "يعبّر بدقة عن القهوة الطازجة المصبوبة لتوّها في المق الحراري محتفظة برغوتها وفورتها.",
+   "risk": "قد يتبادر إلى ذهن العميل للوهلة الأولى معنى الحُب والغرام بدلاً من فقاعات صب القهوة.",
+   "slogan": "تصبّها بحَبَبها وتبقى بطعمها",
+   "art": "A luxury embossed bronze emblem featuring a traditional Saudi finjan viewed from a slight front angle. Intricate Najdi triangular engravings embellish the cup, while three stylized crema bubbles float serenely above the gleaming, polished metallic rim.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 20 32 C 22 58 36 78 42 80 L 38 86 L 62 86 L 58 80 C 64 78 78 58 80 32 C 60 36 40 36 20 32 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 34 C 62 34 76 33 80 32 C 78 58 64 78 58 80 L 62 86 L 50 86 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 46 54 L 50 46 L 54 54 Z M 34 50 L 38 42 L 42 50 Z M 58 50 L 62 42 L 66 50 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 22 34 C 23 48 30 64 36 72 C 34 62 28 48 26 35 C 32 35 42 35 48 34 L 46 32 C 34 32 26 33 22 34 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 50 15 C 52.76 15 55 17.24 55 20 C 55 22.76 52.76 25 50 25 C 47.24 25 45 22.76 45 20 C 45 17.24 47.24 15 50 15 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 38 21 C 39.66 21 41 22.34 41 24 C 41 25.66 39.66 27 38 27 C 36.34 27 35 25.66 35 24 C 35 22.34 36.34 21 38 21 Z"
+    },
+    {
+     "role": "line",
+     "d": "M 62 19.5 C 63.93 19.5 65.5 21.07 65.5 23 C 65.5 24.93 63.93 26.5 62 26.5 C 60.07 26.5 58.5 24.93 58.5 23 C 58.5 21.07 60.07 19.5 62 19.5 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T09:05:31.591Z"
+  },
+  {
+   "ar": "صمام",
+   "en": "SIMAM",
+   "theme": "حفظ الماء",
+   "meaning": "وكاء القربة وسدادها المحكم الذي يحبس السائل ويمنع تسربه وهدره.",
+   "why": "يركز على ميزة ميكانيكية جوهرية للمق وهي إحكام الغطاء المانع للتسريب وحفظ الطاقة.",
+   "risk": "يحمل طابعًا وظيفيًا هندسيًا قد يطغى على اللمسة العاطفية للمنتج كهدية فاخرة.",
+   "slogan": "قفلٍ محكم.. ولا قطرة تضيع",
+   "art": "A heavy embossed bronze insignia portraying an airtight mechanical flask cap from a direct front angle. Precision-machined locking grooves wrap the lower cylinder beneath a sturdy Najdi-inspired grip handle, conveying unyielding thermal closure.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M 24 38 L 76 38 L 78 54 L 72 54 L 72 74 C 72 82 62 86 50 86 C 38 86 28 82 28 74 L 28 54 L 22 54 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 38 L 76 38 L 78 54 L 72 54 L 72 74 C 72 82 62 86 50 86 L 50 86 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M 32 58 L 68 58 L 68 62 L 32 62 Z M 32 66 L 68 66 L 68 70 L 32 70 Z M 46 44 L 54 44 L 54 50 L 46 50 Z"
+    },
+    {
+     "role": "ink",
+     "d": "M 36 24 L 64 24 L 66 38 L 34 38 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M 50 24 L 64 24 L 66 38 L 50 38 Z"
+    },
+    {
+     "role": "light",
+     "d": "M 36 25 L 48 25 L 48 27 L 37 27 L 35 37 L 25 39 L 26 37 L 35 37 Z"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "at": "2027-01-02T09:05:31.591Z"
+  },
+  {
+   "ar": "كثبة",
+   "en": "KUTHBA",
+   "theme": "ذوق",
+   "meaning": "القليل من اللبن أو القهوة الذي يجمع طعم النخبة.",
+   "why": "اسم نادر يعبّر عن القهوة المركزة ذات المذاق الغني والأصيل.",
+   "risk": "كلمة فصحى قديمة قد لا يعرفها الجيل الجديد فورًا.",
+   "slogan": "كثبة هيل تبري العليل.",
+   "art": "A luxurious bronze seal featuring a single stylized coffee bean centered within a circular frame. The bean has a deep, elegant curve in its center, surrounded by three small, sharp Najdi-style triangles at the base.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M50 20 C75 20 85 50 50 85 C15 50 25 20 50 20 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 20 C65 20 75 45 50 85 Z"
+    },
+    {
+     "role": "cut",
+     "d": "M48 25 C55 35 45 65 52 80 L50 80 C45 65 55 35 48 25 Z"
+    },
+    {
+     "role": "light",
+     "d": "M35 35 C38 30 42 30 45 35"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T09:05:31.591Z"
+  },
+  {
+   "ar": "ظرفة",
+   "en": "DHARFA",
+   "theme": "حفظ الماء",
+   "meaning": "وعاء جلدي صغير كان يستخدم لحفظ السوائل والزاد.",
+   "why": "تربط بين وظيفة المق في حفظ الحرارة وبين تراث البادية في الحفظ.",
+   "risk": "قد تعني في بعض اللهجات درفة الباب.",
+   "slogan": "ظرفة زادك وين ما تروح.",
+   "art": "A bronze emblem depicting a traditional leather pouch with a rounded base, showing realistic folds and a braided rope tied firmly at its neck. The design sits atop a textured desert-sand pedestal.",
+   "shapes": [
+    {
+     "role": "ink",
+     "d": "M30 35 C20 50 25 85 50 85 C75 85 80 50 70 35 Z"
+    },
+    {
+     "role": "dark",
+     "d": "M50 85 C75 85 80 50 70 35 L50 35 Z"
+    },
+    {
+     "role": "line",
+     "d": "M30 35 H70 M35 30 H65 M40 25 H60"
+    },
+    {
+     "role": "light",
+     "d": "M35 45 C38 55 35 70 45 75"
+    }
+   ],
+   "model": "gemini-3-flash-preview",
+   "at": "2027-01-02T09:05:31.591Z"
+  },
   {
    "ar": "مرشف",
    "en": "MARSHAF",
